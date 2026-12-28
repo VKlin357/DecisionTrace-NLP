@@ -9,5 +9,6 @@ python -m pip install --no-cache-dir -q -r requirements.txt
 python --version
 node -v
 python train.py
-python encoder.py "${@}"
+python encoder.py
 python qwen.py
+python evaluate.py
