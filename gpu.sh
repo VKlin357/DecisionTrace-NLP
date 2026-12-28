@@ -6,7 +6,10 @@ export HF_HUB_DOWNLOAD_TIMEOUT=90
 # Keep the delivered predictions intact and avoid accidentally reusing them.
 if [ -d results ] && [ -n "$(ls -A results)" ]; then
   saved=$(mktemp -d ./cache-run.XXXXXXXX)
-  mv results "$saved/results"
+  mkdir "$saved/results"
+  for item in results/*.json results/*.jsonl; do
+    if [ -f "$item" ]; then mv "$item" "$saved/results/"; fi
+  done
   if [ -f web/model.json ]; then cp web/model.json "$saved/model.json"; fi
   echo "Previous results saved under $saved"
 fi
