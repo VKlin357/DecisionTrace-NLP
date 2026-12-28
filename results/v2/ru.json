@@ -1,0 +1,308 @@
+{
+  "dev": {
+    "ru_graph_17": {
+      "n": 240,
+      "focus": 235,
+      "joint": 227,
+      "evidence": 230,
+      "both": 115
+    },
+    "ru_local_17": {
+      "n": 240,
+      "focus": 235,
+      "joint": 227,
+      "evidence": 230,
+      "both": 115
+    },
+    "ru_graph_31": {
+      "n": 240,
+      "focus": 236,
+      "joint": 228,
+      "evidence": 232,
+      "both": 116
+    },
+    "ru_local_31": {
+      "n": 240,
+      "focus": 235,
+      "joint": 227,
+      "evidence": 230,
+      "both": 115
+    },
+    "ru_graph_53": {
+      "n": 240,
+      "focus": 235,
+      "joint": 231,
+      "evidence": 231,
+      "both": 115
+    },
+    "ru_local_53": {
+      "n": 240,
+      "focus": 234,
+      "joint": 232,
+      "evidence": 230,
+      "both": 114
+    },
+    "ru_pair_17": {
+      "n": 240,
+      "focus": 234,
+      "joint": 226,
+      "evidence": 229,
+      "both": 114
+    },
+    "ensemble": {
+      "n": 240,
+      "focus": 235,
+      "joint": 227,
+      "evidence": 230,
+      "both": 115
+    },
+    "local_mean": {
+      "n": 240,
+      "focus": 235,
+      "joint": 227,
+      "evidence": 230,
+      "both": 115
+    }
+  },
+  "dev_vs_pair17": [
+    0.417,
+    0.0,
+    1.25
+  ],
+  "test": {
+    "ru_graph_17": {
+      "n": 480,
+      "focus": 380,
+      "joint": 268,
+      "evidence": 346,
+      "both": 162
+    },
+    "ru_local_17": {
+      "n": 480,
+      "focus": 381,
+      "joint": 257,
+      "evidence": 346,
+      "both": 161
+    },
+    "ru_graph_31": {
+      "n": 480,
+      "focus": 384,
+      "joint": 272,
+      "evidence": 352,
+      "both": 164
+    },
+    "ru_local_31": {
+      "n": 480,
+      "focus": 380,
+      "joint": 273,
+      "evidence": 344,
+      "both": 160
+    },
+    "ru_graph_53": {
+      "n": 480,
+      "focus": 387,
+      "joint": 269,
+      "evidence": 357,
+      "both": 164
+    },
+    "ru_local_53": {
+      "n": 480,
+      "focus": 381,
+      "joint": 270,
+      "evidence": 344,
+      "both": 158
+    },
+    "ru_pair_17": {
+      "n": 480,
+      "focus": 376,
+      "joint": 260,
+      "evidence": 340,
+      "both": 158
+    },
+    "ensemble": {
+      "n": 480,
+      "focus": 386,
+      "joint": 271,
+      "evidence": 355,
+      "both": 166
+    },
+    "local_mean": {
+      "n": 480,
+      "focus": 377,
+      "joint": 266,
+      "evidence": 340,
+      "both": 157
+    }
+  },
+  "test_vs_pair17": [
+    0.833,
+    -0.417,
+    2.083
+  ],
+  "challenge": {
+    "ru_graph_17": {
+      "n": 32,
+      "focus": 15,
+      "evidence": 15
+    },
+    "ru_local_17": {
+      "n": 32,
+      "focus": 14,
+      "evidence": 14
+    },
+    "ru_graph_31": {
+      "n": 32,
+      "focus": 14,
+      "evidence": 13
+    },
+    "ru_local_31": {
+      "n": 32,
+      "focus": 14,
+      "evidence": 13
+    },
+    "ru_graph_53": {
+      "n": 32,
+      "focus": 14,
+      "evidence": 14
+    },
+    "ru_local_53": {
+      "n": 32,
+      "focus": 15,
+      "evidence": 15
+    },
+    "ru_pair_17": {
+      "n": 32,
+      "focus": 14,
+      "evidence": 14
+    },
+    "ensemble": {
+      "n": 32,
+      "focus": 16,
+      "evidence": 15
+    },
+    "local_mean": {
+      "n": 32,
+      "focus": 16,
+      "evidence": 16
+    }
+  },
+  "challenge_vs_pair17": [
+    3.125,
+    0.0,
+    9.375
+  ],
+  "routing": {
+    "ru_graph_17": {
+      "n": 320,
+      "focus": 302,
+      "joint": 284,
+      "evidence": 302,
+      "both": 142
+    },
+    "ru_local_17": {
+      "n": 320,
+      "focus": 302,
+      "joint": 284,
+      "evidence": 302,
+      "both": 142
+    },
+    "ru_graph_31": {
+      "n": 320,
+      "focus": 302,
+      "joint": 284,
+      "evidence": 302,
+      "both": 142
+    },
+    "ru_local_31": {
+      "n": 320,
+      "focus": 302,
+      "joint": 284,
+      "evidence": 302,
+      "both": 142
+    },
+    "ru_graph_53": {
+      "n": 320,
+      "focus": 320,
+      "joint": 319,
+      "evidence": 320,
+      "both": 160
+    },
+    "ru_local_53": {
+      "n": 320,
+      "focus": 319,
+      "joint": 318,
+      "evidence": 319,
+      "both": 159
+    },
+    "ru_pair_17": {
+      "n": 320,
+      "focus": 302,
+      "joint": 284,
+      "evidence": 302,
+      "both": 142
+    },
+    "ensemble": {
+      "n": 320,
+      "focus": 302,
+      "joint": 284,
+      "evidence": 302,
+      "both": 142
+    },
+    "local_mean": {
+      "n": 320,
+      "focus": 302,
+      "joint": 284,
+      "evidence": 302,
+      "both": 142
+    },
+    "rules": {
+      "n": 320,
+      "focus": 303,
+      "joint": 286,
+      "evidence": 303,
+      "both": 143
+    },
+    "rules_flat": {
+      "n": 320,
+      "focus": 160,
+      "joint": 143,
+      "evidence": 160,
+      "both": 0
+    }
+  },
+  "routing_vs_pair17": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "runs": {
+    "ru_graph_17": {
+      "epoch": 1,
+      "best_dev": 227,
+      "params": 29606158,
+      "model": "cointegrated/rubert-tiny2",
+      "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae"
+    },
+    "ru_graph_31": {
+      "epoch": 1,
+      "best_dev": 228,
+      "params": 29606158,
+      "model": "cointegrated/rubert-tiny2",
+      "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae"
+    },
+    "ru_graph_53": {
+      "epoch": 2,
+      "best_dev": 231,
+      "params": 29606158,
+      "model": "cointegrated/rubert-tiny2",
+      "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae"
+    },
+    "ru_pair_17": {
+      "epoch": 2,
+      "best_dev": 226,
+      "params": 29419534,
+      "model": "cointegrated/rubert-tiny2",
+      "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae"
+    }
+  }
+}

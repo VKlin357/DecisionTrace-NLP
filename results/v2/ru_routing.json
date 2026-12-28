@@ -1,0 +1,11238 @@
+[
+  {
+    "id": "route-000-0",
+    "pair": "route-000",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "19 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "14 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-000-1",
+    "pair": "route-000",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "19 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "14 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-001-0",
+    "pair": "route-001",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "15 июня",
+        "support": [
+          1
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "25 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-001-1",
+    "pair": "route-001",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "26 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "23 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-002-0",
+    "pair": "route-002",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "23 июня",
+        "support": [
+          2
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "обзор.due": {
+        "value": "18 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-002-1",
+    "pair": "route-002",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "23 июня",
+        "support": [
+          2
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "обзор.due": {
+        "value": "8 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-003-0",
+    "pair": "route-003",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "25 июня",
+        "support": [
+          3
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "15 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-003-1",
+    "pair": "route-003",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "24 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "15 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-004-0",
+    "pair": "route-004",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "19 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-004-1",
+    "pair": "route-004",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "19 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-005-0",
+    "pair": "route-005",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "3 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "14 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-005-1",
+    "pair": "route-005",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "5 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "27 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-006-0",
+    "pair": "route-006",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "1 июня",
+        "support": [
+          4
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-006-1",
+    "pair": "route-006",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "1 июня",
+        "support": [
+          4
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "19 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-007-0",
+    "pair": "route-007",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "1 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "22 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-007-1",
+    "pair": "route-007",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "10 июня",
+        "support": [
+          4
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "22 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-008-0",
+    "pair": "route-008",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "16 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "23 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-008-1",
+    "pair": "route-008",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "16 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "23 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-009-0",
+    "pair": "route-009",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "опрос.due": {
+        "value": "12 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "9 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-009-1",
+    "pair": "route-009",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "опрос.due": {
+        "value": "17 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "14 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-010-0",
+    "pair": "route-010",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "10 июня",
+        "support": [
+          3
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "14 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-010-1",
+    "pair": "route-010",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "10 июня",
+        "support": [
+          3
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "22 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-011-0",
+    "pair": "route-011",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "26 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "5 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-011-1",
+    "pair": "route-011",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "26 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "5 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-012-0",
+    "pair": "route-012",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "14 июня",
+        "support": [
+          3
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "1 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-012-1",
+    "pair": "route-012",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "14 июня",
+        "support": [
+          3
+        ]
+      },
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "1 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-013-0",
+    "pair": "route-013",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "21 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-013-1",
+    "pair": "route-013",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "6 июня",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "16 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-014-0",
+    "pair": "route-014",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "3 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-014-1",
+    "pair": "route-014",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "5 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-015-0",
+    "pair": "route-015",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "11 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-015-1",
+    "pair": "route-015",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "12 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-016-0",
+    "pair": "route-016",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "25 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-016-1",
+    "pair": "route-016",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "25 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-017-0",
+    "pair": "route-017",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "5 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "13 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-017-1",
+    "pair": "route-017",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "5 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "13 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-018-0",
+    "pair": "route-018",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "3 июня",
+        "support": [
+          3
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "8 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-018-1",
+    "pair": "route-018",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "3 июня",
+        "support": [
+          3
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "8 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-019-0",
+    "pair": "route-019",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "13 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "16 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-019-1",
+    "pair": "route-019",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "13 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "16 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-020-0",
+    "pair": "route-020",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "11 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "23 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-020-1",
+    "pair": "route-020",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "11 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "23 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-021-0",
+    "pair": "route-021",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "13 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-021-1",
+    "pair": "route-021",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "19 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "6 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-022-0",
+    "pair": "route-022",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "9 июня",
+        "support": [
+          4
+        ]
+      },
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "12 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-022-1",
+    "pair": "route-022",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "9 июня",
+        "support": [
+          4
+        ]
+      },
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "6 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-023-0",
+    "pair": "route-023",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "13 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-023-1",
+    "pair": "route-023",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "22 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-024-0",
+    "pair": "route-024",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "3 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "11 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-024-1",
+    "pair": "route-024",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "3 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "11 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-025-0",
+    "pair": "route-025",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "11 июня",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "19 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-025-1",
+    "pair": "route-025",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "16 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-026-0",
+    "pair": "route-026",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "17 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "3 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-026-1",
+    "pair": "route-026",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "17 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "3 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-027-0",
+    "pair": "route-027",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "14 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-027-1",
+    "pair": "route-027",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "24 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-028-0",
+    "pair": "route-028",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "12 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "27 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-028-1",
+    "pair": "route-028",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "12 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "27 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-029-0",
+    "pair": "route-029",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "10 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "12 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-029-1",
+    "pair": "route-029",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "13 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-030-0",
+    "pair": "route-030",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "11 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-030-1",
+    "pair": "route-030",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "11 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "3 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-031-0",
+    "pair": "route-031",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "13 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-031-1",
+    "pair": "route-031",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "10 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-032-0",
+    "pair": "route-032",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "7 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "25 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-032-1",
+    "pair": "route-032",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "7 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "25 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-033-0",
+    "pair": "route-033",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "16 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "2 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-033-1",
+    "pair": "route-033",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "23 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "15 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-034-0",
+    "pair": "route-034",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "14 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-034-1",
+    "pair": "route-034",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "14 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-035-0",
+    "pair": "route-035",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "10 июня",
+        "support": [
+          3
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "25 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-035-1",
+    "pair": "route-035",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "13 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "25 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-036-0",
+    "pair": "route-036",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "25 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-036-1",
+    "pair": "route-036",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "25 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-037-0",
+    "pair": "route-037",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "25 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "5 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-037-1",
+    "pair": "route-037",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "26 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "7 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-038-0",
+    "pair": "route-038",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "4 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "12 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-038-1",
+    "pair": "route-038",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "4 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-039-0",
+    "pair": "route-039",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "26 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "28 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-039-1",
+    "pair": "route-039",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "1 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "28 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-040-0",
+    "pair": "route-040",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "16 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-040-1",
+    "pair": "route-040",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "16 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-041-0",
+    "pair": "route-041",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "10 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "3 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-041-1",
+    "pair": "route-041",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "13 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "9 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-042-0",
+    "pair": "route-042",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "18 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "19 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-042-1",
+    "pair": "route-042",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "18 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "12 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-043-0",
+    "pair": "route-043",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "19 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-043-1",
+    "pair": "route-043",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "13 июня",
+        "support": [
+          3
+        ]
+      },
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-044-0",
+    "pair": "route-044",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "7 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "3 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-044-1",
+    "pair": "route-044",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "7 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "3 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-045-0",
+    "pair": "route-045",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "18 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "28 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-045-1",
+    "pair": "route-045",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "9 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "11 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-046-0",
+    "pair": "route-046",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "7 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-046-1",
+    "pair": "route-046",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "20 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-047-0",
+    "pair": "route-047",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "2 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "26 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-047-1",
+    "pair": "route-047",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "26 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-048-0",
+    "pair": "route-048",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "18 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-048-1",
+    "pair": "route-048",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "18 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-049-0",
+    "pair": "route-049",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "13 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "2 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-049-1",
+    "pair": "route-049",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "13 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "2 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-050-0",
+    "pair": "route-050",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "12 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "22 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-050-1",
+    "pair": "route-050",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "12 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "9 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-051-0",
+    "pair": "route-051",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "28 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "14 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-051-1",
+    "pair": "route-051",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "28 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "14 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-052-0",
+    "pair": "route-052",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "27 июня",
+        "support": [
+          1
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "опрос.due": {
+        "value": "17 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-052-1",
+    "pair": "route-052",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "27 июня",
+        "support": [
+          1
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "17 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-053-0",
+    "pair": "route-053",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "19 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "8 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-053-1",
+    "pair": "route-053",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "14 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "13 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-054-0",
+    "pair": "route-054",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-054-1",
+    "pair": "route-054",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "17 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-055-0",
+    "pair": "route-055",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "2 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "19 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-055-1",
+    "pair": "route-055",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "13 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "19 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-056-0",
+    "pair": "route-056",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "4 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-056-1",
+    "pair": "route-056",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "4 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-057-0",
+    "pair": "route-057",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "14 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-057-1",
+    "pair": "route-057",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "27 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "24 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-058-0",
+    "pair": "route-058",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "27 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-058-1",
+    "pair": "route-058",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "27 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-059-0",
+    "pair": "route-059",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "1 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-059-1",
+    "pair": "route-059",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "26 июня",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-060-0",
+    "pair": "route-060",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "5 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "17 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-060-1",
+    "pair": "route-060",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "5 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "пилот.due": {
+        "value": "17 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-061-0",
+    "pair": "route-061",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "28 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "12 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-061-1",
+    "pair": "route-061",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "20 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "6 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-062-0",
+    "pair": "route-062",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "17 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "22 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-062-1",
+    "pair": "route-062",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "17 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "28 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-063-0",
+    "pair": "route-063",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "24 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "пилот.due": {
+        "value": "7 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-063-1",
+    "pair": "route-063",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "13 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "7 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-064-0",
+    "pair": "route-064",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "12 июня",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-064-1",
+    "pair": "route-064",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "12 июня",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-065-0",
+    "pair": "route-065",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "8 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "20 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-065-1",
+    "pair": "route-065",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "27 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "23 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-066-0",
+    "pair": "route-066",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "25 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-066-1",
+    "pair": "route-066",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "25 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-067-0",
+    "pair": "route-067",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "26 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "24 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-067-1",
+    "pair": "route-067",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "23 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "обзор.due": {
+        "value": "24 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-068-0",
+    "pair": "route-068",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "15 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "3 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-068-1",
+    "pair": "route-068",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "15 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "3 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-069-0",
+    "pair": "route-069",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.due": {
+        "value": "11 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "14 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-069-1",
+    "pair": "route-069",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.due": {
+        "value": "20 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "12 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-070-0",
+    "pair": "route-070",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "пилот.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "опрос.due": {
+        "value": "12 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-070-1",
+    "pair": "route-070",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "опрос.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-071-0",
+    "pair": "route-071",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "7 июня",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-071-1",
+    "pair": "route-071",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-072-0",
+    "pair": "route-072",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "12 июня",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-072-1",
+    "pair": "route-072",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "12 июня",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-073-0",
+    "pair": "route-073",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "8 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "26 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-073-1",
+    "pair": "route-073",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "21 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "19 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-074-0",
+    "pair": "route-074",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "25 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "14 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-074-1",
+    "pair": "route-074",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "25 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "14 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-075-0",
+    "pair": "route-075",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          4
+        ]
+      },
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "5 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-075-1",
+    "pair": "route-075",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "25 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "5 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-076-0",
+    "pair": "route-076",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "25 июня",
+        "support": [
+          2
+        ]
+      },
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "10 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-076-1",
+    "pair": "route-076",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "25 июня",
+        "support": [
+          2
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "10 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-077-0",
+    "pair": "route-077",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "12 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "18 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-077-1",
+    "pair": "route-077",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "20 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-078-0",
+    "pair": "route-078",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "17 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "1 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-078-1",
+    "pair": "route-078",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.due": {
+        "value": "17 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "7 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-079-0",
+    "pair": "route-079",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "23 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "14 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-079-1",
+    "pair": "route-079",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "19 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "14 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-080-0",
+    "pair": "route-080",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "9 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-080-1",
+    "pair": "route-080",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "9 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-081-0",
+    "pair": "route-081",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "14 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "6 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-081-1",
+    "pair": "route-081",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "15 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "17 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-082-0",
+    "pair": "route-082",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "22 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "14 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-082-1",
+    "pair": "route-082",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "22 июня",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "6 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-083-0",
+    "pair": "route-083",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "12 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-083-1",
+    "pair": "route-083",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "26 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-084-0",
+    "pair": "route-084",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "7 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-084-1",
+    "pair": "route-084",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "7 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-085-0",
+    "pair": "route-085",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "7 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-085-1",
+    "pair": "route-085",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "5 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "18 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-086-0",
+    "pair": "route-086",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "7 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-086-1",
+    "pair": "route-086",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "28 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-087-0",
+    "pair": "route-087",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "4 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "18 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-087-1",
+    "pair": "route-087",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "24 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "18 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-088-0",
+    "pair": "route-088",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "17 июня",
+        "support": [
+          4
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "28 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-088-1",
+    "pair": "route-088",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "обзор.due": {
+        "value": "17 июня",
+        "support": [
+          4
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "28 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-089-0",
+    "pair": "route-089",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "25 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-089-1",
+    "pair": "route-089",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "23 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "12 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-090-0",
+    "pair": "route-090",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "гайд.due": {
+        "value": "6 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "25 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-090-1",
+    "pair": "route-090",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "6 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "13 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-091-0",
+    "pair": "route-091",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "2 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "20 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-091-1",
+    "pair": "route-091",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "6 июня",
+        "support": [
+          3
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "20 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-092-0",
+    "pair": "route-092",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "2 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "24 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-092-1",
+    "pair": "route-092",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "2 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "24 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-093-0",
+    "pair": "route-093",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "8 июня",
+        "support": [
+          4
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "16 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-093-1",
+    "pair": "route-093",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "6 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-094-0",
+    "pair": "route-094",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "8 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-094-1",
+    "pair": "route-094",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "27 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-095-0",
+    "pair": "route-095",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "7 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-095-1",
+    "pair": "route-095",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "26 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "7 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-096-0",
+    "pair": "route-096",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "16 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "23 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-096-1",
+    "pair": "route-096",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "16 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "23 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-097-0",
+    "pair": "route-097",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "18 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "22 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-097-1",
+    "pair": "route-097",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "5 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.due": {
+        "value": "27 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-098-0",
+    "pair": "route-098",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "20 июня",
+        "support": [
+          2
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "обзор.due": {
+        "value": "19 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-098-1",
+    "pair": "route-098",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "гайд.due": {
+        "value": "20 июня",
+        "support": [
+          2
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "обзор.due": {
+        "value": "28 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-099-0",
+    "pair": "route-099",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "26 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "22 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-099-1",
+    "pair": "route-099",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "22 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-100-0",
+    "pair": "route-100",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "2 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "26 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-100-1",
+    "pair": "route-100",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "2 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "26 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-101-0",
+    "pair": "route-101",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "10 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "22 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-101-1",
+    "pair": "route-101",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "10 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "22 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-102-0",
+    "pair": "route-102",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "8 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "21 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-102-1",
+    "pair": "route-102",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "8 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "21 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-103-0",
+    "pair": "route-103",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "25 июня",
+        "support": [
+          3
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "16 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-103-1",
+    "pair": "route-103",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "18 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "16 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-104-0",
+    "pair": "route-104",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "3 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-104-1",
+    "pair": "route-104",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "гайд.due": {
+        "value": "3 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-105-0",
+    "pair": "route-105",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "5 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "26 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-105-1",
+    "pair": "route-105",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.due": {
+        "value": "17 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "гайд.due": {
+        "value": "7 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-106-0",
+    "pair": "route-106",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "9 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "8 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-106-1",
+    "pair": "route-106",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "9 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "20 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-107-0",
+    "pair": "route-107",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "15 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-107-1",
+    "pair": "route-107",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "26 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-108-0",
+    "pair": "route-108",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "26 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-108-1",
+    "pair": "route-108",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "26 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-109-0",
+    "pair": "route-109",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "20 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "8 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-109-1",
+    "pair": "route-109",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "23 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "21 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-110-0",
+    "pair": "route-110",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "13 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "14 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-110-1",
+    "pair": "route-110",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "13 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-111-0",
+    "pair": "route-111",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "20 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "28 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-111-1",
+    "pair": "route-111",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "26 июня",
+        "support": [
+          1
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "28 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-112-0",
+    "pair": "route-112",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "19 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-112-1",
+    "pair": "route-112",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "гайд.due": {
+        "value": "19 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-113-0",
+    "pair": "route-113",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "2 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "23 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-113-1",
+    "pair": "route-113",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "16 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "11 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-114-0",
+    "pair": "route-114",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "1 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "22 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-114-1",
+    "pair": "route-114",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "1 июня",
+        "support": [
+          4
+        ]
+      },
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "18 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-115-0",
+    "pair": "route-115",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "пилот.due": {
+        "value": "1 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-115-1",
+    "pair": "route-115",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "пилот.due": {
+        "value": "17 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-116-0",
+    "pair": "route-116",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          2
+        ]
+      },
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-116-1",
+    "pair": "route-116",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          2
+        ]
+      },
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-117-0",
+    "pair": "route-117",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "12 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-117-1",
+    "pair": "route-117",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "7 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "24 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-118-0",
+    "pair": "route-118",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "гайд.due": {
+        "value": "3 июня",
+        "support": [
+          4
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "20 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-118-1",
+    "pair": "route-118",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "3 июня",
+        "support": [
+          4
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-119-0",
+    "pair": "route-119",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "24 июня",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-119-1",
+    "pair": "route-119",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "9 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "21 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-120-0",
+    "pair": "route-120",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          3
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-120-1",
+    "pair": "route-120",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          3
+        ]
+      },
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "19 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-121-0",
+    "pair": "route-121",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "26 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "24 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-121-1",
+    "pair": "route-121",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "1 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "15 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-122-0",
+    "pair": "route-122",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "обзор.due": {
+        "value": "18 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "10 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-122-1",
+    "pair": "route-122",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "18 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "12 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-123-0",
+    "pair": "route-123",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "19 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-123-1",
+    "pair": "route-123",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "8 июня",
+        "support": [
+          4
+        ]
+      },
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-124-0",
+    "pair": "route-124",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      },
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "21 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-124-1",
+    "pair": "route-124",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "21 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-125-0",
+    "pair": "route-125",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "14 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "7 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-125-1",
+    "pair": "route-125",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "17 июня",
+        "support": [
+          4
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "23 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-126-0",
+    "pair": "route-126",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "11 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "пилот.due": {
+        "value": "20 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-126-1",
+    "pair": "route-126",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "11 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "пилот.due": {
+        "value": "16 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-127-0",
+    "pair": "route-127",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "5 июня",
+        "support": [
+          1
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "21 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-127-1",
+    "pair": "route-127",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "25 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "21 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-128-0",
+    "pair": "route-128",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "21 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "1 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-128-1",
+    "pair": "route-128",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "21 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "1 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-129-0",
+    "pair": "route-129",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "27 июня",
+        "support": [
+          1
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "11 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-129-1",
+    "pair": "route-129",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "пилот.due": {
+        "value": "19 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "гайд.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "13 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-130-0",
+    "pair": "route-130",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "2 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "7 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-130-1",
+    "pair": "route-130",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "2 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "9 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-131-0",
+    "pair": "route-131",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "24 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-131-1",
+    "pair": "route-131",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "4 июня",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-132-0",
+    "pair": "route-132",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "8 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-132-1",
+    "pair": "route-132",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "8 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-133-0",
+    "pair": "route-133",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "23 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "22 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-133-1",
+    "pair": "route-133",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "6 июня",
+        "support": [
+          2
+        ]
+      },
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "пилот.due": {
+        "value": "1 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-134-0",
+    "pair": "route-134",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "22 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "19 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-134-1",
+    "pair": "route-134",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "22 июня",
+        "support": [
+          1
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "13 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-135-0",
+    "pair": "route-135",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "5 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-135-1",
+    "pair": "route-135",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "18 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "конкурс.due": {
+        "value": "2 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-136-0",
+    "pair": "route-136",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "24 июня",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-136-1",
+    "pair": "route-136",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "24 июня",
+        "support": [
+          1
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "12 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-137-0",
+    "pair": "route-137",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "5 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.due": {
+        "value": "28 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-137-1",
+    "pair": "route-137",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "показ.due": {
+        "value": "4 июня",
+        "support": [
+          3
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.due": {
+        "value": "8 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-138-0",
+    "pair": "route-138",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "10 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "28 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-138-1",
+    "pair": "route-138",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "10 июня",
+        "support": [
+          4
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "21 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-139-0",
+    "pair": "route-139",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "26 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "18 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-139-1",
+    "pair": "route-139",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "11 июня",
+        "support": [
+          1
+        ]
+      },
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "18 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-140-0",
+    "pair": "route-140",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "24 июня",
+        "support": [
+          3
+        ]
+      },
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "27 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-140-1",
+    "pair": "route-140",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.due": {
+        "value": "24 июня",
+        "support": [
+          3
+        ]
+      },
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "27 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-141-0",
+    "pair": "route-141",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "26 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-141-1",
+    "pair": "route-141",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "20 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "9 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-142-0",
+    "pair": "route-142",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "19 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-142-1",
+    "pair": "route-142",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "19 июня",
+        "support": [
+          2
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-143-0",
+    "pair": "route-143",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "11 июня",
+        "support": [
+          3
+        ]
+      },
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "обзор.due": {
+        "value": "22 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-143-1",
+    "pair": "route-143",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "26 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "обзор.due": {
+        "value": "22 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-144-0",
+    "pair": "route-144",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "9 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-144-1",
+    "pair": "route-144",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "тизер.due": {
+        "value": "1 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "9 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-145-0",
+    "pair": "route-145",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "5 июня",
+        "support": [
+          4
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "16 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-145-1",
+    "pair": "route-145",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          2
+        ]
+      },
+      "тизер.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "25 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-146-0",
+    "pair": "route-146",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      },
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "4 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-146-1",
+    "pair": "route-146",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "10 июня",
+        "support": [
+          2
+        ]
+      },
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "25 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-147-0",
+    "pair": "route-147",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "24 июня",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-147-1",
+    "pair": "route-147",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "24 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "пилот.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-148-0",
+    "pair": "route-148",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "опрос.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "5 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-148-1",
+    "pair": "route-148",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "опрос.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      },
+      "пилот.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "пилот.due": {
+        "value": "5 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-149-0",
+    "pair": "route-149",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "26 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "15 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-149-1",
+    "pair": "route-149",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Тимур",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "2 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "17 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-150-0",
+    "pair": "route-150",
+    "kind": "routing",
+    "focus": 0,
+    "joint": 0,
+    "evidence": 0,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "7 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-150-1",
+    "pair": "route-150",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 0,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "21 июня",
+        "support": [
+          1
+        ]
+      },
+      "опрос.owner": {
+        "value": "Полина",
+        "support": [
+          3
+        ]
+      },
+      "опрос.due": {
+        "value": "7 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-151-0",
+    "pair": "route-151",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "12 июня",
+        "support": [
+          2
+        ]
+      },
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "показ.due": {
+        "value": "2 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-151-1",
+    "pair": "route-151",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "гайд.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "гайд.due": {
+        "value": "21 июня",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "показ.owner": {
+        "value": "Полина",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "2 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-152-0",
+    "pair": "route-152",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "тизер.due": {
+        "value": "22 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.due": {
+        "value": "3 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-152-1",
+    "pair": "route-152",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "тизер.due": {
+        "value": "22 июня",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.due": {
+        "value": "3 июня",
+        "support": [
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-153-0",
+    "pair": "route-153",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "18 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "24 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-153-1",
+    "pair": "route-153",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "показ.due": {
+        "value": "3 июня",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "подкаст.due": {
+        "value": "9 июня",
+        "support": [
+          6,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-154-0",
+    "pair": "route-154",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "показ.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "26 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-154-1",
+    "pair": "route-154",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          3
+        ]
+      },
+      "показ.due": {
+        "value": "24 июня",
+        "support": [
+          2
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "гайд.due": {
+        "value": "15 июня",
+        "support": [
+          5,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-155-0",
+    "pair": "route-155",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "12 июня",
+        "support": [
+          1
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "конкурс.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-155-1",
+    "pair": "route-155",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "пилот.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "пилот.due": {
+        "value": "19 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "конкурс.owner": {
+        "value": "Борис",
+        "support": [
+          4
+        ]
+      },
+      "конкурс.due": {
+        "value": "23 июня",
+        "support": [
+          3
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-156-0",
+    "pair": "route-156",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Алиса",
+        "support": [
+          3
+        ]
+      },
+      "тизер.due": {
+        "value": "22 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          8
+        ]
+      },
+      "опрос.due": {
+        "value": "28 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-156-1",
+    "pair": "route-156",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "тизер.owner": {
+        "value": "Полина",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "тизер.due": {
+        "value": "22 июня",
+        "support": [
+          2
+        ]
+      },
+      "опрос.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "опрос.due": {
+        "value": "28 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-157-0",
+    "pair": "route-157",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "2 июня",
+        "support": [
+          3
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "7 июня",
+        "support": [
+          6,
+          8
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-157-1",
+    "pair": "route-157",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "1 июня",
+        "support": [
+          5,
+          8
+        ]
+      },
+      "гайд.owner": {
+        "value": "Полина",
+        "support": [
+          2
+        ]
+      },
+      "гайд.due": {
+        "value": "28 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-158-0",
+    "pair": "route-158",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Борис",
+        "support": [
+          1
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "27 июня",
+        "support": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-158-1",
+    "pair": "route-158",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "обзор.owner": {
+        "value": "Тимур",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          3
+        ]
+      },
+      "подкаст.owner": {
+        "value": "Алиса",
+        "support": [
+          2
+        ]
+      },
+      "подкаст.due": {
+        "value": "28 июня",
+        "support": [
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-159-0",
+    "pair": "route-159",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "19 июня",
+        "support": [
+          5,
+          7
+        ]
+      },
+      "обзор.owner": {
+        "value": "Полина",
+        "support": [
+          4
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  },
+  {
+    "id": "route-159-1",
+    "pair": "route-159",
+    "kind": "routing",
+    "focus": 1,
+    "joint": 1,
+    "evidence": 1,
+    "state": {
+      "показ.owner": {
+        "value": "Тимур",
+        "support": [
+          2
+        ]
+      },
+      "показ.due": {
+        "value": "13 июня",
+        "support": [
+          3
+        ]
+      },
+      "обзор.owner": {
+        "value": "Алиса",
+        "support": [
+          6,
+          7
+        ]
+      },
+      "обзор.due": {
+        "value": "10 июня",
+        "support": [
+          1
+        ]
+      }
+    }
+  }
+]
