@@ -53,7 +53,7 @@ const Trace = (() => {
     const s=e.raw;
     if (/отменя|сним[ае]|снят|сняли|аннулир|больше не отвечает|не назначен|без (?:срок|дат|дедлайн|ответственн|исполнител)|никто не отвечает|убираем (?:дат|срок|исполнител)|отменили|нет (?:срок|дедлайн)/.test(s)) return 'clear';
     if (/^(?:нет|не[ ,!]|не$|пас[ ,!]|против|неа|отбой|отклони|отклоня|отказыва|оставим|оставляем|сохраняем|без изменений|ничего не|давайте без)|не переносим|не двига|не подойд|не пойдет|не вывезу/.test(s)) return 'no';
-    if (/^напомн|раньше|кто-нибудь|висит|цитирую|запись|говорили|обсуждали/.test(s)) return 'noise';
+    if (/^напомн|раньше|кто-нибудь|висит|цитирую|запись|(?:^| )говорили|обсуждали/.test(s)) return 'noise';
     if (e.value && /\?|предлага|давайте|как насчет|может|(?:^| )мб |(?:^| )го |могу |если бы|как вам|есть иде|есть предлож|голосую|хотел|попробуем/.test(s)) return 'ask';
     if (/^(?:ок(?:ей)?|да|ага|хорошо|идет|договорились|принято|соглас[еоан]|подтвержда|давай|утверд|по рукам|устраивает|поддерж|берем|пусть будет|так и сделаем|фиксируем)/.test(s) && !e.topic && !e.times.length) return 'yes';
     if (e.value && (e.topic || e.times.length || /беру|сделаю|на мне|подхвачу|отвеча|возьму|пишу/.test(s))) return 'set';
@@ -76,7 +76,8 @@ const Trace = (() => {
     const scores=s.map((b,j)=>b+z[j]/(Math.sqrt(norm)||1));
     const max=Math.max(...scores);
     const probs=scores.map(x=>Math.exp(x-max));
-    return {act:model.classes[scores.indexOf(max)],p:1/probs.reduce((a,b)=>a+b,0)};
+    return {act:model.classes[scores.indexOf(max)],p:1/probs.reduce((a,b)=>a+b,0),
+            polarity: scores[model.classes.indexOf('yes')]-scores[model.classes.indexOf('no')]};
   }
 
   function predict(input,model,method='hybrid',threshold=model?.threshold,actions=null) {
@@ -96,6 +97,13 @@ const Trace = (() => {
       const ml=model && !actions && !['rule','last'].includes(method) ? learned(e.masked,model):null;
       let act=actions?actions[j]:method==='rule'?vote:method==='last'?(e.value?'set':'noise'):
         method==='linear'?ml.act:ml.p>=threshold?ml.act:vote;
+      // A short explicit response with no new slot can resolve an offer.
+      // Compare only the two polarity logits when neither classifier has a usable answer.
+      if ((method==='hybrid'||method==='unlinked') && proposal && ref &&
+          !e.topic && !e.times.length && !e.names.length && act==='noise' &&
+          e.raw.split(' ').length<=5 && !e.raw.includes('?')) {
+        act=ml.polarity>0?'yes':'no';
+      }
       const event={id,topic,key,act,value:e.value||null,result:'ignored',ref};
       if (act==='yes'||act==='no') {
         event.value=null;
