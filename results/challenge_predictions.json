@@ -1,0 +1,4300 @@
+{
+  "last": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "пятница",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": "Дима",
+          "support": [
+            2
+          ]
+        },
+        "презентация.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "демо.owner": {
+          "value": "Дима",
+          "support": [
+            3
+          ]
+        },
+        "демо.due": {
+          "value": "26 декабря",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "сайт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": "Кирилл",
+          "support": [
+            4
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "релиз.owner": {
+          "value": null,
+          "support": []
+        },
+        "релиз.due": {
+          "value": "30 декабря",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": "пятница",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "дизайн.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "видео.owner": {
+          "value": "Кирилл",
+          "support": [
+            3
+          ]
+        },
+        "видео.due": {
+          "value": "15 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "смета.owner": {
+          "value": "Кирилл",
+          "support": [
+            3
+          ]
+        },
+        "смета.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "тесты.owner": {
+          "value": "Лена",
+          "support": [
+            1
+          ]
+        },
+        "тесты.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "макет.owner": {
+          "value": null,
+          "support": []
+        },
+        "макет.due": {
+          "value": "пятница",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "27 декабря",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 0,
+      "state": {
+        "договор.owner": {
+          "value": "Кирилл",
+          "support": [
+            3
+          ]
+        },
+        "договор.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "афиша.owner": {
+          "value": null,
+          "support": []
+        },
+        "афиша.due": {
+          "value": "среда",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "прототип.owner": {
+          "value": "Дима",
+          "support": [
+            3
+          ]
+        },
+        "прототип.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "статья.owner": {
+          "value": "Аня",
+          "support": [
+            4
+          ]
+        },
+        "статья.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "ролик.owner": {
+          "value": null,
+          "support": []
+        },
+        "ролик.due": {
+          "value": "9 января",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": "Аня",
+          "support": [
+            5
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "встреча.owner": {
+          "value": null,
+          "support": []
+        },
+        "встреча.due": {
+          "value": "пятница",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "слайды.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "слайды.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": null,
+          "support": []
+        },
+        "презентация.due": {
+          "value": "16 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сборка.owner": {
+          "value": null,
+          "support": []
+        },
+        "сборка.due": {
+          "value": "понедельник",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "бюджет.owner": {
+          "value": "Лена",
+          "support": [
+            4
+          ]
+        },
+        "бюджет.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "доклад.owner": {
+          "value": "Аня",
+          "support": [
+            2
+          ]
+        },
+        "доклад.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": []
+        },
+        "сайт.due": {
+          "value": "пятница",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 0,
+      "state": {
+        "план.owner": {
+          "value": "Дима",
+          "support": [
+            3
+          ]
+        },
+        "план.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": "среда",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 0,
+      "state": {
+        "пост.owner": {
+          "value": "Кирилл",
+          "support": [
+            3
+          ]
+        },
+        "пост.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "воскресенье",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "таблица.owner": {
+          "value": "Аня",
+          "support": [
+            3
+          ]
+        },
+        "таблица.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "10 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    }
+  ],
+  "rule": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "25 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": "Дима",
+          "support": [
+            2,
+            4
+          ]
+        },
+        "презентация.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "26 декабря",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "сайт.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "сайт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": "Кирилл",
+          "support": [
+            4
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "релиз.owner": {
+          "value": null,
+          "support": []
+        },
+        "релиз.due": {
+          "value": null,
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": "среда",
+          "support": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "дизайн.owner": {
+          "value": "Аня",
+          "support": [
+            1
+          ]
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "12 января",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "смета.owner": {
+          "value": null,
+          "support": []
+        },
+        "смета.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "тесты.owner": {
+          "value": "Лена",
+          "support": [
+            1
+          ]
+        },
+        "тесты.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "макет.owner": {
+          "value": null,
+          "support": []
+        },
+        "макет.due": {
+          "value": "пятница",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "27 декабря",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "договор.owner": {
+          "value": "Кирилл",
+          "support": [
+            1
+          ]
+        },
+        "договор.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "афиша.owner": {
+          "value": null,
+          "support": []
+        },
+        "афиша.due": {
+          "value": "вторник",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "прототип.owner": {
+          "value": null,
+          "support": [
+            3
+          ]
+        },
+        "прототип.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "статья.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "статья.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "ролик.owner": {
+          "value": null,
+          "support": []
+        },
+        "ролик.due": {
+          "value": "8 января",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": "Дима",
+          "support": [
+            2,
+            5
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "встреча.owner": {
+          "value": null,
+          "support": []
+        },
+        "встреча.due": {
+          "value": "пятница",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "слайды.owner": {
+          "value": "Аня",
+          "support": [
+            2
+          ]
+        },
+        "слайды.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "презентация.owner": {
+          "value": null,
+          "support": []
+        },
+        "презентация.due": {
+          "value": "19 января",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сборка.owner": {
+          "value": null,
+          "support": []
+        },
+        "сборка.due": {
+          "value": "понедельник",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "бюджет.owner": {
+          "value": "Лена",
+          "support": [
+            4
+          ]
+        },
+        "бюджет.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": []
+        },
+        "сайт.due": {
+          "value": "18 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "план.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "план.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "пост.owner": {
+          "value": "Кирилл",
+          "support": [
+            3,
+            4
+          ]
+        },
+        "пост.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "суббота",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "таблица.owner": {
+          "value": "Аня",
+          "support": [
+            3
+          ]
+        },
+        "таблица.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "10 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    }
+  ],
+  "linear": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": null,
+          "support": []
+        },
+        "презентация.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "демо.owner": {
+          "value": "Дима",
+          "support": [
+            3
+          ]
+        },
+        "демо.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": []
+        },
+        "сайт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": "Аня",
+          "support": [
+            1
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "релиз.owner": {
+          "value": null,
+          "support": []
+        },
+        "релиз.due": {
+          "value": null,
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": "понедельник",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "14 января",
+          "support": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "смета.owner": {
+          "value": null,
+          "support": []
+        },
+        "смета.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "тесты.owner": {
+          "value": "Лена",
+          "support": [
+            1
+          ]
+        },
+        "тесты.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "макет.owner": {
+          "value": null,
+          "support": []
+        },
+        "макет.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "28 декабря",
+          "support": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "договор.owner": {
+          "value": "Кирилл",
+          "support": [
+            1
+          ]
+        },
+        "договор.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "афиша.owner": {
+          "value": null,
+          "support": []
+        },
+        "афиша.due": {
+          "value": "вторник",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "прототип.owner": {
+          "value": null,
+          "support": [
+            3
+          ]
+        },
+        "прототип.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "статья.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "статья.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "ролик.owner": {
+          "value": null,
+          "support": []
+        },
+        "ролик.due": {
+          "value": "6 января",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": [
+            1
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "встреча.owner": {
+          "value": null,
+          "support": []
+        },
+        "встреча.due": {
+          "value": "пятница",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "слайды.owner": {
+          "value": null,
+          "support": []
+        },
+        "слайды.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "презентация.owner": {
+          "value": null,
+          "support": []
+        },
+        "презентация.due": {
+          "value": "19 января",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сборка.owner": {
+          "value": null,
+          "support": []
+        },
+        "сборка.due": {
+          "value": "понедельник",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "бюджет.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "бюджет.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": []
+        },
+        "сайт.due": {
+          "value": "18 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "план.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "план.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "пост.owner": {
+          "value": "Кирилл",
+          "support": [
+            3,
+            4
+          ]
+        },
+        "пост.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "воскресенье",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "таблица.owner": {
+          "value": "Лена",
+          "support": [
+            1
+          ]
+        },
+        "таблица.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "8 января",
+          "support": [
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "unlinked": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "25 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": "Дима",
+          "support": [
+            2,
+            4
+          ]
+        },
+        "презентация.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "26 декабря",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "сайт.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "сайт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": "Кирилл",
+          "support": [
+            4
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "релиз.owner": {
+          "value": null,
+          "support": []
+        },
+        "релиз.due": {
+          "value": null,
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": "среда",
+          "support": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "12 января",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "смета.owner": {
+          "value": null,
+          "support": []
+        },
+        "смета.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "тесты.owner": {
+          "value": "Лена",
+          "support": [
+            1
+          ]
+        },
+        "тесты.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "макет.owner": {
+          "value": null,
+          "support": []
+        },
+        "макет.due": {
+          "value": "пятница",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "27 декабря",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "договор.owner": {
+          "value": "Кирилл",
+          "support": [
+            1
+          ]
+        },
+        "договор.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "афиша.owner": {
+          "value": null,
+          "support": []
+        },
+        "афиша.due": {
+          "value": "вторник",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "прототип.owner": {
+          "value": null,
+          "support": [
+            3
+          ]
+        },
+        "прототип.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "статья.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "статья.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "ролик.owner": {
+          "value": null,
+          "support": []
+        },
+        "ролик.due": {
+          "value": "8 января",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": "Дима",
+          "support": [
+            2,
+            4
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "встреча.owner": {
+          "value": null,
+          "support": []
+        },
+        "встреча.due": {
+          "value": "пятница",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "слайды.owner": {
+          "value": "Аня",
+          "support": [
+            2
+          ]
+        },
+        "слайды.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "презентация.owner": {
+          "value": null,
+          "support": []
+        },
+        "презентация.due": {
+          "value": "19 января",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сборка.owner": {
+          "value": null,
+          "support": []
+        },
+        "сборка.due": {
+          "value": "понедельник",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "бюджет.owner": {
+          "value": "Лена",
+          "support": [
+            4
+          ]
+        },
+        "бюджет.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": []
+        },
+        "сайт.due": {
+          "value": "пятница",
+          "support": [
+            4,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "план.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "план.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "пост.owner": {
+          "value": "Кирилл",
+          "support": [
+            3,
+            4
+          ]
+        },
+        "пост.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "воскресенье",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "таблица.owner": {
+          "value": "Аня",
+          "support": [
+            3
+          ]
+        },
+        "таблица.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "10 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    }
+  ],
+  "hybrid": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "25 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": "Дима",
+          "support": [
+            2,
+            4
+          ]
+        },
+        "презентация.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "26 декабря",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "сайт.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "сайт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": "Кирилл",
+          "support": [
+            4
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "релиз.owner": {
+          "value": null,
+          "support": []
+        },
+        "релиз.due": {
+          "value": null,
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": "среда",
+          "support": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "12 января",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "смета.owner": {
+          "value": null,
+          "support": []
+        },
+        "смета.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "тесты.owner": {
+          "value": "Лена",
+          "support": [
+            1
+          ]
+        },
+        "тесты.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "макет.owner": {
+          "value": null,
+          "support": []
+        },
+        "макет.due": {
+          "value": "пятница",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "27 декабря",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "договор.owner": {
+          "value": "Кирилл",
+          "support": [
+            1
+          ]
+        },
+        "договор.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "афиша.owner": {
+          "value": null,
+          "support": []
+        },
+        "афиша.due": {
+          "value": "вторник",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "прототип.owner": {
+          "value": null,
+          "support": [
+            3
+          ]
+        },
+        "прототип.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "статья.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "статья.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "ролик.owner": {
+          "value": null,
+          "support": []
+        },
+        "ролик.due": {
+          "value": "8 января",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": "Дима",
+          "support": [
+            2,
+            5
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "встреча.owner": {
+          "value": null,
+          "support": []
+        },
+        "встреча.due": {
+          "value": "пятница",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "слайды.owner": {
+          "value": "Аня",
+          "support": [
+            2
+          ]
+        },
+        "слайды.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "презентация.owner": {
+          "value": null,
+          "support": []
+        },
+        "презентация.due": {
+          "value": "19 января",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сборка.owner": {
+          "value": null,
+          "support": []
+        },
+        "сборка.due": {
+          "value": "понедельник",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "бюджет.owner": {
+          "value": "Лена",
+          "support": [
+            4
+          ]
+        },
+        "бюджет.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": []
+        },
+        "сайт.due": {
+          "value": "18 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "план.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "план.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "пост.owner": {
+          "value": "Кирилл",
+          "support": [
+            3,
+            4
+          ]
+        },
+        "пост.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "воскресенье",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "таблица.owner": {
+          "value": "Аня",
+          "support": [
+            3
+          ]
+        },
+        "таблица.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "10 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    }
+  ],
+  "encoder": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "25 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": "Дима",
+          "support": [
+            1
+          ]
+        },
+        "презентация.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": [
+            1
+          ]
+        },
+        "сайт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": "Аня",
+          "support": [
+            1
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "релиз.owner": {
+          "value": null,
+          "support": []
+        },
+        "релиз.due": {
+          "value": null,
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": "среда",
+          "support": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "дизайн.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "15 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "смета.owner": {
+          "value": null,
+          "support": []
+        },
+        "смета.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "тесты.owner": {
+          "value": "Лена",
+          "support": [
+            1
+          ]
+        },
+        "тесты.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "макет.owner": {
+          "value": null,
+          "support": []
+        },
+        "макет.due": {
+          "value": "пятница",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "отчёт.owner": {
+          "value": null,
+          "support": []
+        },
+        "отчёт.due": {
+          "value": "27 декабря",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "договор.owner": {
+          "value": "Кирилл",
+          "support": [
+            1
+          ]
+        },
+        "договор.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "афиша.owner": {
+          "value": null,
+          "support": []
+        },
+        "афиша.due": {
+          "value": "вторник",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "прототип.owner": {
+          "value": null,
+          "support": [
+            3
+          ]
+        },
+        "прототип.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "статья.owner": {
+          "value": null,
+          "support": [
+            3
+          ]
+        },
+        "статья.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "ролик.owner": {
+          "value": null,
+          "support": []
+        },
+        "ролик.due": {
+          "value": "8 января",
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "отчёт.owner": {
+          "value": "Дима",
+          "support": [
+            2,
+            5
+          ]
+        },
+        "отчёт.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "встреча.owner": {
+          "value": null,
+          "support": []
+        },
+        "встреча.due": {
+          "value": "пятница",
+          "support": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "слайды.owner": {
+          "value": "Лена",
+          "support": [
+            3
+          ]
+        },
+        "слайды.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "презентация.owner": {
+          "value": null,
+          "support": []
+        },
+        "презентация.due": {
+          "value": "16 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сборка.owner": {
+          "value": null,
+          "support": []
+        },
+        "сборка.due": {
+          "value": "понедельник",
+          "support": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "бюджет.owner": {
+          "value": "Дима",
+          "support": [
+            2
+          ]
+        },
+        "бюджет.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "доклад.owner": {
+          "value": null,
+          "support": []
+        },
+        "доклад.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "сайт.owner": {
+          "value": null,
+          "support": []
+        },
+        "сайт.due": {
+          "value": "18 декабря",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 0,
+      "joint": 0,
+      "evidence": 0,
+      "state": {
+        "план.owner": {
+          "value": "Лена",
+          "support": [
+            2,
+            3
+          ]
+        },
+        "план.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "дизайн.owner": {
+          "value": null,
+          "support": []
+        },
+        "дизайн.due": {
+          "value": null,
+          "support": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "пост.owner": {
+          "value": "Кирилл",
+          "support": [
+            3,
+            4
+          ]
+        },
+        "пост.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "видео.owner": {
+          "value": null,
+          "support": []
+        },
+        "видео.due": {
+          "value": "суббота",
+          "support": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "таблица.owner": {
+          "value": "Аня",
+          "support": [
+            3
+          ]
+        },
+        "таблица.due": {
+          "value": null,
+          "support": []
+        }
+      }
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 1,
+      "joint": 1,
+      "evidence": 1,
+      "state": {
+        "демо.owner": {
+          "value": null,
+          "support": []
+        },
+        "демо.due": {
+          "value": "10 января",
+          "support": [
+            4
+          ]
+        }
+      }
+    }
+  ],
+  "qwen": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "25 декабря"
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Дима"
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Кирилл"
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "среда"
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Аня"
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "12 января"
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 0,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "пятница"
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "28 декабря"
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Кирилл"
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "вторник"
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 0,
+      "prediction": "8 января"
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Дима"
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Аня"
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "19 января"
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "четверг"
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "20 декабря"
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Дима"
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Кирилл"
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "суббота"
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Аня"
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "10 января"
+    }
+  ],
+  "reverse": [
+    {
+      "id": "free-01",
+      "pair": "free-01",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "25 декабря"
+    },
+    {
+      "id": "free-02",
+      "pair": "free-02",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-03",
+      "pair": "free-03",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-04",
+      "pair": "free-04",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Дима"
+    },
+    {
+      "id": "free-05",
+      "pair": "free-05",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Кирилл"
+    },
+    {
+      "id": "free-06",
+      "pair": "free-06",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-07",
+      "pair": "free-07",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "среда"
+    },
+    {
+      "id": "free-08",
+      "pair": "free-08",
+      "kind": "free",
+      "focus": 0,
+      "prediction": null
+    },
+    {
+      "id": "free-09",
+      "pair": "free-09",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "12 января"
+    },
+    {
+      "id": "free-10",
+      "pair": "free-10",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-11",
+      "pair": "free-11",
+      "kind": "free",
+      "focus": 0,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-12",
+      "pair": "free-12",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "пятница"
+    },
+    {
+      "id": "free-13",
+      "pair": "free-13",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "28 декабря"
+    },
+    {
+      "id": "free-14",
+      "pair": "free-14",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Кирилл"
+    },
+    {
+      "id": "free-15",
+      "pair": "free-15",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "вторник"
+    },
+    {
+      "id": "free-16",
+      "pair": "free-16",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-17",
+      "pair": "free-17",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-18",
+      "pair": "free-18",
+      "kind": "free",
+      "focus": 0,
+      "prediction": "8 января"
+    },
+    {
+      "id": "free-19",
+      "pair": "free-19",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Дима"
+    },
+    {
+      "id": "free-20",
+      "pair": "free-20",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-21",
+      "pair": "free-21",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Аня"
+    },
+    {
+      "id": "free-22",
+      "pair": "free-22",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "19 января"
+    },
+    {
+      "id": "free-23",
+      "pair": "free-23",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "четверг"
+    },
+    {
+      "id": "free-24",
+      "pair": "free-24",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Лена"
+    },
+    {
+      "id": "free-25",
+      "pair": "free-25",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-26",
+      "pair": "free-26",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "20 декабря"
+    },
+    {
+      "id": "free-27",
+      "pair": "free-27",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Дима"
+    },
+    {
+      "id": "free-28",
+      "pair": "free-28",
+      "kind": "free",
+      "focus": 1,
+      "prediction": null
+    },
+    {
+      "id": "free-29",
+      "pair": "free-29",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Кирилл"
+    },
+    {
+      "id": "free-30",
+      "pair": "free-30",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "суббота"
+    },
+    {
+      "id": "free-31",
+      "pair": "free-31",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "Аня"
+    },
+    {
+      "id": "free-32",
+      "pair": "free-32",
+      "kind": "free",
+      "focus": 1,
+      "prediction": "10 января"
+    }
+  ]
+}
