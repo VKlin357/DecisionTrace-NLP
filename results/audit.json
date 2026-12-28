@@ -1,0 +1,108 @@
+{
+  "splits": {
+    "train": {
+      "games": 35,
+      "fragments": 887,
+      "edges": 9912
+    },
+    "dev": {
+      "games": 6,
+      "fragments": 105,
+      "edges": 1231
+    },
+    "test": {
+      "games": 4,
+      "fragments": 109,
+      "edges": 1128
+    }
+  },
+  "distinct_directed_spans": 1126,
+  "repeated_groups_with_multiple_labels": 2,
+  "all_game_resamples": 256,
+  "whole_game_delta_quantiles_pp": [
+    -0.2625,
+    1.8273
+  ],
+  "drop_one_model_correct": {
+    "roberta_17": 883,
+    "roberta_31": 877,
+    "roberta_53": 886,
+    "deberta_17": 879,
+    "deberta_31": 887,
+    "deberta_53": 880
+  },
+  "primary": {
+    "correct": 885,
+    "accuracy": 78.457,
+    "macro_f1": 58.974
+  },
+  "official": 0.7845744680851063,
+  "min_probability_gap": 3.4e-05,
+  "without_train_matches": {
+    "excluded": 17,
+    "remaining": 1111,
+    "hits": 869,
+    "accuracy": 78.2178
+  },
+  "without_train_or_dev_matches": {
+    "excluded": 17,
+    "remaining": 1111,
+    "hits": 869,
+    "accuracy": 78.2178
+  },
+  "without_repeated_spans": {
+    "excluded": 4,
+    "remaining": 1124,
+    "hits": 883,
+    "accuracy": 78.5587
+  },
+  "without_both": {
+    "excluded": 21,
+    "remaining": 1107,
+    "hits": 867,
+    "accuracy": 78.3198
+  },
+  "leave_one_game_out": {
+    "pilot02": {
+      "n": 831,
+      "graph": 650,
+      "local": 639,
+      "delta_pp": 1.3237
+    },
+    "s1-league3-game3": {
+      "n": 882,
+      "graph": 682,
+      "local": 673,
+      "delta_pp": 1.0204
+    },
+    "s2-league4-game2": {
+      "n": 627,
+      "graph": 512,
+      "local": 511,
+      "delta_pp": 0.1595
+    },
+    "s2-leagueM-game4": {
+      "n": 1044,
+      "graph": 811,
+      "local": 799,
+      "delta_pp": 1.1494
+    }
+  },
+  "qwen_test_ties": {
+    "qwen": {
+      "ties": 8,
+      "first": 200,
+      "last": 198
+    },
+    "reverse": {
+      "ties": 9,
+      "first": 205,
+      "last": 207
+    },
+    "few": {
+      "ties": 5,
+      "first": 182,
+      "last": 181
+    }
+  }
+}

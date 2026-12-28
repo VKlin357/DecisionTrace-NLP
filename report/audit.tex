@@ -1,0 +1,35 @@
+\appendix
+\section{Verification of the reported scores}
+We conducted the following checks after the primary evaluation. They use the saved predictions and do not change the ensemble, the selected epochs or the official test set.
+
+\subsection{Data and evaluation}
+We checked the six original STAC files and the evaluation program against their recorded checksums. Replacing both label columns and the relation type with blanks, renaming speaker IDs consistently and removing token annotations left every model input unchanged. An independent enumeration of adjacent edges reproduced all four channels. We found no shared games or identical complete sequences of local inputs between splits.
+
+A second implementation computed softmax, averaged all six probability vectors and selected the largest entry for each row. It reproduced every prediction. The official scorer recovered 100\% on copied gold labels, 0\% after rotating every label to a different class, and 1,127/1,128 when only one answer was changed. On the actual predictions it returned 885/1,128, with no ties in the ensemble's top score.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Rows included in scoring & Correct & Total & Accuracy (\%)\\
+\midrule
+All official test rows & 885 & 1,128 & 78.46\\
+Exclude local matches to training & 869 & 1,111 & 78.22\\
+Exclude both occurrences of each repeated span pair & 883 & 1,124 & 78.56\\
+Apply both exclusions & 867 & 1,107 & 78.32\\
+\bottomrule
+\end{tabular}
+\caption{Post hoc sensitivity checks on fixed predictions. Only the first row uses the full published test denominator. The exclusions affect scoring alone.}
+\end{table}
+
+A local match requires both marked text inputs and all local features to agree exactly before tokenization. Seventeen test rows match a training input, often short refusals followed by thanks. Two directed span pairs occur twice with different gold labels. We preserve these rows because they are part of the task.
+
+\subsection{Sensitivity to models and games}
+Removing one of the six networks at a time gives 877 to 887 correct labels (77.75--78.63\%). None of these post hoc variants replaces the prespecified ensemble. The strongest single graph run scores 76.86\%.
+
+The interval in Section 6.1 samples subdocuments. To examine dependence within games we also enumerated all $4^4=256$ ordered samples of four games with replacement. For each draw we divided the difference in correct counts by the number of sampled edges. The empirical 2.5th and 97.5th percentiles for graph minus local accuracy are $-0.26$ and $+1.83$ points. With just four games this is a sensitivity check. The direction of the gain is uncertain for new games.
+
+\subsection{Russian labels and answer selection}
+An independent parser using the generation vocabulary recovered all four values and their supporting turns for all 2,640 template-generated dialogues. This checks internal consistency. The separate 32 scenarios still require human review. Ties in the highest allowed digit score occurred in 8, 9 and 5 main-test cases for Qwen's original, reversed and two-example prompts. The implemented first-index rule yields 200, 205 and 182 hits. Choosing the last tied digit would give 198, 207 and 181.
+
+Run \texttt{python -m study.crosscheck} to repeat the numerical checks. The archived results allow verification from exported scores. Exact replication of training requires a fresh GPU run.
