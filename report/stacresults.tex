@@ -1,0 +1,44 @@
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Approach & Seed & Epoch & Dev (\%) & Hits & Test (\%) & Macro-F1 \\
+\midrule
+Always query & --- & --- & 49.23 & 558 & 49.47 & 6.02\\
+\midrule
+RoBERTa pair & 17 & 3 & 73.84 & 856 & 75.89 & 53.57\\
+RoBERTa graph & 17 & 4 & 74.49 & 851 & 75.44 & 53.40\\
+RoBERTa graph & 31 & 5 & 74.49 & 867 & 76.86 & 57.68\\
+RoBERTa graph & 53 & 4 & 75.14 & 856 & 75.89 & 55.98\\
+RoBERTa graph ensemble & --- & --- & 74.98 & 870 & 77.13 & 57.41\\
+\midrule
+DeBERTa pair & 17 & 5 & 70.84 & 837 & 74.20 & 50.70\\
+DeBERTa graph & 17 & 5 & 71.73 & 852 & 75.53 & 52.31\\
+DeBERTa graph & 31 & 5 & 72.87 & 851 & 75.44 & 52.28\\
+DeBERTa graph & 53 & 5 & 72.62 & 852 & 75.53 & 52.77\\
+DeBERTa graph ensemble & --- & --- & 72.79 & 868 & 76.95 & 54.46\\
+\midrule
+Six local heads & --- & --- & 74.09 & 874 & 77.48 & 57.47\\
+\textbf{Six graph heads} & --- & --- & 75.55 & 885 & 78.46 & 58.97\\
+\bottomrule
+\end{tabular}
+\caption{Development and test accuracy on English STAC. Hits count correct labels out of 1,128. Macro-F1 is on the test set in percent. Every ensemble averages probabilities before classification. Epochs were selected on development data.}
+\end{table}
+
+\input{comparison}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Game & Links & Local hits & Graph hits & Net change & Accuracy (\%)\\
+\midrule
+pilot02 & 297 & 235 & 235 & 0 & 79.12\\
+s1-league3-game3 & 246 & 201 & 203 & $+2$ & 82.52\\
+s2-league4-game2 & 501 & 363 & 373 & $+10$ & 74.45\\
+s2-leagueM-game4 & 84 & 75 & 74 & $-1$ & 88.10\\
+\bottomrule
+\end{tabular}
+\caption{Correct predictions from the same six models before and after the graph update. The last column gives graph accuracy. Overall accuracy weights each game by its number of annotated links.}
+\end{table}
+\input{pergame}

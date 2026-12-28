@@ -6,8 +6,8 @@
 \definecolor{ink}{HTML}{11625A}
 \definecolor{mist}{HTML}{E8F3EF}
 \definecolor{slate}{HTML}{42575E}
-\definecolor{gold}{HTML}{C38727}
-\hypersetup{colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink,pdftitle={DecisionTrace - Tracking commitments in Russian team chats},pdfauthor={DecisionTrace team}}
+\definecolor{gold}{HTML}{AC6822}
+\hypersetup{colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink,pdftitle={DecisionTrace - Reply structure in multi-party dialogue},pdfauthor={DecisionTrace team}}
 \setlength{\textwidth}{426pt}
 \setlength{\oddsidemargin}{13.5pt}
 \setlength{\textheight}{692pt}
@@ -19,24 +19,25 @@
 \renewcommand{\arraystretch}{1.17}
 \makeatletter
 \def\ps@trace{\def\@oddhead{\small\sffamily\color{ink}\textbf{DecisionTrace}\hfill\color{slate}ITMO \enspace / \enspace NLP Course \enspace / \enspace Autumn 2026}
-\def\@oddfoot{\small\color{slate}\sffamily Russian dialogue state tracking\hfill\thepage}
+\def\@oddfoot{\small\color{slate}\sffamily Reply structure in multi-party dialogue\hfill\thepage}
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
 \makeatother
 \pagestyle{trace}
 \input{code}
-\title{\textcolor{ink}{\textbf{DecisionTrace}}\\[4pt]\Large Tracking commitments in Russian team chats}
+\title{\textcolor{ink}{\textbf{DecisionTrace}}\\[4pt]\Large When does reply structure help in multi-party dialogue?}
 \author{DecisionTrace project group}
 \date{ITMO University \enspace$\cdot$\enspace NLP Course \enspace$\cdot$\enspace Autumn 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-When two proposals are open, a short reply such as \ru{«да»} can change either a deadline or an assignment. We introduce 1,160 pairs of synthetic Russian chats in which one reply changes exactly one decision. On 480 held-out dialogues, our rule-based tracker recovers the target value and its evidence in 438 cases (91.25\%). Removing explicit reply links reduces target accuracy by 7.29 percentage points. All 42 target errors of the rule system involve two unseen approval phrases. On 32 additional, less constrained written scenarios, Qwen3-8B resolves 29 targets and the rule tracker resolves 24. This reversal limits the interpretation of results on generated data. \projectcode.
+A short approval can settle the wrong proposal if a system ignores its addressee. We test two uses of reply structure. Our network labels a link using adjacent links in a dialogue graph. \input{headline}
+A Russian tracker uses replies to update a task owner or deadline. Rules recover 438 of 480 target fields in generated chats, compared with 403 after removing links. With identical words and swapped links, rules solve both versions of 143 out of 160 pairs. \projectcode.
 \end{abstract}
 
 \section{Introduction}
-A team agrees to send a newsletter on 20 May. Someone proposes moving it to 9 May. Another participant asks whether Oleg should write a post. A short reply arrives. A summary that ignores the reply target can reassign the post while leaving the newsletter date unchanged. Both mistakes are plausible even if every name and date was extracted correctly.
+A team agrees to send a newsletter on 20 May. Someone proposes moving it to 9 May. Another participant asks whether Oleg should write a post. The reply \ru{«пусть будет так»} could confirm either change. A system can recognize every date and name and still update the wrong field.
 
-We ask how much explicit reply links contribute to tracking the latest agreement. Our tracker separates pending proposals from committed values and returns the message numbers that support a decision. A paired test checks whether changing a single reply changes the answer in the correct direction. The same state transitions can be driven by rules, a character classifier or a Russian language encoder.
+We separate two questions. Does the structure around a link help identify its meaning when the endpoints are known? Does following the link help update the correct commitment? The first question has an external benchmark in English. The second requires controlled Russian examples with reference decisions. The studies share a graph architecture and have separate training data, labels and evaluation criteria.
 
 \begin{table}[h]
 \centering\small
@@ -51,136 +52,176 @@ Turn & Message or alternative & Effect on the newsletter \\
 7b $\to$ 5 & \ru{пусть будет так} & Adopt 9 May, cite 5 and 7\\
 \bottomrule
 \end{tabular}
-\caption{Selected turns from test pair 0001. Only one version of turn 7 occurs in each chat. A later unconfirmed suggestion of 5 May changes neither answer.}
+\caption{Selected turns from test pair 0001. Each chat contains only one version of turn 7. A later unconfirmed suggestion of 5 May changes neither answer.}
 \end{table}
 \subsection{Team}
 \input{team}
 \newpage
 
-\section{Related Work}\label{sec:related}
-\textbf{Dialogue state tracking.} \citet{trade} introduced TRADE, which uses a shared encoder, a slot gate and a copy mechanism to generate slot values. On the five-domain MultiWOZ evaluation they report 48.62\% joint goal accuracy and 96.92\% slot accuracy (Table 2). The gap illustrates why getting individual fields right can hide failures of the full state. We measure both the decision affected by the reply and the joint state at the end of the conversation.
+\section{Related Work}
+\textbf{Classifying links in dialogue.} \citet{stac} annotate the structure of multi-party negotiations. \citet{ssa} use edge-centric graph updates for dialogue parsing, including structure prediction. Our narrower question assumes a supplied graph. We represent each annotated relation as a node, aggregate four types of neighbours and supervise a local classifier alongside the graph output. That local output makes it possible to measure how often neighbouring links change a decision within the same trained network.
 
-\textbf{Russian dialogue.} \citet{multi} provide multilingual evaluation data in four languages, including Russian. On the Russian portion of Multi2WOZ, their zero-shot transfer experiment reports 1.40\% joint accuracy for XLM-R and 6.57\% for translation language modelling with monolingual response selection on subtitles (Table 3). The task transfers an English-trained system across languages. Our participants, dates and task names are in Russian throughout, and the evaluation deliberately varies the wording.
+\citet{li} report 58.4\% relation accuracy on STAC with 50 examples. The 2025 DISRPT release reprocessed STAC and mapped source labels into a common taxonomy \citep{disrpt}. This changes the task. We compare scores on that release alone.
 
-\textbf{Updates and unresolved facts.} LongMemEval tests 500 questions across five memory abilities including knowledge updates and abstention \citep{memory}. Its authors separate indexing, retrieval and reading. In a short chat the relevant turns fit in context. The problem we isolate is deciding which of the available facts remain valid when a change is proposed, rejected or cancelled.
+\textbf{Published baselines on our exact split.} In DISRPT 2025 Task 3, DeDisCo used a pruned Qwen3-4B model, direction, context delimiters and discourse features \citep{dedisco}. Its paper gives 75.80\% for English STAC. The organizers reproduced 77.04\% for the system. Table~\ref{tab:prior} uses the organizers' run consistently.
 
-\textbf{Revision versus retention.} The closely related Intent-Eval study by \citet{intent} contrasts retained and revised requests across 414 source tasks. Its Table 1 reports an eight-model aggregate of 91.73\% for single-turn original requests, 55.43\% for multi-turn originals, 49.88\% for multi-turn revisions and 47.37\% for multi-turn retention. We hold the transcript and reply graph fixed apart from one utterance and evaluate the resulting value together with its provenance. All of these published figures concern different tasks and serve as context for our evaluation.
+\href{https://aclanthology.org/2025.disrpt-1.5/}{HITS} used a Gemma student with rationales from a larger teacher for difficult cases. \href{https://aclanthology.org/2025.disrpt-1.2/}{DiscReT} fine-tuned XLM-RoBERTa-large on pooled data with linguistic features. \href{https://aclanthology.org/2025.disrpt-1.3/}{CLaC} used contrastive training in lower layers and task-specific adapters in upper layers. \href{https://aclanthology.org/2025.disrpt-1.6/}{SeCoRel} fine-tuned a multilingual XLM-RoBERTa classifier. Our approach focuses on the availability of the surrounding graph in STAC.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+System & DeDisCo & HITS & DiscReT & CLaC & SeCoRel\\
+\midrule
+Accuracy (\%) & \textbf{77.04} & 75.89 & 69.50 & 69.68 & 67.91\\
+\bottomrule
+\end{tabular}
+\caption{English STAC, Task 3. Values from Table 4 of \citet{disrpt}. The comparison is specific to one corpus within a multilingual shared task.}
+\label{tab:prior}
+\end{table}
+
+\textbf{Scope of the comparison.} The ranked track required one configuration across corpora, covering a shared inventory of 17 labels. Ensembles were allowed within a total budget of four billion parameters \citep[pp.~3--4]{disrpt}. Our six encoders and heads together use about 929 million parameters. We specialize them to one corpus and the 11 labels observed in its training split. We use the same test rows, label mapping and scorer for this corpus. A multilingual ranking would require evaluation on all participating datasets.
+
+\textbf{Tracking decisions and state.} \citet{inoue} detect decision utterances and rewrite them with context. Their sequence tagger achieves 0.51 F1, compared with 0.42 for sentence classification. Here a proposed change can occur in one turn and be accepted much later. Our output records both turns. A later refusal leaves the current agreement in force.
+
+\citet{trade} report 48.62\% joint goal accuracy and 96.92\% slot accuracy on five MultiWOZ domains. This difference motivates reporting both the target field and the whole state. Russian dialogue work includes Multi2WOZ \citep{multi}, where zero-shot transfer to Russian yielded 1.40\% joint accuracy with XLM-R and 6.57\% with translation language modelling and monolingual response selection. Our Russian test concerns short in-language team conversations with supplied rosters.
+
+\textbf{Revisions and abstention.} LongMemEval tests knowledge updates and abstention among five abilities on 500 questions \citep{memory}. In Intent-Eval, \citet{intent} report eight-model averages of 91.73\% for single-turn originals and 55.43\% for multi-turn originals across 414 source tasks. Multi-turn revision and retention reach 49.88\% and 47.37\%. Our first contrast changes one approval into a refusal. Our second contrast leaves every word fixed and changes only the links. These controls distinguish the effect of reply wording from the effect of its destination.
+\newpage
 
 \section{Model Description}
-\textbf{State.} A dialogue contains turns $x_i=(s_i,u_i,r_i)$, with speaker $s_i$, text $u_i$ and an optional link $r_i<i$. Each known task has an owner and a deadline. For key $k=(\mathrm{task},\mathrm{field})$ the committed state stores $(v_k,E_k)$, initially $(\varnothing,[])$. A separate map $P$ indexes open proposals by their turn number. We process messages in chronological order.
+\subsection{A graph whose nodes are dialogue links}
+For each directed relation $e=(u,v)$, we encode the source and target jointly. In STAC we mark both arguments with brackets inside their respective sentences, using the supplied direction. The prefixes A and B indicate whether the target speaker changes. In Russian chats each message is paired with its explicit parent or, if absent, the previous message. The first message uses an empty parent. Russian outputs describe the act of the target message.
 
-\textbf{Extraction.} The extractor lowercases text, normalizes \ru{ё} to \ru{е} and recognizes task names and participants using a supplied list and common case endings. Date patterns normalize inflected weekdays. A first-person cue can resolve the speaker. If a date and a name co-occur, the date takes precedence. An omitted topic inherits the referenced topic or the most recent active one. This single-action assumption is restrictive in informal text.
-
-\textbf{Transitions.} A direct assignment at $i$ writes $(v,[i])$. A cancellation writes $(\varnothing,[i])$. A proposal stores $P_i=(k,v)$ without updating the decision. A later event for the same key retires the obsolete proposal. A response follows an explicit edge to a pending proposal, including through a neutral linked turn. Without an edge it selects the most recent open proposal. If the referenced proposal is unavailable, the response is ignored.
+We concatenate the first contextual token and the mean of non-padding token states. A projection maps this to 256 dimensions. Another projection embeds local features into 64 dimensions. These include speaker equality, position, lengths and punctuation. STAC also uses sentence boundaries, direction, adjacency and word overlap. A 192-dimensional vector $z_e$ combines both projections. Neither gold relation names nor speaker identities are features.
 
 \begin{figure}[h]
 \centering
 \setlength{\fboxsep}{7pt}
 \newcommand{\stage}[2]{\colorbox{mist}{\parbox[c][34pt][c]{108pt}{\centering\small\textsf{\textbf{\textcolor{ink}{#1}}}\\[2pt]#2}}}
-\stage{1. Ground entities}{Task, field and value}
+\stage{1. Encode a pair}{Text and local features}
 \enspace$\rightarrow$\enspace
-\stage{2. Label the act}{One of six actions}
+\stage{2. Gather context}{Four neighbour sets}
 \enspace$\rightarrow$\enspace
-\stage{3. Resolve the reply}{Update state or wait}
+\stage{3. Predict a label}{Gated residual update}
 \par\smallskip
-\begin{tabular}{@{}llll@{}}
+\begin{tabular}{@{}lcl@{}}
 \toprule
-Example & Input & Pending & Committed\\
+Role relative to $u\!\to\!v$ & Neighbour & Example\\
 \midrule
-Turn 2 & Deadline set & --- & 20 May, $[2]$\\
-Turn 5 & Move to 9 May? & 9 May & 20 May, $[2]$\\
-Turn 7b & Yes, replying to 5 & --- & 9 May, $[5,7]$\\
+Common source & $u\to w$ & Another reply to the offer\\
+Common target & $w\to v$ & Another link into the same reply\\
+Incoming to source & $w\to u$ & The message that prompted the offer\\
+Outgoing from target & $v\to w$ & A follow-up to the reply\\
 \bottomrule
 \end{tabular}
-\caption{From a message to an auditable decision. Only the newsletter field is shown. Turn 6 opens a second proposal under a different key.}
+\caption{Each channel averages the other linked pairs in the same subdocument. The graph is available in full, so a follow-up can provide evidence.}
 \end{figure}
+
+For role $r$, let $N_r(e)$ exclude $e$ and let $d_r=|N_r(e)|$. We concatenate four 64-dimensional averages, each with a log count, then combine the local and contextual representations as follows.
+\[
+ m_r=\left[\frac{\sum_{j\in N_r(e)} W_v z_j}{\max(1,d_r)}\,\bigg\|\,\log(1+d_r)\right],\quad
+ h_e=[z_e\|m_1\|m_2\|m_3\|m_4],
+\]
+\[
+ z'_e=\mathrm{LayerNorm}\big(z_e+\sigma(W_g h_e+b_g)\odot
+                    \mathrm{GELU}(W_h h_e+b_h)\big).
+\]
+A shared linear head predicts the class from $z'_e$ and $z_e$. Training uses cross-entropy on the graph output plus 0.25 times the local loss. Dropout regularizes the projections, messages and output. A separately trained control removes the message block and auxiliary objective. The shared local head is a second diagnostic since its encoder still receives graph supervision.
+
+\subsection{What a neighbouring link contributes}
+Consider a question about a trade, a counteroffer and a short acceptance. The pair containing the counteroffer and the acceptance has an incoming neighbour at the counteroffer. This supplies the original question. A separate reply to the counteroffer contributes through the common-source channel. In contrast, an unrelated negotiation in the same game has no path into this update.
+
+For an empty channel we pass zeros for the message and count. We exclude self-links from the neighbourhood update and keep repeated annotation rows as distinct nodes. The new block adds 186,624 trainable parameters to either English pair model. The two graph models have 125.3M and 184.5M parameters respectively. Their outputs are averaged after softmax, giving the same weight to each seed and each encoder family.
 \newpage
 
-For a resolved reply at $i$ to a proposal at $j$, the update is
+\subsection{Updating commitments in Russian}
+A state entry for a task and field stores a value and supporting turns, initially $(\varnothing,[])$. A separate map holds pending proposals. The extractor normalizes Russian case endings, weekdays and first-person cues. It uses a supplied roster and task list. A date takes precedence when a sentence has both a date and a name. The six dialogue acts are assignment, proposal, acceptance, rejection, cancellation and other speech.
+
+An assignment writes $(v,[i])$ at turn $i$. Cancellation writes $(\varnothing,[i])$. A proposal stores its candidate without committing it. A new assignment, cancellation or proposal for the same key retires the previous offer. An explicit reply follows the referenced proposal, potentially through a neutral turn. Without a link, the state machine chooses the most recent pending offer. An unresolved explicit reference is ignored. For a reply $i$ to a proposal $j$ the update is
 \[
-  (v_k,E_k) \leftarrow
-  \begin{cases}
-     (P_j.\mathrm{value},[j,i]) & \text{if the offer is accepted},\\
-     (v_k,E_k) & \text{if the offer is rejected}.
+  (v_k,E_k)\leftarrow\begin{cases}
+     (P_j.\mathrm{value},[j,i]) & \text{on acceptance},\\
+     (v_k,E_k) & \text{on rejection}.
   \end{cases}
 \]
-Either answer closes the proposal. A rejection preserves the evidence for the original decision. This policy distinguishes a cancelled deadline from a deadline never set, even though both values are empty.
-
-\textbf{Act classification.} Six labels express assignment, proposal, acceptance, rejection, cancellation and other speech. The rule tagger checks cancellation and refusal cues before interpreting a question or a suggestion as an offer. The learned taggers replace task names, people and dates with distinct placeholders. Each predicts a single utterance label. Only the state tracker sees the surrounding history and reply links. The hybrid accepts a high-confidence linear prediction, falls back to rules otherwise and compares the positive and negative logits for unresolved short replies to an explicit offer when no new entity or question is present.
+Either answer closes the proposal. The symbolic tracker operates online. Graph-based act predictions can use later messages, so we evaluate them only on complete transcripts.
 
 \section{Dataset}
-\textbf{Collection.} We generated a scenario and its reference state together, with deterministic random seeds. Every scenario has two tasks, four participants and four possible fields. A randomly selected field is the target. For every scenario we kept the same speakers, links and distractors and replaced the pivotal acceptance by a refusal. The twin order is shuffled. Assertions check that the target values differ, that all other fields are identical and that the options cover the correct answer.
+\textbf{STAC.} We use the public \href{https://github.com/disrpt/sharedtask2025/tree/502127398142a368840d0bde79aa5c6dec0ab642/data/eng.sdrt.stac}{DISRPT 2025 release of English STAC} \citep{stac,disrpt}. Participants negotiate during 45 multiplayer games. Discourse specialists annotated the source dialogues. The 11 observed shared-task classes include queries, comments and explanations. We retain all rows, even repeated span pairs. The most frequent training class, query, accounts for 4,394 of 9,912 links. A game belongs to exactly one split. We construct edges from the supplied token spans and direction. The original annotation names and shared labels are excluded from the input, including at neighbouring edges.
+
+In test, only six links have no adjacent link. Another 164 have one neighbour, 322 have two, 320 have three and 316 have at least four. We count each neighbour once even if two roles apply. The model can therefore use some context for 1,122 links. The original subdocument boundaries prevent exchange across independent examples.
 
 \begin{table}[h]
-\centering
-\begin{tabular}{@{}lrrrrr@{}}
+\centering\small
+\begin{tabular}{@{}lrrr@{\quad}rrr@{}}
 \toprule
-Split & Pairs & Dialogues & Turns & Due targets & Empty targets\\
+&\multicolumn{3}{c}{English STAC}&\multicolumn{3}{c}{Russian decision pairs}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Split & Games & Documents & Links & Pairs & Chats & Turns\\
 \midrule
-Train & 800 & 1,600 & 17,534 & 830 & 266\\
-Development & 120 & 240 & 2,596 & 118 & 40\\
-Test & 240 & 480 & 5,280 & 246 & 80\\
-Additional scenarios & --- & 32 & 127 & 16 & 7\\
+Train & 35 & 887 & 9,912 & 800 & 1,600 & 17,534\\
+Development & 6 & 105 & 1,231 & 120 & 240 & 2,596\\
+Test & 4 & 109 & 1,128 & 240 & 480 & 5,280\\
 \bottomrule
 \end{tabular}
-\caption{Turn counts include both twins. Targets are either deadlines or owners. Empty targets can occur with either field type. Only training data include act labels.}
+\caption{The two tasks have independent labels and models. Russian turn counts include both twins. The routing and free-form controls are separate.}
 \end{table}
 
-\textbf{Six settings.} The test contains 40 pairs each with a routine change, a competing proposal, an initially empty field, a prior cancellation, a delayed answer or an earlier replacement. Distractor assignments, questions and noise can follow the critical reply. Each generated split uses different people, task names, calendar months and wording banks. The generator and the tracker were developed in the same project. Shared conventions and repeated phrases make this a controlled diagnostic.
+\textbf{Russian controls.} Each generated chat tracks two owners and two deadlines. One pivot changes polarity. We shuffle twin order and vary tasks, participants, months and wording banks across splits. Test has 40 pairs each with a routine change, a competing proposal, an empty field, a prior cancellation, a delayed answer or an earlier replacement. The 480 pivots use 20 distinct utterances. Each pair changes one reference value, which is checked automatically.
 
-\textbf{Additional scenarios.} We separately wrote 32 short scenarios with a single scored field, including informal self-assignment, unrelated topics and references to old dates. These AI-assisted examples were fixed before training. They have no independent human validation and cannot estimate performance on users' private conversations.
-
-\textbf{Annotation policy.} Within the generated protocol each participant can accept a proposal. A new accepted offer replaces the previous assignment even if a different participant proposed it. The evidence list contains only the turns establishing the final state. We keep unrelated questions and negative replies in the input, without adding them to the support list. The additional scenarios follow the same evidence convention.
-
-\textbf{Access.} The repository contains \texttt{data/\{train,dev,test\}.jsonl}, the source scenarios in \texttt{data/challenge.txt}, and both data readers. Running \texttt{generate.py} regenerates all paired records. The additional scenarios are stored verbatim.
+We added 160 routing pairs with identical text and two switched reply targets. One offer is approved and the other rejected. Both affected fields change. A further 32 individually written AI-assisted scenarios have one scored field each. These include topic switches and implicit references. No independent human labels are claimed for the Russian sets. See \texttt{data/} for the generated records and \texttt{study/corpus.py} for the external download with checksums.
 \newpage
 \section{Experiments}
 \subsection{Metrics}
-For dialogue $i$, let $a_i$ indicate an exact match between the predicted and reference target values, including an explicit empty option. For $N$ pairs, $a_{j,+}$ and $a_{j,-}$ refer to the accepted and rejected versions of scenario $j$. Our main measures are
+Our primary metric is exact relation accuracy on all STAC test rows, checked with the organizers' \texttt{disrpt\_eval\_2024.py} in relation mode. Macro-F1 averages the 11 class F1 scores with zero for an undefined score. We compare predictions by resampling 109 subdocuments together with all their edges, 10,000 times with seed 2026. A percentile interval describes variation across subdocuments conditional on these games. Only four games appear in test. We report each game separately and avoid treating the 1,128 edges as independent samples.
+
+For Russian pair $j$, let $a_{j,+}$ and $a_{j,-}$ indicate correct target values in the two variants, including an explicit empty value. With $N$ pairs, we use
 \[
-  \mathrm{Target}=\frac{1}{2N}\sum_{i=1}^{2N}a_i,\qquad
-  \mathrm{Both}=\frac{1}{N}\sum_{j=1}^{N}a_{j,+}a_{j,-}.
+  \mathrm{Target}=\frac{1}{2N}\sum_j(a_{j,+}+a_{j,-}),\quad
+  \mathrm{Both}=\frac{1}{N}\sum_j a_{j,+}a_{j,-}.
 \]
-\textbf{Joint} requires all four final values to match. \textbf{Evidence} requires a correct target and the exact ordered list of supporting message IDs. On the additional scenarios only the target and its support are annotated. With a fixed prediction on both twins, a system can score at most 50\% on Target and exactly zero on Both.
+\textbf{Joint} requires all four final values to match. \textbf{Evidence} requires a correct target and the exact ordered list of supporting message IDs. We resample pairs as intact units. For the 32 separate scenarios we resample individual chats. A deterministic predictor that sees identical words and ignores links cannot get both routing variants right.
 
 \subsection{Experiment Setup}
-We fitted multinomial logistic regression with $C=1$, L2 regularization and L-BFGS on 17,534 training turns. TF--IDF uses character $n$-grams of lengths 2 through 5, with a space on each side and L2-normalized rows. The resulting 2,301 features are also used by the browser implementation. Its maximum confidence deviation from scikit-learn over the training set was below $2\times10^{-10}$.
+We fixed the protocol in repository revision \texttt{abf5392} before training. Each graph model uses seeds 17, 31 and 53. Its matched independent pair-only model uses seed 17. On STAC, we fine-tune RoBERTa-base \citep{roberta} and DeBERTa-v3-base \citep{deberta} for five epochs. We keep the first checkpoint attaining maximum development accuracy. Our primary ensemble averages probabilities from the six graph runs equally. The Russian model uses RuBERT-tiny2 \citep{rubert} for four epochs, selects by development Joint and averages its three graph runs.
 
-We inspected development failures, corrected a quoted-speech pattern and constrained short unresolved replies. We swept thresholds $\{0,.4,.5,.6,.7,.8,.9,.95,1\}$, maximizing development Joint, then Target and Evidence. The lowest tied threshold, .70, matched all 240 development states. Four larger thresholds tied it. The wording banks are small, so this result offers little assurance about new approval phrases.
-
-We fine-tuned \texttt{cointegrated/rubert-tiny2} \citep{rubert} with a six-class head in one seeded run (17), three epochs, batch size 128, maximum 64 tokens, AdamW with learning rate $5\times10^{-5}$, weight decay .01 and gradient norm cap 1. Experiments ran on one NVIDIA RTX A5000 (24 GB), using PyTorch 2.8.0 and Transformers 4.57.3. We saved prompts' hashes, predictions, selected revisions and the exported linear model.
+Training uses AdamW with weight decay .01, 8\% linear warmup, linear decay, gradient norm cap 1 and BF16 autocasting on an RTX A5000. Encoder learning rates are $2\cdot10^{-5}$, $1.5\cdot10^{-5}$ and $5\cdot10^{-5}$ respectively, with $5\cdot10^{-4}$ for new layers. Inputs are capped at 96 tokens. We pack whole documents up to 48 links for English or 128 for Russian, keeping an oversized document intact. No training uses the development or test labels.
 
 \subsection{Baselines}
-\textbf{Last mention} commits every extracted value. \textbf{Rules}, \textbf{linear}, \textbf{RuBERT} and \textbf{hybrid} share state transitions. We also evaluate each with reply IDs erased. Trackers receive only the utterances, links, speaker names and task and participant lists. The scorer chooses the target after inference.
+STAC includes the training majority class and published systems (Table~\ref{tab:prior}). For Russian, last mention commits each extracted value. A rule tagger checks cancellations and refusals before proposals. A linear tagger uses 2,301 character TF--IDF features of length 2--5 with multinomial logistic regression ($C=1$). The hybrid falls back to rules below .70 confidence, the lowest tied optimum on development Joint. For short neutral replies to pending offers with no explicit entities, the hybrid compares the two polarity logits. A six-way RuBERT classifier uses masked single turns, three epochs, AdamW at $5\cdot10^{-5}$ and seed 17. Only the new graph experiments use unmasked pairs as neural inputs.
 
-\textbf{Qwen3-8B} \citep{qwen} instead receives a target question and an explicit list of participants or observed dates with an empty option. The Russian prompt explains the update policy. We disable thinking, run BF16 inference and take the highest first-token logit among the allowed single digits. Candidates are shuffled once per pair. A second run reverses the order. A follow-up prompt adds the first matched training pair for the same field type. Qwen answers one field and is scored only on Target and Both. The protocol measures constrained question answering, with no free generation or chain-of-thought evaluation.
-
-\textbf{Checks against leakage.} The predictor never receives the generator's event tags at evaluation, pair type, pivot index or reference state. We use a pair identifier only to fix the Qwen option order and to group predictions for scoring. We freeze the options within each pair so a change in the position of the correct candidate cannot explain a change in the selected value. Because the same design informed the rules and the data, the test measures transfer within the protocol.
-
+Qwen3-8B \citep{qwen} gets a target question and candidate names or dates plus an empty option. We choose the highest first-token logit among the allowed digits with thinking disabled. We compare shuffled options fixed within a pair, their reversal and a prompt with the first training pair for the same field type.
 \newpage
 
 \section{Results}
+\subsection{Discourse relations on English STAC}
+\input{stacresults}
+\newpage
+
+\subsection{Commitment tracking on Russian chats}
 \begin{table}[h]
-\centering
+\centering\small
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
 Approach & Target & Both & Joint & Evidence & Additional\\
 \midrule
 Last mention & 23.54 & 0.00 & 2.92 & 0.00 & 8/32\\
-Qwen3-8B & 41.67 & 13.75 & --- & --- & \textbf{29/32}\\
-\quad Reversed options & 42.71 & 14.17 & --- & --- & \textbf{29/32}\\
+Qwen3-8B & 41.67 & 13.75 & --- & --- & 29/32\\
+\quad Reversed options & 42.71 & 14.17 & --- & --- & 29/32\\
 \quad Two demonstrations & 37.92 & 13.75 & --- & --- & 28/32\\
 \midrule
 Linear tracker & 66.67 & 47.08 & 45.21 & 55.83 & 14/32\\
-RuBERT tracker & 72.29 & 55.83 & 59.38 & 62.50 & 16/32\\
+Single-turn RuBERT & 72.29 & 55.83 & 59.38 & 62.50 & 16/32\\
 Hybrid tracker & 84.38 & 74.58 & 68.96 & 79.58 & 22/32\\
-\textbf{Rule tracker} & \textbf{91.25} & \textbf{82.50} & \textbf{82.92} & \textbf{91.25} & 24/32\\
+Rule tracker & 91.25 & 82.50 & 82.92 & 91.25 & 24/32\\
+\midrule
+\input{rurows}\\
 \bottomrule
 \end{tabular}
-\caption{Test percentages over 480 dialogues or 240 pairs. The last column gives correct target counts on the separately written scenarios. Dashes mark unrequested outputs.}
+\caption{Percentages on 480 dialogues or 240 pairs. The last column gives correct target counts for 32 additional scenarios. Qwen answers one question per chat.}
 \end{table}
-
-\textbf{The rule tracker leads on generated chats.} It resolves 438 targets, including 218 of 234 owners and 220 of 246 deadlines. It recovers all 80 empty targets. In 398 dialogues every final value is correct. Its advantage over the hybrid is 6.88 percentage points (paired 95\% interval 3.54 to 10.21). The hybrid resolves one more owner but misses 34 more deadlines. The confidence threshold that worked on development data sometimes lets a wrong label override a valid rule.
+\input{rueffect}
 
 \begin{figure}[h]
 \centering
@@ -191,47 +232,42 @@ Tagger & \textcolor{slate}{Without links} & \textcolor{ink}{With links}\\
 \midrule
 \barpair{Rules}{78}{39}{148}{74}
 \barpair{Hybrid}{78}{39}{138}{69}
-\barpair{RuBERT}{78}{39}{116}{58}
+\barpair{Single-turn RuBERT}{78}{39}{116}{58}
 \barpair{Linear}{74}{37}{116}{58}
 \bottomrule
 \end{tabular}
 \caption{Correct target counts out of 80 chats with competing proposals. All bars start at zero on the same scale. Only the reply metadata changes.}
 \end{figure}
 
-\textbf{Where the links help.} Removing the links from the rule tracker reduces correct answers from 438 to 403. The entire net gain of 35 is in the competing-proposal setting. There, the linked tracker also gets both twins right for 34 of 40 pairs, compared with two pairs without links. Across the full test, the gain is 7.29 points (95\% interval 5.21 to 9.58). For hybrid, linear and RuBERT the corresponding gains are 8.12, 4.38 and 3.96 points.
+\textbf{What the reply target contributes.} Removing the links from the rule tracker reduces correct answers from 438 to 403. The entire net gain of 35 is in the competing-proposal setting. There, the linked tracker also gets both twins right for 34 of 40 pairs, compared with two pairs without links. Across the full test, the gain is 7.29 percentage points (paired 95\% interval 5.21 to 9.58). For hybrid, linear and single-turn RuBERT the gains are 8.12, 4.38 and 3.96 points.
 
-\begin{table}[h]
-\centering\small
-\begin{tabular}{@{}lrrrrrr@{}}
-\toprule
-Tracker & Change & Competing & Vacant & Cancelled & Delayed & Replaced\\
-\midrule
-Rules & 74 & 74 & 77 & 72 & 69 & 72\\
-Hybrid & 70 & 69 & 72 & 64 & 65 & 65\\
-RuBERT & 60 & 58 & 58 & 60 & 53 & 58\\
-Qwen3-8B & 39 & 33 & 30 & 44 & 30 & 24\\
-\bottomrule
-\end{tabular}
-\caption{Correct target values per setting, each out of 80. The last column requires retaining the second committed value when the later proposal is declined.}
-\end{table}
-
-\textbf{Uncertainty.} We draw 10,000 bootstrap samples of the 240 pairs with replacement, using seed 2026 and the same sampled indices for each comparison. The percentile interval for rule target accuracy is 88.75--93.54\%. This measures scenario variation conditional on the fixed wording banks. It excludes training-seed and author variation.
+\textbf{A stricter check.} In the 160 routing pairs the two answer destinations are the only changed inputs. Both proposers are distinct from both respondents. Each transcript has four assignments, two offers and two answers. A tracker that uses text alone has no way to tell the two outcomes apart. \input{routeeffect}
 \newpage
 
-\subsection{Errors and transfer}
-\textbf{Two approval phrases explain the 42 target errors.} The rule tracker keeps the right value for every refusal, yet accepts only 198 of 240 updates correctly. The phrases \ru{«мне подходит, давайте»} and \ru{«всё, договорились»} each account for 21 missed updates. In test dialogue 0004-0, Nina agrees to take over a contract in turn 12. The first-person cue in \ru{«мне»} and the suggestion cue \ru{«давайте»} cause a new proposal to be opened. The tracker retains Vera, assigned at turn 2. We kept both error groups in the reported evaluation.
+\subsection{Where systems fail}
+\input{stacerror}
 
-\textbf{Order sensitivity.} Reversing the options changes 152 of 480 Qwen answers while improving the total by only five. In the two-example run, 182 answers are correct compared with 200 in the original run. The two examples lengthen the prompt and are fixed for each field. These results do not establish that demonstrations generally hurt. With the original order, Qwen resolves 103 accepted and 97 rejected cases. Both twins are correct in only 33 pairs.
+\textbf{Two approval phrases.} The rule tracker keeps the right value for every refusal, yet accepts only 198 of 240 updates correctly. The phrases \ru{«мне подходит, давайте»} and \ru{«всё, договорились»} each account for 21 missed updates. In test dialogue 0004-0, Nina agrees to take over a contract in turn 12. The first-person cue in \ru{«мне»} and the suggestion cue \ru{«давайте»} cause a new proposal to be opened. The tracker retains Vera, assigned at turn 2. We kept both error groups in the reported evaluation.
 
-\textbf{A different ranking on short chats.} On the additional scenarios, the rule tracker gets 14 of 16 owners and 10 of 16 deadlines. Qwen gets 14 and 15. In scenario 02, Lena asks \ru{«А давайте я вместо Димы?»} and Dima agrees. The rule tracker cites the correct proposal and reply but selects Dima, the explicitly mentioned name. Qwen chooses Lena. In scenario 18, both systems pick the report deadline for a video because the topic switches. There are only 32 cases, and a bootstrap of individual scenarios gives a rule-minus-Qwen interval from $-31.25$ to $0$ percentage points.
+\textbf{Option order.} Reversing the options changes 152 of 480 Qwen answers while improving the total by only five. In the two-example run, 182 answers are correct compared with 200 in the original run. The two examples lengthen the prompt and are fixed for each field. These results do not establish that demonstrations generally hurt. With the original order, Qwen resolves 103 accepted and 97 rejected cases. Both twins are correct in only 33 pairs.
 
-\textbf{Limits.} The additional examples differ in length, topic count and wording. They cannot isolate which change causes the ranking reversal. Repeated templates, known participant lists and authors' access to the generator all favor a tailored parser. There is no published score on this exact benchmark. A stronger test would collect consented conversations, split by team and ask two independent raters to label decisions and evidence before scoring.
+\textbf{Implicit roles and topic changes.} On the 32 additional scenarios the rule tracker gets 14 of 16 owners and 10 of 16 deadlines. Qwen gets 14 and 15. In scenario 02, Lena asks \ru{«А давайте я вместо Димы?»} and Dima agrees. The rules cite the correct proposal and reply but select Dima, the explicitly mentioned name. Qwen chooses Lena. In scenario 18, both systems pick the report deadline for a video when the topic switches. A bootstrap over the short scenarios gives a rule-minus-Qwen interval from $-31.25$ to $0$ percentage points.
+
+\subsection{Limitations}
+STAC provides the graph, including future edges, and uses a shared taxonomy in which acknowledgements and answers can map to the same label. The small number of held-out games limits generalization to new groups. We have no aligned predictions from the published systems for a paired significance test against them.
+
+For Russian, repeated templates, known rosters and authors' access to the generator all favor a tailored parser. We inspected the original results before designing the new graph experiment. The additional scenarios vary in length, topic count and wording. They cannot isolate which change causes a ranking reversal. Human review of these synthetic labels remains outstanding. The STAC study supplies an independent evaluation of relation classification only.
 
 \section{Conclusion}
-A pending-proposal map and explicit reply links make it possible to trace a decision to its source. On controlled competing proposals, the rule tracker recovers 74 of 80 targets with links and 39 without them. On the separately written scenarios a general language model handles more of the implicit references. The next priority is to evaluate topic changes and self-assignment on independently annotated chats.
-
+\input{conclusion}
+\newpage
 \begingroup\small
 \bibliographystyle{apalike}
 \bibliography{lit}
 \endgroup
+
+\subsection*{Reproduction and access}
+The included repository contains the training code, pinned revisions, per-run predictions and checksums. The script \texttt{study/fit.sh} trains the new models on CUDA. The module \texttt{study.score} recomputes both evaluations from saved logits. For a direct check against the original test rows run \texttt{python -m study.verify}. The original STAC data are available under \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}. The repository downloads them from the authors' public release on demand. No model checkpoints or private conversations are included.
+
+The offline \texttt{study.html} displays the STAC confusion matrix and both versions of every routing case. The separate \texttt{demo.html} accepts a user-written Russian chat and highlights the messages supporting each decision. Both pages work offline. The live chat demo uses the lightweight tracker. The graph experiments shown in the study view are saved outputs.
 \end{document}
