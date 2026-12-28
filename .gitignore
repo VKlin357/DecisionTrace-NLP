@@ -7,3 +7,4 @@ report/*.aux
 report/*.blg
 report/*.bbl
 report/*.out
+cache-run.*/

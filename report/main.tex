@@ -1,0 +1,237 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor,fontspec,natbib}
+\usepackage{hyperref}
+\IfFontExistsTF{Times New Roman}{\newfontfamily\rus{Times New Roman}}{\newfontfamily\rus{Libertinus Serif}}
+\newcommand{\ru}[1]{{\rus #1}}
+\definecolor{ink}{HTML}{11625A}
+\definecolor{mist}{HTML}{E8F3EF}
+\definecolor{slate}{HTML}{42575E}
+\definecolor{gold}{HTML}{C38727}
+\hypersetup{colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink,pdftitle={DecisionTrace - Tracking commitments in Russian team chats},pdfauthor={DecisionTrace team}}
+\setlength{\textwidth}{426pt}
+\setlength{\oddsidemargin}{13.5pt}
+\setlength{\textheight}{692pt}
+\setlength{\topmargin}{-34pt}
+\setlength{\parskip}{3.3pt}
+\setlength{\parindent}{11pt}
+\setlength{\bibsep}{3.2pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.17}
+\makeatletter
+\def\ps@trace{\def\@oddhead{\small\sffamily\color{ink}\textbf{DecisionTrace}\hfill\color{slate}ITMO \enspace / \enspace NLP Course \enspace / \enspace Autumn 2026}
+\def\@oddfoot{\small\color{slate}\sffamily Russian dialogue state tracking\hfill\thepage}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{trace}
+\input{code}
+\title{\textcolor{ink}{\textbf{DecisionTrace}}\\[4pt]\Large Tracking commitments in Russian team chats}
+\author{DecisionTrace project group}
+\date{ITMO University \enspace$\cdot$\enspace NLP Course \enspace$\cdot$\enspace Autumn 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+When two proposals are open, a short reply such as \ru{«да»} can change either a deadline or an assignment. We introduce 1,160 pairs of synthetic Russian chats in which one reply changes exactly one decision. On 480 held-out dialogues, our rule-based tracker recovers the target value and its evidence in 438 cases (91.25\%). Removing explicit reply links reduces target accuracy by 7.29 percentage points. All 42 target errors of the rule system involve two unseen approval phrases. On 32 additional, less constrained written scenarios, Qwen3-8B resolves 29 targets and the rule tracker resolves 24. This reversal limits the interpretation of results on generated data. \projectcode.
+\end{abstract}
+
+\section{Introduction}
+A team agrees to send a newsletter on 20 May. Someone proposes moving it to 9 May. Another participant asks whether Oleg should write a post. A short reply arrives. A summary that ignores the reply target can reassign the post while leaving the newsletter date unchanged. Both mistakes are plausible even if every name and date was extracted correctly.
+
+We ask how much explicit reply links contribute to tracking the latest agreement. Our tracker separates pending proposals from committed values and returns the message numbers that support a decision. A paired test checks whether changing a single reply changes the answer in the correct direction. The same state transitions can be driven by rules, a character classifier or a Russian language encoder.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}rll@{}}
+\toprule
+Turn & Message or alternative & Effect on the newsletter \\
+\midrule
+2 & \ru{рассылка: финальная дата 20 мая} & 20 May committed\\
+5 & \ru{есть предложение по задаче «рассылка» — 9 мая} & 9 May pending\\
+6 & \ru{пост: как вам кандидатура Олег?} & No change\\
+7a $\to$ 5 & \ru{не, без изменений} & Keep 20 May, cite 2\\
+7b $\to$ 5 & \ru{пусть будет так} & Adopt 9 May, cite 5 and 7\\
+\bottomrule
+\end{tabular}
+\caption{Selected turns from test pair 0001. Only one version of turn 7 occurs in each chat. A later unconfirmed suggestion of 5 May changes neither answer.}
+\end{table}
+\subsection{Team}
+\input{team}
+\newpage
+
+\section{Related Work}\label{sec:related}
+\textbf{Dialogue state tracking.} \citet{trade} introduced TRADE, which uses a shared encoder, a slot gate and a copy mechanism to generate slot values. On the five-domain MultiWOZ evaluation they report 48.62\% joint goal accuracy and 96.92\% slot accuracy (Table 2). The gap illustrates why getting individual fields right can hide failures of the full state. We measure both the decision affected by the reply and the joint state at the end of the conversation.
+
+\textbf{Russian dialogue.} \citet{multi} provide multilingual evaluation data in four languages, including Russian. On the Russian portion of Multi2WOZ, their zero-shot transfer experiment reports 1.40\% joint accuracy for XLM-R and 6.57\% for translation language modelling with monolingual response selection on subtitles (Table 3). The task transfers an English-trained system across languages. Our participants, dates and task names are in Russian throughout, and the evaluation deliberately varies the wording.
+
+\textbf{Updates and unresolved facts.} LongMemEval tests 500 questions across five memory abilities including knowledge updates and abstention \citep{memory}. Its authors separate indexing, retrieval and reading. In a short chat the relevant turns fit in context. The problem we isolate is deciding which of the available facts remain valid when a change is proposed, rejected or cancelled.
+
+\textbf{Revision versus retention.} The closely related Intent-Eval study by \citet{intent} contrasts retained and revised requests across 414 source tasks. Its Table 1 reports an eight-model aggregate of 91.73\% for single-turn original requests, 55.43\% for multi-turn originals, 49.88\% for multi-turn revisions and 47.37\% for multi-turn retention. We hold the transcript and reply graph fixed apart from one utterance and evaluate the resulting value together with its provenance. All of these published figures concern different tasks and serve as context for our evaluation.
+
+\section{Model Description}
+\textbf{State.} A dialogue contains turns $x_i=(s_i,u_i,r_i)$, with speaker $s_i$, text $u_i$ and an optional link $r_i<i$. Each known task has an owner and a deadline. For key $k=(\mathrm{task},\mathrm{field})$ the committed state stores $(v_k,E_k)$, initially $(\varnothing,[])$. A separate map $P$ indexes open proposals by their turn number. We process messages in chronological order.
+
+\textbf{Extraction.} The extractor lowercases text, normalizes \ru{ё} to \ru{е} and recognizes task names and participants using a supplied list and common case endings. Date patterns normalize inflected weekdays. A first-person cue can resolve the speaker. If a date and a name co-occur, the date takes precedence. An omitted topic inherits the referenced topic or the most recent active one. This single-action assumption is restrictive in informal text.
+
+\textbf{Transitions.} A direct assignment at $i$ writes $(v,[i])$. A cancellation writes $(\varnothing,[i])$. A proposal stores $P_i=(k,v)$ without updating the decision. A later event for the same key retires the obsolete proposal. A response follows an explicit edge to a pending proposal, including through a neutral linked turn. Without an edge it selects the most recent open proposal. If the referenced proposal is unavailable, the response is ignored.
+
+\begin{figure}[h]
+\centering
+\setlength{\fboxsep}{7pt}
+\newcommand{\stage}[2]{\colorbox{mist}{\parbox[c][34pt][c]{108pt}{\centering\small\textsf{\textbf{\textcolor{ink}{#1}}}\\[2pt]#2}}}
+\stage{1. Ground entities}{Task, field and value}
+\enspace$\rightarrow$\enspace
+\stage{2. Label the act}{One of six actions}
+\enspace$\rightarrow$\enspace
+\stage{3. Resolve the reply}{Update state or wait}
+\par\smallskip
+\begin{tabular}{@{}llll@{}}
+\toprule
+Example & Input & Pending & Committed\\
+\midrule
+Turn 2 & Deadline set & --- & 20 May, $[2]$\\
+Turn 5 & Move to 9 May? & 9 May & 20 May, $[2]$\\
+Turn 7b & Yes, replying to 5 & --- & 9 May, $[5,7]$\\
+\bottomrule
+\end{tabular}
+\caption{From a message to an auditable decision. Only the newsletter field is shown. Turn 6 opens a second proposal under a different key.}
+\end{figure}
+\newpage
+
+For a resolved reply at $i$ to a proposal at $j$, the update is
+\[
+  (v_k,E_k) \leftarrow
+  \begin{cases}
+     (P_j.\mathrm{value},[j,i]) & \text{if the offer is accepted},\\
+     (v_k,E_k) & \text{if the offer is rejected}.
+  \end{cases}
+\]
+Either answer closes the proposal. A rejection preserves the evidence for the original decision. This policy distinguishes a cancelled deadline from a deadline never set, even though both values are empty.
+
+\textbf{Act classification.} Six labels express assignment, proposal, acceptance, rejection, cancellation and other speech. The rule tagger checks cancellation and refusal cues before interpreting a question or a suggestion as an offer. The learned taggers replace task names, people and dates with distinct placeholders. Each predicts a single utterance label. Only the state tracker sees the surrounding history and reply links. The hybrid accepts a high-confidence linear prediction, falls back to rules otherwise and compares the positive and negative logits for unresolved short replies to an explicit offer when no new entity or question is present.
+
+\section{Dataset}
+\textbf{Collection.} We generated a scenario and its reference state together, with deterministic random seeds. Every scenario has two tasks, four participants and four possible fields. A randomly selected field is the target. For every scenario we kept the same speakers, links and distractors and replaced the pivotal acceptance by a refusal. The twin order is shuffled. Assertions check that the target values differ, that all other fields are identical and that the options cover the correct answer.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Split & Pairs & Dialogues & Turns & Due targets & Empty targets\\
+\midrule
+Train & 800 & 1,600 & 17,534 & 830 & 266\\
+Development & 120 & 240 & 2,596 & 118 & 40\\
+Test & 240 & 480 & 5,280 & 246 & 80\\
+Additional scenarios & --- & 32 & 127 & 16 & 7\\
+\bottomrule
+\end{tabular}
+\caption{Turn counts include both twins. Targets are either deadlines or owners. Empty targets can occur with either field type. Only training data include act labels.}
+\end{table}
+
+\textbf{Six settings.} The test contains 40 pairs each with a routine change, a competing proposal, an initially empty field, a prior cancellation, a delayed answer or an earlier replacement. Distractor assignments, questions and noise can follow the critical reply. Each generated split uses different people, task names, calendar months and wording banks. The generator and the tracker were developed in the same project. Shared conventions and repeated phrases make this a controlled diagnostic.
+
+\textbf{Additional scenarios.} We separately wrote 32 short scenarios with a single scored field, including informal self-assignment, unrelated topics and references to old dates. These AI-assisted examples were fixed before training. They have no independent human validation and cannot estimate performance on users' private conversations.
+
+\textbf{Annotation policy.} Within the generated protocol each participant can accept a proposal. A new accepted offer replaces the previous assignment even if a different participant proposed it. The evidence list contains only the turns establishing the final state. We keep unrelated questions and negative replies in the input, without adding them to the support list. The additional scenarios follow the same evidence convention.
+
+\textbf{Access.} The repository contains \texttt{data/\{train,dev,test\}.jsonl}, the source scenarios in \texttt{data/challenge.txt}, and both data readers. Running \texttt{generate.py} regenerates all paired records. The additional scenarios are stored verbatim.
+\newpage
+\section{Experiments}
+\subsection{Metrics}
+For dialogue $i$, let $a_i$ indicate an exact match between the predicted and reference target values, including an explicit empty option. For $N$ pairs, $a_{j,+}$ and $a_{j,-}$ refer to the accepted and rejected versions of scenario $j$. Our main measures are
+\[
+  \mathrm{Target}=\frac{1}{2N}\sum_{i=1}^{2N}a_i,\qquad
+  \mathrm{Both}=\frac{1}{N}\sum_{j=1}^{N}a_{j,+}a_{j,-}.
+\]
+\textbf{Joint} requires all four final values to match. \textbf{Evidence} requires a correct target and the exact ordered list of supporting message IDs. On the additional scenarios only the target and its support are annotated. With a fixed prediction on both twins, a system can score at most 50\% on Target and exactly zero on Both.
+
+\subsection{Experiment Setup}
+We fitted multinomial logistic regression with $C=1$, L2 regularization and L-BFGS on 17,534 training turns. TF--IDF uses character $n$-grams of lengths 2 through 5, with a space on each side and L2-normalized rows. The resulting 2,301 features are also used by the browser implementation. Its maximum confidence deviation from scikit-learn over the training set was below $2\times10^{-10}$.
+
+We inspected development failures, corrected a quoted-speech pattern and constrained short unresolved replies. We swept thresholds $\{0,.4,.5,.6,.7,.8,.9,.95,1\}$, maximizing development Joint, then Target and Evidence. The lowest tied threshold, .70, matched all 240 development states. Four larger thresholds tied it. The wording banks are small, so this result offers little assurance about new approval phrases.
+
+We fine-tuned \texttt{cointegrated/rubert-tiny2} \citep{rubert} with a six-class head in one seeded run (17), three epochs, batch size 128, maximum 64 tokens, AdamW with learning rate $5\times10^{-5}$, weight decay .01 and gradient norm cap 1. Experiments ran on one NVIDIA RTX A5000 (24 GB), using PyTorch 2.8.0 and Transformers 4.57.3. We saved prompts' hashes, predictions, selected revisions and the exported linear model.
+
+\subsection{Baselines}
+\textbf{Last mention} commits every extracted value. \textbf{Rules}, \textbf{linear}, \textbf{RuBERT} and \textbf{hybrid} share state transitions. We also evaluate each with reply IDs erased. Trackers receive only the utterances, links, speaker names and task and participant lists. The scorer chooses the target after inference.
+
+\textbf{Qwen3-8B} \citep{qwen} instead receives a target question and an explicit list of participants or observed dates with an empty option. The Russian prompt explains the update policy. We disable thinking, run BF16 inference and take the highest first-token logit among the allowed single digits. Candidates are shuffled once per pair. A second run reverses the order. A follow-up prompt adds the first matched training pair for the same field type. Qwen answers one field and is scored only on Target and Both. The protocol measures constrained question answering, with no free generation or chain-of-thought evaluation.
+
+\textbf{Checks against leakage.} The predictor never receives the generator's event tags at evaluation, pair type, pivot index or reference state. We use a pair identifier only to fix the Qwen option order and to group predictions for scoring. We freeze the options within each pair so a change in the position of the correct candidate cannot explain a change in the selected value. Because the same design informed the rules and the data, the test measures transfer within the protocol.
+
+\newpage
+
+\section{Results}
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Approach & Target & Both & Joint & Evidence & Additional\\
+\midrule
+Last mention & 23.54 & 0.00 & 2.92 & 0.00 & 8/32\\
+Qwen3-8B & 41.67 & 13.75 & --- & --- & \textbf{29/32}\\
+\quad Reversed options & 42.71 & 14.17 & --- & --- & \textbf{29/32}\\
+\quad Two demonstrations & 37.92 & 13.75 & --- & --- & 28/32\\
+\midrule
+Linear tracker & 66.67 & 47.08 & 45.21 & 55.83 & 14/32\\
+RuBERT tracker & 72.29 & 55.83 & 59.38 & 62.50 & 16/32\\
+Hybrid tracker & 84.38 & 74.58 & 68.96 & 79.58 & 22/32\\
+\textbf{Rule tracker} & \textbf{91.25} & \textbf{82.50} & \textbf{82.92} & \textbf{91.25} & 24/32\\
+\bottomrule
+\end{tabular}
+\caption{Test percentages over 480 dialogues or 240 pairs. The last column gives correct target counts on the separately written scenarios. Dashes mark unrequested outputs.}
+\end{table}
+
+\textbf{The rule tracker leads on generated chats.} It resolves 438 targets, including 218 of 234 owners and 220 of 246 deadlines. It recovers all 80 empty targets. In 398 dialogues every final value is correct. Its advantage over the hybrid is 6.88 percentage points (paired 95\% interval 3.54 to 10.21). The hybrid resolves one more owner but misses 34 more deadlines. The confidence threshold that worked on development data sometimes lets a wrong label override a valid rule.
+
+\begin{figure}[h]
+\centering
+\newcommand{\barpair}[5]{#1 & \textcolor{slate}{\rule{#2pt}{5pt}}\,#3 & \textcolor{ink}{\rule{#4pt}{5pt}}\,\textbf{#5}\\[3pt]}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Tagger & \textcolor{slate}{Without links} & \textcolor{ink}{With links}\\
+\midrule
+\barpair{Rules}{78}{39}{148}{74}
+\barpair{Hybrid}{78}{39}{138}{69}
+\barpair{RuBERT}{78}{39}{116}{58}
+\barpair{Linear}{74}{37}{116}{58}
+\bottomrule
+\end{tabular}
+\caption{Correct target counts out of 80 chats with competing proposals. All bars start at zero on the same scale. Only the reply metadata changes.}
+\end{figure}
+
+\textbf{Where the links help.} Removing the links from the rule tracker reduces correct answers from 438 to 403. The entire net gain of 35 is in the competing-proposal setting. There, the linked tracker also gets both twins right for 34 of 40 pairs, compared with two pairs without links. Across the full test, the gain is 7.29 points (95\% interval 5.21 to 9.58). For hybrid, linear and RuBERT the corresponding gains are 8.12, 4.38 and 3.96 points.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Tracker & Change & Competing & Vacant & Cancelled & Delayed & Replaced\\
+\midrule
+Rules & 74 & 74 & 77 & 72 & 69 & 72\\
+Hybrid & 70 & 69 & 72 & 64 & 65 & 65\\
+RuBERT & 60 & 58 & 58 & 60 & 53 & 58\\
+Qwen3-8B & 39 & 33 & 30 & 44 & 30 & 24\\
+\bottomrule
+\end{tabular}
+\caption{Correct target values per setting, each out of 80. The last column requires retaining the second committed value when the later proposal is declined.}
+\end{table}
+
+\textbf{Uncertainty.} We draw 10,000 bootstrap samples of the 240 pairs with replacement, using seed 2026 and the same sampled indices for each comparison. The percentile interval for rule target accuracy is 88.75--93.54\%. This measures scenario variation conditional on the fixed wording banks. It excludes training-seed and author variation.
+\newpage
+
+\subsection{Errors and transfer}
+\textbf{Two approval phrases explain the 42 target errors.} The rule tracker keeps the right value for every refusal, yet accepts only 198 of 240 updates correctly. The phrases \ru{«мне подходит, давайте»} and \ru{«всё, договорились»} each account for 21 missed updates. In test dialogue 0004-0, Nina agrees to take over a contract in turn 12. The first-person cue in \ru{«мне»} and the suggestion cue \ru{«давайте»} cause a new proposal to be opened. The tracker retains Vera, assigned at turn 2. We kept both error groups in the reported evaluation.
+
+\textbf{Order sensitivity.} Reversing the options changes 152 of 480 Qwen answers while improving the total by only five. In the two-example run, 182 answers are correct compared with 200 in the original run. The two examples lengthen the prompt and are fixed for each field. These results do not establish that demonstrations generally hurt. With the original order, Qwen resolves 103 accepted and 97 rejected cases. Both twins are correct in only 33 pairs.
+
+\textbf{A different ranking on short chats.} On the additional scenarios, the rule tracker gets 14 of 16 owners and 10 of 16 deadlines. Qwen gets 14 and 15. In scenario 02, Lena asks \ru{«А давайте я вместо Димы?»} and Dima agrees. The rule tracker cites the correct proposal and reply but selects Dima, the explicitly mentioned name. Qwen chooses Lena. In scenario 18, both systems pick the report deadline for a video because the topic switches. There are only 32 cases, and a bootstrap of individual scenarios gives a rule-minus-Qwen interval from $-31.25$ to $0$ percentage points.
+
+\textbf{Limits.} The additional examples differ in length, topic count and wording. They cannot isolate which change causes the ranking reversal. Repeated templates, known participant lists and authors' access to the generator all favor a tailored parser. There is no published score on this exact benchmark. A stronger test would collect consented conversations, split by team and ask two independent raters to label decisions and evidence before scoring.
+
+\section{Conclusion}
+A pending-proposal map and explicit reply links make it possible to trace a decision to its source. On controlled competing proposals, the rule tracker recovers 74 of 80 targets with links and 39 without them. On the separately written scenarios a general language model handles more of the implicit references. The next priority is to evaluate topic changes and self-assignment on independently annotated chats.
+
+\begingroup\small
+\bibliographystyle{apalike}
+\bibliography{lit}
+\endgroup
+\end{document}
