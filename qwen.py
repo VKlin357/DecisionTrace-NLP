@@ -41,9 +41,27 @@ def inputs():
     yield from examples()
 
 
-def jobs(reverse=False):
+def demonstrations():
+    # The first matched training pair for each target type, in file order.
+    result={}
+    for line in Path('data/train.jsonl').read_text().splitlines():
+        d=json.loads(line)
+        key=d['focus'].split('.')[-1]
+        pack=result.setdefault(key,[])
+        if len(pack)<2:
+            text,options=prompt(d)
+            answer=options.index(d['gold'][d['focus']]['value'])
+            pack.append(f'{text}\nОтвет: {answer}')
+        if len(result)==2 and all(len(v)==2 for v in result.values()):
+            return {k:'Два примера.\n'+'\n\n'.join(v)+'\n\nНовый чат.\n' for k,v in result.items()}
+
+
+def jobs(reverse=False,few=False):
+    demo=demonstrations() if few else None
     for d in inputs():
         msg, choices = prompt({k:d[k] for k in ('id','people','turns','focus','pair') if k in d},reverse=reverse)
+        if demo:
+            msg=demo[d['focus'].split('.')[-1]]+msg
         assert len(choices)<=10
         yield d['id'], msg, choices, hashlib.sha256(msg.encode()).hexdigest()
 
@@ -55,6 +73,7 @@ def main():
     parser.add_argument('--batch',type=int,default=8)
     parser.add_argument('--out',type=Path,default=Path('results/qwen.jsonl'))
     parser.add_argument('--reverse',action='store_true')
+    parser.add_argument('--few',action='store_true')
     args=parser.parse_args()
     import torch
     from transformers import AutoModelForCausalLM,AutoTokenizer
@@ -62,7 +81,7 @@ def main():
     assert torch.cuda.is_available(), 'CUDA GPU required'
     rev=model_info(args.model,revision=args.revision).sha
     args.out.parent.mkdir(exist_ok=True,parents=True)
-    records=list(jobs(args.reverse))
+    records=list(jobs(args.reverse,args.few))
     old=[json.loads(s) for s in args.out.read_text().splitlines()] if args.out.exists() else []
     assert len(old)<=len(records)
     for row,(ident,_,choices,digest) in zip(old,records):

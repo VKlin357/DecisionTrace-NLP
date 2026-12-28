@@ -13,3 +13,7 @@ python encoder.py
 python qwen.py
 python qwen.py --reverse --out results/reverse.jsonl
 python evaluate.py
+python qwen.py --few --batch 6 --out results/few.jsonl
+python ablate.py
+node tests/tracker.js
+python -m unittest discover -s tests -v

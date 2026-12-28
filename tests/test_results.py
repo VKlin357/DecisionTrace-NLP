@@ -16,15 +16,28 @@ def read(name):
 @unittest.skipUnless((ROOT/'metrics.json').exists(),'No saved run')
 class ResultTest(unittest.TestCase):
     def test_prompts(self):
-        for name,reverse in [('qwen',False),('reverse',True)]:
+        for name,reverse in [('qwen',False),('reverse',True),('few',False)]:
             data=[json.loads(s) for s in (ROOT/(name+'.jsonl')).read_text().splitlines()]
             self.assertEqual(len(data),512)
             self.assertEqual(len({r['rev'] for r in data}),1)
-            for record,(ident,_,choices,digest) in zip(data,jobs(reverse),strict=True):
+            for record,(ident,_,choices,digest) in zip(data,jobs(reverse,name=='few'),strict=True):
                 self.assertEqual((record['id'],record['digest'],record['choices']),(ident,digest,choices))
                 self.assertEqual(len(choices),len(record['logits']))
                 self.assertTrue(all(math.isfinite(x) for x in record['logits']))
                 self.assertEqual(record['prediction'],choices[record['logits'].index(max(record['logits']))])
+
+    def test_followup(self):
+        diagnostic=read('diagnostics.json')
+        llm={r['id']:r['prediction'] for r in map(json.loads,(ROOT/'few.jsonl').read_text().splitlines())}
+        for split in ['test','challenge']:
+            data=rows(split)
+            flat=read(split+'_flat.json')
+            followup=diagnostic[split]
+            self.assertEqual(followup['few']['focus'],sum(llm[d['id']]==d['gold'][d['focus']]['value'] for d in data))
+            for method,items in flat.items():
+                correct=sum(p['state'][d['focus']]['value']==d['gold'][d['focus']]['value']
+                            for p,d in zip(items,data,strict=True))
+                self.assertEqual(correct,followup[method]['flat']['focus'])
 
     def test_scores(self):
         metrics=read('metrics.json')
