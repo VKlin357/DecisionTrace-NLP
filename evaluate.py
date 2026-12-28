@@ -40,10 +40,10 @@ def statistics(preds):
     return res
 
 
-def read_llm():
-    recs=[json.loads(s) for s in Path('results/qwen.jsonl').read_text().splitlines()]
+def read_llm(reverse=False):
+    recs=[json.loads(s) for s in Path('results/reverse.jsonl' if reverse else 'results/qwen.jsonl').read_text().splitlines()]
     assert len(recs)==len(set(r['id'] for r in recs))==len(list(jobs()))
-    for r,(j,_,choices,digest) in zip(recs,jobs()):
+    for r,(j,_,choices,digest) in zip(recs,jobs(reverse)):
         assert (r['id'],r['digest'],r['choices'])==(j,digest,choices)
         assert r['prediction']==choices[np.argmax(r['logits'])]
     return {r['id']:r['prediction'] for r in recs}
@@ -53,6 +53,7 @@ def run():
     model=json.loads(Path('web/model.json').read_text())
     encoder=json.loads(Path('results/encoder.json').read_text())
     llm=read_llm()
+    reverse=read_llm(True)
     report={}
     for split in ['test','challenge']:
         data=rows(split)
@@ -66,6 +67,10 @@ def run():
         preds['qwen']=[dict(id=d['id'],pair=d.get('pair',d['id']),kind=d.get('kind','free'),
                             focus=int(llm[d['id']]==d['gold'][d['focus']]['value']),
                             prediction=llm[d['id']]) for d in data]
+        preds['reverse']=[dict(id=d['id'],pair=d.get('pair',d['id']),kind=d.get('kind','free'),
+                            focus=int(reverse[d['id']]==d['gold'][d['focus']]['value']),
+                            prediction=reverse[d['id']]) for d in data]
+        report[split+'_order_changes']=sum(llm[d['id']]!=reverse[d['id']] for d in data)
         save(f'results/{split}_predictions.json',preds)
         report[split]={name:summary(p) for name,p in preds.items()}
         print(split,report[split],flush=True)

@@ -11,4 +11,5 @@ node -v
 python train.py
 python encoder.py
 python qwen.py
+python qwen.py --reverse --out results/reverse.jsonl
 python evaluate.py

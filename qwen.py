@@ -13,7 +13,7 @@ WEEK = dict(zip(['понедельник','вторник','среду','чет�
 WEEK.update({x:x for x in DAYS})
 
 
-def prompt(d):
+def prompt(d,reverse=False):
     topic, kind = d['focus'].split('.')
     text = '\n'.join(f"{i}. {t['speaker']}" + (f" (ответ на {t['reply']})" if t['reply'] else '')
                      + ': '+t['text'] for i,t in enumerate(d['turns'],1))
@@ -26,6 +26,8 @@ def prompt(d):
         question = 'Какой сейчас согласован срок задачи'
     options.append(None)
     random.Random(d.get('pair',d['id'])).shuffle(options)
+    if reverse:
+        options.reverse()
     choices = '\n'.join(f'{i} — {v or "не определено"}' for i,v in enumerate(options))
     msg = ('Прочитай рабочий чат по порядку. Учитывай только действующие решения. '
            'Предложение меняет решение только после согласия. Отказ сохраняет старое решение. '
@@ -39,9 +41,9 @@ def inputs():
     yield from examples()
 
 
-def jobs():
+def jobs(reverse=False):
     for d in inputs():
-        msg, choices = prompt({k:d[k] for k in ('id','people','turns','focus','pair') if k in d})
+        msg, choices = prompt({k:d[k] for k in ('id','people','turns','focus','pair') if k in d},reverse=reverse)
         assert len(choices)<=10
         yield d['id'], msg, choices, hashlib.sha256(msg.encode()).hexdigest()
 
@@ -52,6 +54,7 @@ def main():
     parser.add_argument('--revision',default='main')
     parser.add_argument('--batch',type=int,default=8)
     parser.add_argument('--out',type=Path,default=Path('results/qwen.jsonl'))
+    parser.add_argument('--reverse',action='store_true')
     args=parser.parse_args()
     import torch
     from transformers import AutoModelForCausalLM,AutoTokenizer
@@ -59,7 +62,7 @@ def main():
     assert torch.cuda.is_available(), 'CUDA GPU required'
     rev=model_info(args.model,revision=args.revision).sha
     args.out.parent.mkdir(exist_ok=True,parents=True)
-    records=list(jobs())
+    records=list(jobs(args.reverse))
     old=[json.loads(s) for s in args.out.read_text().splitlines()] if args.out.exists() else []
     assert len(old)<=len(records)
     for row,(ident,_,choices,digest) in zip(old,records):
