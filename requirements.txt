@@ -1,3 +1,7 @@
-numpy==1.26.4
-scipy==1.13.1
-scikit-learn==1.6.1
+# Linux GPU. Start from the RunPod PyTorch 2.8.0 CUDA 12.8 image.
+torch==2.8.0
+transformers==4.57.3
+accelerate==1.12.0
+scikit-learn==1.7.2
+numpy==2.2.6
+nodejs-wheel==22.20.0

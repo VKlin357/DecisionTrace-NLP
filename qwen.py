@@ -1,5 +1,6 @@
-"""Optional Apple Silicon baseline. Score only the first answer digit."""
+"""One multiple-choice query per focus field. GPU only, no free generation."""
 import argparse
+import hashlib
 import json
 import random
 from pathlib import Path
@@ -24,7 +25,7 @@ def prompt(d):
         options = sorted({WEEK.get(x,x) for x in matches})
         question = 'Какой сейчас согласован срок задачи'
     options.append(None)
-    random.Random(d['id']).shuffle(options)
+    random.Random(d.get('pair',d['id'])).shuffle(options)
     choices = '\n'.join(f'{i} — {v or "не определено"}' for i,v in enumerate(options))
     msg = ('Прочитай рабочий чат по порядку. Учитывай только действующие решения. '
            'Предложение меняет решение только после согласия. Отказ сохраняет старое решение. '
@@ -33,33 +34,60 @@ def prompt(d):
     return msg, options
 
 
-def subset():
+def inputs():
+    yield from (json.loads(x) for x in Path('data/test.jsonl').read_text().splitlines())
     yield from examples()
-    data=[json.loads(line) for line in Path('data/test.jsonl').read_text().splitlines()]
-    for idx in random.Random(128).sample(range(len(data)//2), 32):
-        yield from data[2*idx:2*idx+2]
+
+
+def jobs():
+    for d in inputs():
+        msg, choices = prompt({k:d[k] for k in ('id','people','turns','focus','pair') if k in d})
+        assert len(choices)<=10
+        yield d['id'], msg, choices, hashlib.sha256(msg.encode()).hexdigest()
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('model')
-    parser.add_argument('--out',default='results/qwen.jsonl')
+    parser.add_argument('--model',default='Qwen/Qwen3-8B')
+    parser.add_argument('--revision',default='main')
+    parser.add_argument('--batch',type=int,default=8)
+    parser.add_argument('--out',type=Path,default=Path('results/qwen.jsonl'))
     args=parser.parse_args()
-    import mlx.core as mx
-    from mlx_lm import load
-    model,tok = load(args.model)
-    with open(args.out,'w') as f:
-        for d in subset():
-            msg, choices = prompt(d)
-            ids=tok.apply_chat_template([dict(role='user',content=msg)],tokenize=True,
-                                        add_generation_prompt=True,enable_thinking=False)
-            ids = ids if isinstance(ids,list) else ids['input_ids']
-            nums = [tok.encode(str(i),add_special_tokens=False) for i in range(len(choices))]
-            assert all(len(n)==1 for n in nums)
-            logits = model(mx.array([ids]))[0,-1,[n[0] for n in nums]]
-            pred = choices[mx.argmax(logits).item()]
-            f.write(json.dumps(dict(id=d['id'],prediction=pred,choices=choices),ensure_ascii=False)+'\n')
+    import torch
+    from transformers import AutoModelForCausalLM,AutoTokenizer
+    from huggingface_hub import model_info
+    assert torch.cuda.is_available(), 'CUDA GPU required'
+    rev=model_info(args.model,revision=args.revision).sha
+    args.out.parent.mkdir(exist_ok=True,parents=True)
+    records=list(jobs())
+    old=[json.loads(s) for s in args.out.read_text().splitlines()] if args.out.exists() else []
+    assert len(old)<=len(records)
+    for row,(ident,_,choices,digest) in zip(old,records):
+        assert (row['id'],row['choices'],row['digest'],row['model'],row['rev'])==(ident,choices,digest,args.model,rev)
+    if len(old)==len(records):
+        return
+    print('GPU:',torch.cuda.get_device_name(),args.model,rev,'start',len(old),flush=True)
+    tok=AutoTokenizer.from_pretrained(args.model,revision=rev,padding_side='left')
+    model=AutoModelForCausalLM.from_pretrained(args.model,revision=rev,dtype=torch.bfloat16,
+                                  device_map={'':'cuda:0'},use_safetensors=True).eval()
+    digits=[tok.encode(str(i),add_special_tokens=False) for i in range(10)]
+    assert all(len(d)==1 for d in digits)
+    with torch.inference_mode(), args.out.open('a') as f:
+        for i in range(len(old),len(records),args.batch):
+            group=records[i:i+args.batch]
+            texts=[tok.apply_chat_template([dict(role='user',content=msg)],tokenize=False,
+                        add_generation_prompt=True,enable_thinking=False) for _,msg,_,_ in group]
+            batch=tok(texts,padding=True,add_special_tokens=False,return_tensors='pt').to('cuda')
+            logits=model(**batch, use_cache=False, logits_to_keep=1).logits[:, -1, [d[0] for d in digits]].float().cpu()
+            for (ident,_,choices,digest), row in zip(group,logits):
+                scores=row[:len(choices)]
+                pred=choices[scores.argmax().item()]
+                rec=dict(id=ident,prediction=pred,choices=choices,logits=scores.tolist(),
+                         digest=digest,model=args.model,rev=rev)
+                f.write(json.dumps(rec,ensure_ascii=False)+'\n')
             f.flush()
+            if i%64==0 or i+len(group)==len(records):
+                print(i+len(group),'/',len(records),flush=True)
 
 
 if __name__=='__main__':
