@@ -7,3 +7,7 @@ Use only the directed unlabelled graph, the units and their sentence context, an
 For Russian, separately train the same graph head with RuBERT-tiny2 on the original six speech-act labels. Explicit links point to the quoted turn, other turns take the immediately preceding one, with a special root for the first turn. Use development joint accuracy to select checkpoints. Freeze the original state transitions, compare on all 480 test and 32 challenge dialogues. These previously inspected splits are follow-up diagnostics. Russian and STAC labels are never pooled. No test tuning.
 
 Report uncertainty conditional on the release. Resample whole STAC subdocuments and show per-game outcomes since the test has only four source games. Resample Russian pairs as intact units. Do not equate independent annotators for the published STAC data with a human validation of our synthetic Russian examples.
+
+## Pre-scoring supplement
+
+While fitting English models, before fitting the Russian graph models, we added an independent routing control to the Russian inference list. Both variants of each of 160 new generated chats have the same speakers and words, including one acceptance and one refusal. Only the two reply targets are exchanged. This changes two fields. Evaluate one prespecified target per pair and the full four-field state. This diagnostic is separate from the primary STAC result and the 480 original Russian cases. No checkpoint is selected on these data.
