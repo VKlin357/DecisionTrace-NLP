@@ -1,0 +1,51 @@
+\subsection{Repeating STAC and testing each component}
+We retrained all six graph networks from the same pretrained revisions with the original seeds and schedule, changing hardware from an RTX A5000 to an H100. Each network uses the first epoch with highest development accuracy. These are follow-up measurements on the same four test games.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Approach & Seed & Epoch & Dev (\%) & Hits & Test (\%) & Macro-F1\\
+\midrule
+RoBERTa pair & 17 & 4 & 73.52 & 849 & 75.27 & 53.06\\
+RoBERTa graph & 17 & 3 & 74.65 & 840 & 74.47 & 52.93\\
+RoBERTa graph & 31 & 4 & 74.74 & 861 & 76.33 & 56.62\\
+RoBERTa graph & 53 & 5 & 74.49 & 866 & 76.77 & 58.43\\
+DeBERTa graph & 17 & 5 & 71.81 & 847 & 75.09 & 51.73\\
+DeBERTa graph & 31 & 5 & 72.38 & 856 & 75.89 & 53.75\\
+DeBERTa graph & 53 & 5 & 73.19 & 862 & 76.42 & 53.76\\
+\midrule
+Six local heads & --- & --- & 74.25 & 877 & 77.75 & 56.79\\
+\textbf{Six graph heads} & --- & --- & 75.22 & 882 & 78.19 & 58.38\\
+\midrule
+RoBERTa-large & 17 & 4 & 75.55 & 872 & 77.30 & 56.56\\
+DeBERTa-v3-large & 17 & 5 & 74.09 & 826 & 73.23 & 48.83\\
+Two large graph heads & --- & --- & 76.52 & 880 & 78.01 & 56.73\\
+\bottomrule
+\end{tabular}
+\caption{H100 results on all 1,128 STAC links. The large models use a backbone learning rate of $10^{-5}$ and the same graph head. We report their unweighted mean separately.}
+\end{table}
+\textbf{Replication.} The two six-model ensembles agree on 1,077 of 1,128 labels. The rerun fixes 14 errors and introduces 17. Its accuracy difference from the original ensemble is $-0.27$ points (95\% interval $-1.35$ to $+0.80$). The difference from its own local heads is $+0.44$ points (95\% interval $-0.74$ to $+1.65$).
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Component removed & Epoch & Hits & Test (\%) & Macro-F1 & $\Delta$ points\\
+\midrule
+None (full graph) & 3 & 840 & 74.47 & 52.93 & 0.00\\
+Shared source & 5 & 855 & 75.80 & 55.15 & $+1.33$\\
+Shared target & 5 & 852 & 75.53 & 54.54 & $+1.06$\\
+Incoming to source & 4 & 847 & 75.09 & 54.06 & $+0.62$\\
+Outgoing from target & 3 & 850 & 75.35 & 53.72 & $+0.89$\\
+All neighbour channels & 5 & 843 & 74.73 & 53.90 & $+0.27$\\
+Numeric inputs & 5 & 850 & 75.35 & 55.69 & $+0.89$\\
+Learned gate & 3 & 835 & 74.02 & 51.71 & $-0.44$\\
+Auxiliary local loss & 4 & 850 & 75.35 & 54.49 & $+0.89$\\
+\bottomrule
+\end{tabular}
+\caption{One change per refit of RoBERTa-base at seed 17. Positive differences favor removal. Without neighbours, the update block still processes the local representation. The independent pair classifier omits the entire block.}
+\end{table}
+
+\textbf{Interpretation.} Seven of eight removals improve the seed-17 score. The full model at this seed trails the other two RoBERTa runs by 21 and 26 hits, larger than any change in the component table. These one-seed comparisons cannot isolate a reliable contribution for each channel. The large ensemble also trails the six-model replication by two hits.
+\newpage

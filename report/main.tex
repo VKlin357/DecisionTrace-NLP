@@ -31,7 +31,7 @@
 \maketitle
 \begin{abstract}
 A short approval can settle the wrong proposal if a system ignores its addressee. We test two uses of reply structure. Our network labels a link using adjacent links in a dialogue graph. \input{headline}
-A Russian tracker uses replies to update a task owner or deadline. Rules recover 438 of 480 target fields in generated chats, compared with 403 after removing links. With identical words and swapped links, rules solve both versions of 143 out of 160 pairs. \projectcode.
+On Minecraft dialogues and scientific abstracts, graph models outperform matched pair models by 2.19 and 1.94 points. On 480 synthetic Russian chats, adapting Qwen3-8B raises target accuracy from 41.67\% to 93.33\%. When only reply targets change, it solves both versions in 131 of 160 pairs. \projectcode.
 \end{abstract}
 
 \section{Introduction}
@@ -244,14 +244,17 @@ Tagger & \textcolor{slate}{Without links} & \textcolor{ink}{With links}\\
 \textbf{A stricter check.} In the 160 routing pairs the two answer destinations are the only changed inputs. Both proposers are distinct from both respondents. Each transcript has four assignments, two offers and two answers. A tracker that uses text alone has no way to tell the two outcomes apart. \input{routeeffect}
 \newpage
 
+\input{generalization}
+\input{replication}
+\input{adaptation}
 \subsection{Where systems fail}
 \input{stacerror}
 
 \textbf{Two approval phrases.} The rule tracker keeps the right value for every refusal, yet accepts only 198 of 240 updates correctly. The phrases \ru{«мне подходит, давайте»} and \ru{«всё, договорились»} each account for 21 missed updates. In test dialogue 0004-0, Nina agrees to take over a contract in turn 12. The first-person cue in \ru{«мне»} and the suggestion cue \ru{«давайте»} cause a new proposal to be opened. The tracker retains Vera, assigned at turn 2. We kept both error groups in the reported evaluation.
 
-\textbf{Option order.} Reversing the options changes 152 of 480 Qwen answers while improving the total by only five. In the two-example run, 182 answers are correct compared with 200 in the original run. The two examples lengthen the prompt and are fixed for each field. These results do not establish that demonstrations generally hurt. With the original order, Qwen resolves 103 accepted and 97 rejected cases. Both twins are correct in only 33 pairs.
+\textbf{Option order before adaptation.} Reversing the options changes 152 of 480 Qwen answers while improving the total by only five. In the two-example run, 182 answers are correct compared with 200 in the original run. The two examples lengthen the prompt and are fixed for each field. These results do not establish that demonstrations generally hurt. With the original order, Qwen resolves 103 accepted and 97 rejected cases. Both twins are correct in only 33 pairs.
 
-\textbf{Implicit roles and topic changes.} On the 32 additional scenarios the rule tracker gets 14 of 16 owners and 10 of 16 deadlines. Qwen gets 14 and 15. In scenario 02, Lena asks \ru{«А давайте я вместо Димы?»} and Dima agrees. The rules cite the correct proposal and reply but select Dima, the explicitly mentioned name. Qwen chooses Lena. In scenario 18, both systems pick the report deadline for a video when the topic switches. A bootstrap over the short scenarios gives a rule-minus-Qwen interval from $-31.25$ to $0$ percentage points.
+\textbf{Implicit roles and topic changes.} On the 32 additional scenarios the rule tracker gets 14 of 16 owners and 10 of 16 deadlines. Frozen Qwen gets 14 and 15. In scenario 02, Lena asks \ru{«А давайте я вместо Димы?»} and Dima agrees. The rules cite the correct proposal and reply but select Dima, the explicitly mentioned name. Qwen chooses Lena. In scenario 18, both systems pick the report deadline for a video when the topic switches. A bootstrap over the short scenarios gives a rule-minus-Qwen interval from $-31.25$ to $0$ percentage points.
 
 \subsection{Limitations}
 STAC provides the graph, including future edges, and uses a shared taxonomy in which acknowledgements and answers can map to the same label. The small number of held-out games limits generalization to new groups (Appendix A). We have no aligned predictions from the published systems for a paired significance test against them.
@@ -261,15 +264,15 @@ For Russian, repeated templates, known rosters and authors' access to the genera
 \section{Conclusion}
 \input{conclusion}
 \newpage
-\begingroup\small
+\begingroup\small\setlength{\bibsep}{2.6pt}
 \bibliographystyle{apalike}
 \bibliography{lit}
 \endgroup
 
 \subsection*{Reproduction and access}
-The included repository contains the training code, pinned revisions, per-run predictions and checksums. The script \texttt{study/fit.sh} trains the new models on CUDA. The module \texttt{study.score} recomputes both evaluations from saved logits. For a direct check against the original test rows run \texttt{python -m study.verify}. The original STAC data are available under \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}. The repository downloads them from the authors' public release on demand. No model checkpoints or private conversations are included.
+The included repository contains the training code, pinned revisions, per-run predictions and checksums. The scripts \texttt{study/fit.sh} and \texttt{extension/fit.sh} train the original graph and follow-up models on CUDA. Run \texttt{study.score} and \texttt{extension.evaluate} as Python modules to score the archived logits. For a direct check against the original test rows run \texttt{python -m study.verify}. The original STAC data are available under \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}. The repository downloads them from the authors' public release on demand. We include the LoRA adapter and exclude base weights and private messages. Reloading the adapter reproduced all 1,264 validation and evaluation score vectors on the same H100.
 
-The offline \texttt{study.html} displays the STAC confusion matrix and both versions of every routing case. The separate \texttt{demo.html} accepts a user-written Russian chat and highlights the messages supporting each decision. Both pages work offline. The live chat demo uses the lightweight tracker. The graph experiments shown in the study view are saved outputs.
+Two offline pages accompany the paper. \texttt{study.html} displays the saved results for all three English corpora and both versions of each routing case. \texttt{demo.html} runs the lightweight tracker on a user-written Russian chat and highlights supporting messages.
 \newpage
 \input{audit}
 \end{document}

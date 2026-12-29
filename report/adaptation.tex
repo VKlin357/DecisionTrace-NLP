@@ -1,0 +1,42 @@
+\subsection{Can an adapted language model use the reply target?}
+The frozen model often chose a different option when we reversed the list. We kept the question, candidates and scoring rule fixed and changed only the trainable adapter. In this experiment a correct decision means choosing one value. A model can answer correctly without recovering the other fields or their supporting evidence.
+
+\textbf{Training.} We fit a low-rank adapter \citep{lora} in the query and value projections of Qwen3-8B. Rank 16, scale parameter 32 and dropout .05 give 7,667,712 trainable parameters. We minimize cross-entropy over valid choice digits on the 1,600 training chats. We use seed 17, BF16, AdamW at $10^{-4}$ with weight decay .01, four microbatches of four examples per step, 5\% warmup and linear decay. Two epochs yield 226 and 232 correct development answers out of 240. We retain epoch two.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+System and order & Target /480 & Both /240 & Owner /234 & Due /246 & Extra /32\\
+\midrule
+Frozen, original & 200 & 32 & 93 & 107 & 29\\
+Frozen, reversed & 207 & 35 & 92 & 115 & 29\\
+\textbf{LoRA, original} & \textbf{448} & \textbf{208} & 209 & 239 & 31\\
+LoRA, reversed & 443 & 203 & 208 & 235 & 31\\
+\bottomrule
+\end{tabular}
+\caption{Correct counts on the H100 with identical batching, once with the adapter disabled and once enabled. The original A5000 run is retained in Section 6.2. Ten of its 480 predictions differ from the H100 frozen control despite equal accuracy.}
+\end{table}
+
+\textbf{Answer quality.} On the main test, adaptation corrects 252 errors and creates four, raising accuracy from 41.67\% to 93.33\% (paired gain 51.67 points, 95\% interval 47.29 to 56.04). Reversing the options changes 30 adapted answers and 152 frozen ones. Relative to the rules, LoRA corrects 36 errors but adds 26. The paired interval for the 2.08-point gain spans zero ($-1.04$ to $+5.21$). Owners account for 25 of the 32 remaining errors.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Reply targets hidden} & \multicolumn{2}{c}{Reply targets visible}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+System & Target /320 & Both /160 & Target /320 & Both /160\\
+\midrule
+Frozen Qwen3 & 137 & 0 & 167 & 21\\
+Qwen3 with LoRA & 160 & 0 & 291 & 131\\
+Rule tracker & 160 & 0 & 303 & 143\\
+\bottomrule
+\end{tabular}
+\caption{Identical-word intervention added as a diagnostic during training. We extended date extraction to include June for these chats. All previous prompts were unchanged.}
+\end{table}
+
+\textbf{Reading the link.} With LoRA, showing the reply targets raises accuracy by 40.94 points (95\% interval 37.81 to 43.75). The adapted model changes its prediction in 132 pairs and solves both versions in 131. The rules still solve 12 more pairs.
+
+\textbf{A dissenting example.} In scenario 20, Anya votes for Friday. Dima suggests deciding after lunch. The adapted model chooses Friday even though nobody confirmed it. The gain over frozen Qwen on these 32 cases is two answers, with a paired interval of $-6.25$ to $+18.75$ points. A larger independently labelled test is needed.
+\newpage
