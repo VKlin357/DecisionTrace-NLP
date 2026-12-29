@@ -1,0 +1,33 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "device": "NVIDIA H100 80GB HBM3",
+  "adapter_sha256": "7b53fd8ce6b481b340fffbb461448bfa6c43233483f65df4bd7e0b240842ae01",
+  "results": {
+    "dev": {
+      "n": 240,
+      "changes": 0,
+      "max_delta": 0.0
+    },
+    "test": {
+      "n": 480,
+      "changes": 0,
+      "max_delta": 0.0
+    },
+    "test_reverse": {
+      "n": 480,
+      "changes": 0,
+      "max_delta": 0.0
+    },
+    "challenge": {
+      "n": 32,
+      "changes": 0,
+      "max_delta": 0.0
+    },
+    "challenge_reverse": {
+      "n": 32,
+      "changes": 0,
+      "max_delta": 0.0
+    }
+  }
+}
