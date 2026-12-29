@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
-<title>DecisionTrace · Проверка гипотезы</title>
+<title>DecisionTrace · Диалоги и результаты</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#172e35;--muted:#51696e;--bg:#f4f6f2;--line:#d8e2dd;--green:#08695d;--mint:#e1f3eb;--gold:#ffda8d;--red:#9f3f22}
@@ -32,24 +32,24 @@ h1{font-size:clamp(29px,4vw,47px);letter-spacing:-.043em;font-weight:680;line-he
 <div class="switch"><button id="openRu" aria-pressed="true">Эксперимент с ответами</button><button id="openEn" aria-pressed="false">Результаты STAC</button><button id="openMore" aria-pressed="false">Проверка моделей</button></div></header>
 <main>
 <section id="ru">
-<h1>Кому ответили «да»?</h1>
-<p class="lead">В двух версиях чата совпадают все слова и авторы. Поменяйте адресатов последних двух ответов и проверьте, как изменятся решения.</p>
+<h1>О чём договорились в чате?</h1>
+<p class="lead">Переключитесь с варианта А на Б. Слова останутся теми же, а два последних ответа будут относиться к другим предложениям.</p>
 <div class="layout"><div>
 <section class="panel"><div class="row"><h2>Чат команды</h2><div class="actions"><button id="prev" aria-label="Предыдущая пара">←</button><span id="counter" class="num"></span><button id="next" aria-label="Следующая пара">→</button></div></div><div id="chat" class="rows"></div></section>
-<div class="block">Номер справа указывает на предложение, к которому относится ответ. Все 160 пар созданы специально для проверки этой связи.</div>
+<div class="block">Стрелка справа показывает, на какое сообщение ответил участник. Все 160 пар диалогов мы составили для этого эксперимента.</div>
 </div><div>
-<section class="panel dark"><h2>К какому сообщению относится ответ?</h2><p>В варианте А первый ответ относится к №5, в варианте Б — к №6.</p><div class="row"><button id="a">Вариант А</button><button id="b">Вариант Б</button></div></section>
+<section class="panel dark"><h2>К чему относится ответ?</h2><p>В варианте А участник отвечает на предложение № 5, а в варианте Б — на № 6. Посмотрите на строку 7.</p><div class="row"><button id="a">Вариант А</button><button id="b">Вариант Б</button></div></section>
 <section class="panel"><div class="row"><h2 id="decisionTitle">Два решения</h2><select id="method" aria-label="Метод"><option>Правила со связями</option><option>Правила без связей</option><option>Графовый RuBERT</option><option>Qwen3-8B</option><option>Qwen3-8B + LoRA</option><option>LoRA без связей</option></select></div><div id="decisions" class="rows" aria-live="polite"></div></section>
-<section class="panel"><h2>На всём наборе</h2><div class="metrics rows" id="routeScore"></div>
-<p class="block">Звёздочкой отмечено целевое поле. Пара засчитывается, если это поле верно в обеих версиях. Для «всех полей» нужны оба исполнителя и оба срока в одной версии.</p></section>
+<section class="panel"><h2>Результаты по 160 парам</h2><div class="metrics rows" id="routeScore"></div>
+<p class="block">Звёздочкой отмечен вопрос, который мы проверяем. Засчитываем пару, если ответ верен в обоих вариантах. Для «Всех полей» нужно угадать обоих исполнителей и оба срока в одном диалоге.</p></section>
 </div></div>
 </section>
 <section id="en" hidden>
-<h1>Связи в настоящих переговорах</h1>
-<p class="lead">На STAC известны две связанные реплики. Модель выбирает один из 11 типов связи. Например, она различает ответ на вопрос, комментарий и пояснение.</p>
+<h1>Как связаны реплики игроков?</h1>
+<p class="lead">В STAC уже известно, какие реплики связаны. Модель выбирает один из 11 типов связи, например ответ на вопрос, комментарий или пояснение.</p>
 <div class="layout">
 <div><section class="panel"><div class="row"><h2>Матрица ошибок</h2><span class="tag">1 128 связей · 109 фрагментов</span></div>
-<p class="block">Строки обозначают эталон, столбцы — прогноз ансамбля. Нажмите на ячейку, чтобы прочитать результат.</p>
+<p class="block">По строкам идёт разметка, по столбцам — ответы модели. Нажмите на ячейку, чтобы узнать, сколько раз модель дала такой ответ.</p>
 <div class="scroller"><table id="matrix" aria-label="Матрица ошибок"></table></div><div id="hint" aria-live="polite"></div></section>
 <section class="panel"><h2>Четыре игры в тесте</h2><div class="rows" id="game"></div></section></div>
 <div><section class="panel"><div class="row"><h2>Точность на STAC</h2><span class="num">от 0 до 100%</span></div><div id="compare"></div>
@@ -59,7 +59,7 @@ h1{font-size:clamp(29px,4vw,47px);letter-spacing:-.043em;font-weight:680;line-he
 </section>
 <section id="transfer" hidden>
 <h1>Где помогает граф?</h1>
-<p class="lead">Выберите корпус и сравните модели на одних и тех же связях. Тестовые данные каждого корпуса отложены до оценки. Для каждого корпуса модели обучались отдельно.</p>
+<p class="lead">Для каждого корпуса мы обучили модели отдельно. Выберите корпус и посмотрите, как меняется точность на одних и тех же примерах.</p>
 <div class="layout"><div>
 <section class="panel"><div class="row"><h2>Проверка на трёх корпусах</h2>
 <select id="dataset" aria-label="Корпус"><option value="scidtb">SciDTB</option><option value="msdc">MSDC</option><option value="stac">STAC</option></select></div>
@@ -67,20 +67,20 @@ h1{font-size:clamp(29px,4vw,47px);letter-spacing:-.043em;font-weight:680;line-he
 <div class="scroller"><table aria-label="Качество классификации"><thead><tr><th>Модель</th><th>Верно</th><th>Точность</th><th>Macro-F1</th></tr></thead><tbody id="crossTable"></tbody></table></div>
 <p class="summaryText" id="benchmark"></p></section>
 <section class="panel"><h2>Разница в точности</h2>
-<p class="block">Точка показывает разницу в процентных пунктах. Полоса охватывает 95% бутстреп-интервал по документам. Правее нуля преимущество у графа.</p>
+<p class="block">Точка показывает разницу в процентных пунктах. Справа от нуля результат выше у первой модели в подписи. Полоса показывает 95%-й интервал по повторным выборкам документов.</p>
 <div id="intervals" aria-live="polite"></div><p class="block" id="disclosure"></p></section>
 </div><div>
 <section class="panel dark"><h2>Дообучение Qwen3-8B</h2>
-<p>Сколько целевых вопросов решено на одной и той же H100? Меняется только подключение адаптера LoRA.</p>
+<p>Мы задали модели 480 вопросов об исполнителях и сроках. На одной H100 сравнили ответы с адаптером LoRA и без него.</p>
 <div class="metrics" id="adapt"></div><p class="summaryText" id="flip"></p></section>
 <section class="panel"><div class="row"><h2>Когда меняется только адресат</h2></div>
 <div class="scroller"><table aria-label="Сценарии с перестановкой адресатов"><thead><tr><th>Модель</th><th>Вопросы</th><th>Обе версии</th></tr></thead><tbody id="links"></tbody></table></div>
-<p class="block">У 160 пар совпадают слова и авторы сообщений. Модель должна верно ответить в обеих версиях каждой пары.</p>
+<p class="block">В каждой паре меняются только ссылки на сообщения. В последнем столбце считаем пары, где модель правильно ответила оба раза.</p>
 <button id="tryQwen">Посмотреть ответы Qwen →</button></section>
-<section class="panel"><h2>Восемь проверок на STAC</h2><p class="block">По очереди отключали один компонент и заново обучали RoBERTa с одним начальным значением 17. Выберите компонент, чтобы увидеть, как изменился результат.</p>
+<section class="panel"><h2>Восемь проверок на STAC</h2><p class="block">В каждом запуске мы отключали один компонент и заново обучали RoBERTa с тем же начальным значением (17). Выберите компонент для сравнения.</p>
 <select aria-label="Отключённый компонент" id="omit"></select><p class="block" id="removed" aria-live="polite"></p></section>
 </div></div></section>
-<footer>Результаты сохранены после обучения на RunPod. Страница работает без сети. <a href="report/main.pdf">Статья</a> · <a href="demo.html">Свой диалог</a> · <a href="https://aclanthology.org/2025.disrpt-1.1/">DISRPT 2025</a></footer>
+<footer>Здесь показаны сохранённые ответы моделей. Интернет для просмотра не нужен. <a href="report/main.pdf">Статья</a> · <a href="demo.html">Свой диалог</a> · <a href="https://aclanthology.org/2025.disrpt-1.1/">DISRPT 2025</a></footer>
 </main>
 <script type="application/json" id="records">/*RECORDS*/</script>
 <script>
@@ -120,7 +120,7 @@ function render(){
                make('span',ok?'actual':'wrong',(ok?'✓ ':'× ')+(val||'нет')));
     byId('decisions').append(row);
   });
-  byId('routeScore').replaceChildren(kpi('Целевое поле',stats.focus+' / 320'),
+  byId('routeScore').replaceChildren(kpi('Верных ответов',stats.focus+' / 320'),
      kpi('Обе версии',stats.both+' / 160'));
   if(method<3)byId('routeScore').append(kpi('Все поля',stats.joint+' / 320'));
   else byId('routeScore').append(kpi('Ссылки',method===5?'Скрыты':'Видны'));
@@ -208,23 +208,23 @@ function followup(){
       cells('crossTable',[label,score.correct,fmt(score.accuracy)+'%',fmt(score.macro_f1)+'%'],highlight);
     }
     if(code==='stac'){
-      line('Исходные шесть',st.test.ensemble);
-      line('Повтор на H100',t.graph,true);line('Локальные выходы',t.local);
+      line('Первый запуск, 6 моделей',st.test.ensemble);
+      line('Повтор на H100',t.graph,true);line('До учёта соседей',t.local);
       line('Две большие модели',t.large);
     }else{
-      line('Граф · два запуска',t.graph,true);line('Только пара',t.pair);line('Локальные выходы',t.local);
+      line('Граф · два запуска',t.graph,true);line('Только пара',t.pair);line('До учёта соседей',t.local);
     }
-    byId('benchmark').textContent='Лучшая система в таблице 4 DISRPT 2025 для этого корпуса получила '+fmt(d.reference)+'%. Разница для выделенной модели относительно этого результата составляет '+signed(t.graph.accuracy-d.reference)+' п. п.';
-    const comparisons=code==='stac'?[['Повтор минус исходный результат',d.vs_original]]:[['Граф минус отдельная модель пары',d.vs_pair]];
-    comparisons.push(['Граф минус локальный выход',d.vs_local]);
+    byId('benchmark').textContent='Лучший результат в таблице 4 DISRPT 2025 — '+fmt(d.reference)+'%. Разница с ним у выделенной модели '+signed(t.graph.accuracy-d.reference)+' п. п.';
+    const comparisons=code==='stac'?[['Повтор на H100 и первый запуск',d.vs_original]]:[['Граф и отдельно обученная модель пары',d.vs_pair]];
+    comparisons.push(['Прогноз после и до учёта соседей',d.vs_local]);
     const limit=Math.max(1,Math.ceil(Math.max(...comparisons.flatMap(([,v])=>v.interval.map(Math.abs)))));
     for(const [name,val] of comparisons)change(name,val.interval,limit);
     const v=comparisons[0][1];
-    byId('disclosure').textContent='В первом сравнении исправлено ошибок — '+v.gained+', появилось новых — '+v.lost+'. '+(code==='stac'?'В тесте всего четыре игры. Интервалы по фрагментам не учитывают зависимость внутри игры.':'Локальный выход получен до обмена информацией с соседями в той же сети. Модель пары обучена отдельно.');
+    byId('disclosure').textContent='В первом сравнении исправлено '+v.gained+' из прежних ошибок. Новых ошибок — '+v.lost+'. '+(code==='stac'?'В тесте всего четыре игры. Интервалы по фрагментам не учитывают зависимость внутри игры.':'Во втором сравнении смотрим, как изменились ответы одной и той же сети после учёта соседей.');
   }
   byId('dataset').onchange=draw;draw();
   byId('adapt').append(kpi('Без адаптера',q.test.matched.correct+' / 480'),kpi('С LoRA',q.test.lora.correct+' / 480'));
-  byId('flip').textContent='При перестановке вариантов изменилось ответов — '+q.test_changes.matched+' до обучения и '+q.test_changes.lora+' после. На 32 дополнительных сценариях верных ответов было '+q.challenge.matched.correct+', стало '+q.challenge.lora.correct+'.';
+  byId('flip').textContent='Когда мы поменяли порядок вариантов, исходная модель изменила '+q.test_changes.matched+' ответа, а дообученная — '+q.test_changes.lora+'. На 32 дополнительных примерах число верных ответов выросло с '+q.challenge.matched.correct+' до '+q.challenge.lora.correct+'.';
   for(const [key,name] of [['flat_lora','LoRA без связей'],['routing_frozen','Qwen3-8B'],['routing_lora','Qwen3-8B + LoRA'],['ensemble','Графовый RuBERT'],['rules','Правила']]){
     const v=db.ru[key];cells('links',[name,v.focus+' / 320',v.both+' / 160'],key==='routing_lora');
   }

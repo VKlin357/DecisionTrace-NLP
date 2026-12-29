@@ -33,23 +33,23 @@ dialog{border:none;border-radius:18px;padding:26px;width:min(640px,95vw);backgro
 </style>
 <header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#14675c"/><path d="M9 8v9q0 6 6 6h7M9 15h7l6-6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="9" cy="8" r="3" fill="white"/><circle cx="22" cy="9" r="3" fill="#f6cb75"/><circle cx="22" cy="23" r="3" fill="#f6cb75"/></svg>DecisionTrace</div><div class="row"><span class="pill">Без отправки данных</span><button id="edit">Свой диалог</button></div></header>
 <main>
-<div class="row hero"><div><h1>О чём договорились?</h1><p>Проследите, как один ответ меняет сроки и ответственных.</p></div><button id="reset">Вернуть пример</button></div>
+<div class="row hero"><div><h1>О чём договорились?</h1><p>Кто взял задачу и когда её сдавать?</p></div><button id="reset">Вернуть пример</button></div>
 <div class="grid">
 <section class="panel"><div class="head"><h2>Чат команды</h2><span class="minor" id="amount"></span></div>
 <div id="stream"></div>
 <div class="track"><button id="prev" aria-label="На шаг назад">←</button><input id="time" type="range" min="0" aria-label="Число учтённых сообщений"><button id="next" aria-label="На шаг вперёд">→</button><span id="step"></span></div></section>
 <aside>
-<section class="panel dark" id="fork"><h2>Переносим срок?</h2><p>Измените ответ на сообщение №3. Остальной чат останется прежним.</p><div class="switch"><button id="accept">Да, переносим</button><button id="reject">Нет, оставляем</button></div></section>
+<section class="panel dark" id="fork"><h2>Переносим срок?</h2><p>Лена предложила сдать макет 15 мая вместо 12-го. Что ответит Аня?</p><div class="switch"><button id="accept">Да, переносим</button><button id="reject">Нет, оставляем</button></div></section>
 <section class="panel"><div class="head"><h2>Решения</h2><select id="method" aria-label="Метод"><option value="rule">Правила + связи</option><option value="hybrid">Гибрид + связи</option><option value="unlinked">Гибрид без связей</option><option value="linear">Классификатор</option><option value="last">Последнее упоминание</option></select></div>
 <div id="cards" aria-live="polite"></div><div id="pending"></div></section>
-<p class="minor" style="padding:13px 3px">Нажмите на номера сообщений под решением, чтобы увидеть его основание. Предложения без ответа остаются открытыми.</p>
+<p class="minor" style="padding:13px 3px">Нажмите на номер под именем или датой. В чате подсветятся сообщения, где об этом договорились.</p>
 </aside></div>
-<footer><span class="minor">Учебный прототип · Русский язык · Одно действие в реплике</span><button id="export">Скачать решения ↓</button></footer>
+<footer><span class="minor">Лучше всего работают короткие сообщения с одним действием.</span><button id="export">Скачать решения ↓</button></footer>
 </main>
 <dialog id="dialog"><div class="row"><h2>Разобрать свой диалог</h2><button id="close" aria-label="Закрыть">×</button></div>
 <div class="inputs"><label>Задачи через запятую<input type="text" id="topics"></label><label>Имена через запятую<input type="text" id="people"></label></div>
-<label>По одному сообщению на строку<textarea rows="9" id="lines" spellcheck="false"></textarea></label>
-<p class="minor">Например, «Аня: Макет сдаём 12 мая». Запись «Лена&gt;2: Да» означает ответ на вторую строку. Укажите все имена и задачи. Поддерживаются короткие сообщения на русском языке, до 300 строк.</p>
+<label>Переписка<textarea rows="9" id="lines" spellcheck="false"></textarea></label>
+<p class="minor">Пишите по одной реплике на строку, например «Аня: Макет сдаём 12 мая». Если Лена отвечает на вторую реплику, напишите «Лена&gt;2: Да». Добавьте все имена и задачи в поля выше. Можно вставить до 300 строк.</p>
 <p id="error" role="alert"></p><div class="row"><button id="cancel">Отмена</button><button class="primary" id="apply">Разобрать</button></div></dialog>
 <script>/* Identical inference code for the browser and the benchmark. No access to gold fields. */
 'use strict';
@@ -220,7 +220,7 @@ function render(){
   const cur={...chat,turns:chat.turns.slice(0,step)};
   const name=$('method').value;
   output=Trace.predict(cur,name==='rule'||name==='last'?null:model,name);
-  $('amount').textContent=chat.people.length+' участн. · '+chat.turns.length+' сообщ.';
+  $('amount').textContent='Участников — '+chat.people.length+' · Сообщений — '+chat.turns.length;
   $('time').max=chat.turns.length;$('time').value=step;
   $('prev').disabled=!step;$('next').disabled=step===chat.turns.length;
   $('step').textContent=step+' из '+chat.turns.length;
@@ -286,7 +286,7 @@ $('apply').onclick=()=>{
       let items=$(id).value.split(',').map(s=>s.trim()).filter(Boolean);
       if(!items.length||items.length>16||items.some(s=>s.length>60||/[.:>]/.test(s))||
          new Set(items.map(x=>x.toLowerCase())).size!==items.length)
-        throw Error('Укажите от 1 до 16 разных значений в каждом поле без точек, двоеточий и знака >.');
+        throw Error('Укажите от 1 до 16 имён и задач без повторов. В каждом названии допустимо до 60 символов без точек, двоеточий и знака >.');
       return items;
     }
     const people=list('people'),topics=list('topics');
@@ -294,10 +294,10 @@ $('apply').onclick=()=>{
     if(lines.length>300)throw Error('Максимум 300 сообщений.');
     const turns=lines.map((l,i)=>{
       const m=l.trim().match(/^([^>:]+?)(?:>(\d+))?\s*:\s*(.+)$/);
-      if(!m||m[3].length>1000)throw Error('Строка '+(i+1)+'. Проверьте формат и длину до 1000 символов.');
+      if(!m||m[3].length>1000)throw Error('Строка '+(i+1)+'. Укажите имя и текст через двоеточие. В сообщении может быть до 1000 символов.');
       const speaker=m[1].trim(),reply=Number(m[2]||0);
       if(!people.includes(speaker))throw Error('Добавьте «'+speaker+'» в список участников.');
-      if(m[2]&&(reply<1||reply>i))throw Error('Строка '+(i+1)+'. Ответ должен указывать на предыдущее сообщение.');
+      if(m[2]&&(reply<1||reply>i))throw Error('Строка '+(i+1)+'. Укажите номер одного из сообщений выше.');
       return {speaker,reply,text:m[3]};
     });
     chat={people,topics,turns};step=turns.length;custom=true;
