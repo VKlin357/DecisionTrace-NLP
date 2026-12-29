@@ -18,4 +18,6 @@ python -m extension.data
 mkdir -p results/extension
 python -u -m extension.train || echo 'Review any failed encoder runs before scoring'
 python -u -m extension.lora
+test -f results/extension/replay.json || python -u -m extension.replay
+test -f results/extension/routing.json || python -u -m extension.routing
 echo "Run python -m extension.evaluate after retrieving the exports."

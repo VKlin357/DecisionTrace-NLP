@@ -23,3 +23,5 @@ Training runs on RunPod. Local work is limited to building, verification, scorin
 ## Additional diagnostic defined during fitting
 
 Before running inference on routing, add the same forced-choice test for the frozen model and the selected adapter on the 160 existing identical-word pairs. Test each twice, with links visible and with the reply fields set to zero. Retain the same shuffled choices within each pair. The routing generator uses June, absent from the other splits. Add June to the candidate parser for coverage and verify that no existing prompt changes. Compare target accuracy and pairs solved on both variants. This is exploratory and excluded from checkpoint selection.
+
+For a hardware check, also evaluate the frozen model on the H100 with the adapter disabled, identical prompt batches, padding and choice order to the adapted model. Report differences from the original frozen predictions, retaining both. Check all adapted answers against a fresh load of the saved adapter on the training GPU.
