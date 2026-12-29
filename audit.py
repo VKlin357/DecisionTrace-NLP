@@ -20,22 +20,46 @@ def export(dest):
             writer.writerow([d['id'],topic,'срок' if key=='due' else 'исполнитель','\n'.join(lines),'','',''])
 
 
+def records(path):
+    if path.suffix.lower() != '.xlsx':
+        with path.open(encoding='utf-8-sig', newline='') as f:
+            yield from csv.DictReader(f,delimiter=';')
+        return
+    try:
+        from openpyxl import load_workbook
+    except ImportError as error:
+        raise SystemExit('Для XLSX установите openpyxl==3.1.5 или используйте CSV') from error
+    book = load_workbook(path,read_only=True,data_only=False,keep_links=False)
+    try:
+        sheet = book['Разметка']
+        header = [str(x.value).lower().strip() for x in sheet[7][:7]]
+        if header != FIELDS:
+            raise ValueError(f'{path} — изменены столбцы формы')
+        for row in sheet.iter_rows(min_row=8,max_col=7):
+            if all(cell.value is None for cell in row):
+                continue
+            if any(cell.data_type=='f' or cell.is_date for cell in row):
+                raise ValueError(f'{path} — даты и номера нужно записать текстом')
+            yield dict(zip(FIELDS, ['' if cell.value is None else str(cell.value) for cell in row], strict=True))
+    finally:
+        book.close()
+
+
 def review(path):
     out={}
     base={d['id']:len(d['turns']) for d in examples()}
-    with path.open(encoding='utf-8-sig',newline='') as f:
-        for record in csv.DictReader(f,delimiter=';'):
-            key=record['id']
-            if key not in base or key in out:
-                raise ValueError(f'{path} — неизвестный или повторный ID {key}')
-            value=record['ответ'].strip().lower().replace('ё','е')
-            raw=record['основание'].strip()
-            if not value or not raw:
-                raise ValueError(f'{path}, {key} — заполните ответ и основание')
-            ids=() if raw=='-' else tuple(map(int,raw.split('+')))
-            if not all(1<=n<=base[key] for n in ids) or sorted(set(ids))!=list(ids) or (value!='-' and not ids):
-                raise ValueError(f'{path}, {key} — неверные номера реплик')
-            out[key]=(value,ids)
+    for record in records(path):
+        key=record['id']
+        if key not in base or key in out:
+            raise ValueError(f'{path} — неизвестный или повторный ID {key}')
+        value=record['ответ'].strip().lower().replace('ё','е')
+        raw=record['основание'].strip()
+        if not value or not raw:
+            raise ValueError(f'{path}, {key} — заполните ответ и основание')
+        ids=() if raw=='-' else tuple(map(int,raw.split('+')))
+        if not all(1<=n<=base[key] for n in ids) or sorted(set(ids))!=list(ids) or (value!='-' and not ids):
+            raise ValueError(f'{path}, {key} — неверные номера реплик')
+        out[key]=(value,ids)
     if set(out)!=set(base):
         raise ValueError(f'{path} — должны быть все {len(base)} строк')
     return out
