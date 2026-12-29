@@ -18,4 +18,4 @@ python -m extension.data
 mkdir -p results/extension
 python -u -m extension.train || echo 'Review any failed encoder runs before scoring'
 python -u -m extension.lora
-python -u -m extension.evaluate
+echo "Run python -m extension.evaluate after retrieving the exports."
