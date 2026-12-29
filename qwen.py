@@ -21,7 +21,7 @@ def prompt(d,reverse=False):
         options = d['people'][:]
         question = 'Кто сейчас отвечает за задачу'
     else:
-        matches = re.findall(r'\b(?:\d{1,2} (?:декабря|января|марта|апреля|мая)|'+'|'.join(WEEK)+r')\b', text.lower())
+        matches = re.findall(r'\b(?:\d{1,2} (?:декабря|января|марта|апреля|мая|июня)|'+'|'.join(WEEK)+r')\b', text.lower())
         options = sorted({WEEK.get(x,x) for x in matches})
         question = 'Какой сейчас согласован срок задачи'
     options.append(None)

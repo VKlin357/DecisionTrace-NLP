@@ -19,3 +19,7 @@ Fine-tune a Qwen3-8B LoRA adapter on the 1,600 training chats with the existing 
 ## Resources and verification
 
 Training runs on RunPod. Local work is limited to building, verification, scoring saved outputs and reporting. Save logits with revision, seed, dev history and peak memory. Recreate relation files with the original row order and call the pinned organizer scorer. Recompute from the saved exports after transfer, and keep the original archive. No private chat transcripts or team documents are required for training.
+
+## Additional diagnostic defined during fitting
+
+Before running inference on routing, add the same forced-choice test for the frozen model and the selected adapter on the 160 existing identical-word pairs. Test each twice, with links visible and with the reply fields set to zero. Retain the same shuffled choices within each pair. The routing generator uses June, absent from the other splits. Add June to the candidate parser for coverage and verify that no existing prompt changes. Compare target accuracy and pairs solved on both variants. This is exploratory and excluded from checkpoint selection.
