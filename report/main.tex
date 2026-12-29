@@ -170,7 +170,7 @@ Test & 4 & 109 & 1,128 & 240 & 480 & 5,280\\
 
 \textbf{Russian controls.} Each generated chat tracks two owners and two deadlines. One pivot changes polarity. We shuffle twin order and vary tasks, participants, months and wording banks across splits. Test has 40 pairs each with a routine change, a competing proposal, an empty field, a prior cancellation, a delayed answer or an earlier replacement. The 480 pivots use 20 distinct utterances. Each pair changes one reference value, which is checked automatically.
 
-We added 160 routing pairs with identical text and two switched reply targets. One offer is approved and the other rejected. Both affected fields change. A further 32 individually written AI-assisted scenarios have one scored field each. These include topic switches and implicit references. No independent human labels are claimed for the Russian sets. See \texttt{data/} for the generated records and \texttt{study/corpus.py} for the external download with checksums.
+We added 160 routing pairs with identical text and two switched reply targets. One offer is approved and the other rejected. Both affected fields change. A further 32 individually written AI-assisted scenarios have one scored field each. These include topic switches and implicit references. One team member later reviewed these 32 cases (page~\pageref{check:extra}). See \texttt{data/} for the generated records and \texttt{study/corpus.py} for the external download with checksums.
 \newpage
 \section{Experiments}
 \subsection{Metrics}
@@ -259,7 +259,7 @@ Tagger & \textcolor{slate}{Without links} & \textcolor{ink}{With links}\\
 \subsection{Limitations}
 STAC provides the graph, including future edges, and uses a shared taxonomy in which acknowledgements and answers can map to the same label. The small number of held-out games limits generalization to new groups (Appendix A). We have no aligned predictions from the published systems for a paired significance test against them.
 
-For Russian, repeated templates, known rosters and authors' access to the generator all favor a tailored parser. We inspected the original results before designing the new graph experiment. The additional scenarios vary in length, topic count and wording. They cannot isolate which change causes a ranking reversal. Human review of these synthetic labels remains outstanding. The STAC study supplies an independent evaluation of relation classification only.
+For Russian, repeated templates, known rosters and authors' access to the generator all favor a tailored parser. We inspected the original results before designing the new graph experiment. The additional scenarios vary in length, topic count and wording. They cannot isolate which change causes a ranking reversal. One review cannot establish how well the tracker works in real chats. The STAC study supplies an independent evaluation of relation classification only.
 
 \section{Conclusion}
 \input{conclusion}
