@@ -26,7 +26,7 @@ function render(){
   const cur={...chat,turns:chat.turns.slice(0,step)};
   const name=$('method').value;
   output=Trace.predict(cur,name==='rule'||name==='last'?null:model,name);
-  $('amount').textContent=chat.people.length+' участн. · '+chat.turns.length+' сообщ.';
+  $('amount').textContent='Участников — '+chat.people.length+' · Сообщений — '+chat.turns.length;
   $('time').max=chat.turns.length;$('time').value=step;
   $('prev').disabled=!step;$('next').disabled=step===chat.turns.length;
   $('step').textContent=step+' из '+chat.turns.length;
@@ -92,7 +92,7 @@ $('apply').onclick=()=>{
       let items=$(id).value.split(',').map(s=>s.trim()).filter(Boolean);
       if(!items.length||items.length>16||items.some(s=>s.length>60||/[.:>]/.test(s))||
          new Set(items.map(x=>x.toLowerCase())).size!==items.length)
-        throw Error('Укажите от 1 до 16 разных значений в каждом поле без точек, двоеточий и знака >.');
+        throw Error('Укажите от 1 до 16 имён и задач без повторов. В каждом названии допустимо до 60 символов без точек, двоеточий и знака >.');
       return items;
     }
     const people=list('people'),topics=list('topics');
@@ -100,10 +100,10 @@ $('apply').onclick=()=>{
     if(lines.length>300)throw Error('Максимум 300 сообщений.');
     const turns=lines.map((l,i)=>{
       const m=l.trim().match(/^([^>:]+?)(?:>(\d+))?\s*:\s*(.+)$/);
-      if(!m||m[3].length>1000)throw Error('Строка '+(i+1)+'. Проверьте формат и длину до 1000 символов.');
+      if(!m||m[3].length>1000)throw Error('Строка '+(i+1)+'. Укажите имя и текст через двоеточие. В сообщении может быть до 1000 символов.');
       const speaker=m[1].trim(),reply=Number(m[2]||0);
       if(!people.includes(speaker))throw Error('Добавьте «'+speaker+'» в список участников.');
-      if(m[2]&&(reply<1||reply>i))throw Error('Строка '+(i+1)+'. Ответ должен указывать на предыдущее сообщение.');
+      if(m[2]&&(reply<1||reply>i))throw Error('Строка '+(i+1)+'. Укажите номер одного из сообщений выше.');
       return {speaker,reply,text:m[3]};
     });
     chat={people,topics,turns};step=turns.length;custom=true;
