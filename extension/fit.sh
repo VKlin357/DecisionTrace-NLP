@@ -16,8 +16,13 @@ python -m pip install --no-cache-dir -q -r extension/requirements.txt
 nvidia-smi --query-gpu=name,memory.total --format=csv
 python -m extension.data
 mkdir -p results/extension
-python -u -m extension.train || echo 'Review any failed encoder runs before scoring'
+failed=0
+python -u -m extension.train || failed=1
 python -u -m extension.lora
 test -f results/extension/replay.json || python -u -m extension.replay
 test -f results/extension/routing.json || python -u -m extension.routing
+if [[ $failed == 1 ]]; then
+    echo 'Some encoders failed. Check the log and retry with bash extension/fit.sh --resume.' >&2
+    exit 1
+fi
 echo "Run python -m extension.evaluate after retrieving the exports."
