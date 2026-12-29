@@ -39,4 +39,6 @@ Rule tracker & 160 & 0 & 303 & 143\\
 \textbf{Reading the link.} With LoRA, showing the reply targets raises accuracy by 40.94 points (95\% interval 37.81 to 43.75). The adapted model changes its prediction in 132 pairs and solves both versions in 131. The rules still solve 12 more pairs.
 
 \textbf{A dissenting example.} In scenario 20, Anya votes for Friday. Dima suggests deciding after lunch. The adapted model chooses Friday even though nobody confirmed it. The gain over frozen Qwen on these 32 cases is two answers, with a paired interval of $-6.25$ to $+18.75$ points. A larger independently labelled test is needed.
+
+\textbf{Checking the answer key.}\label{check:extra} After the experiments, one team member annotated the 32 extra scenarios. The form omitted the answers and model predictions, but the public key was accessible. All 16 owner and 16 deadline answers matched the original key, as did the supporting turns. This includes three cancellations and four cases with no decision. Against this annotation, the rules scored 24/32, frozen Qwen 29/32 and LoRA 31/32. A single form cannot establish agreement between annotators.
 \newpage
