@@ -1,15 +1,15 @@
 # Как запустить проект
 
-Все модули, тесты и результаты доступны в [полной сборке repro-v1](https://github.com/VKlin357/DecisionTrace-NLP/archive/refs/tags/repro-v1.zip). Распакуйте архив и откройте `demo.html` или `study.html`. Если уже есть клон проекта, откройте полную версию в отдельной папке. Текущие файлы в `main` останутся на месте.
+Все модули, тесты и результаты доступны в [полной сборке repro-v2](https://github.com/VKlin357/DecisionTrace-NLP/archive/refs/tags/repro-v2.zip). Распакуйте архив и откройте `demo.html`, `study.html` или `transfer.html`. Если уже есть клон проекта, откройте полную версию в отдельной папке. Текущие файлы в `main` останутся на месте.
 
 ```bash
-git fetch origin tag repro-v1
-git worktree add --detach ../DecisionTrace-repro repro-v1
+git fetch origin tag repro-v2
+git worktree add --detach ../DecisionTrace-repro repro-v2
 cd ../DecisionTrace-repro
 python3 tools/check_modules.py --exact
 ```
 
-[Список файлов](../tools/modules.json) содержит SHA-256 для каждого из 44 исходников. Скрипт проверяет файлы локально. Параметр `--exact` также проверяет совпадение с зафиксированной версией. Для одного модуля используйте команду из таблицы.
+[Список файлов](../tools/modules.json) содержит SHA-256 для каждого из 44 исходников базовой версии. Скрипт проверяет файлы локально. Параметр `--exact` также проверяет совпадение с зафиксированной версией. Для одного модуля используйте команду из таблицы.
 
 | Модуль | Файлов | Проверка |
 |---|---:|---|
@@ -17,6 +17,8 @@ python3 tools/check_modules.py --exact
 | Данные и разметка | 8 | `python3 tools/check_modules.py --module ne-olya` |
 | RuBERT и графовые модели | 9 | `python3 tools/check_modules.py --module ez3nx` |
 | Аудит и оценка моделей | 7 | `python3 tools/check_modules.py --module boboxa2010` |
+
+Код новой серии экспериментов находится в [transfer](../transfer/). Прогнозы проверяет [test_transfer.py](../tests/test_transfer.py). Проверка 44 файлов относится только к исходным модулям.
 
 ## Как добавить свой модуль в main
 
@@ -35,4 +37,4 @@ node tests/explorer.js
 node tools/trace_pair.js 1
 ```
 
-Для последних трёх команд нужен Node.js 22 или новее. Три теста используют внешние корпуса DISRPT. Без них эти проверки пропускаются. [Инструкция по загрузке корпусов и повторению экспериментов](REPRODUCE.md).
+Для последних трёх команд нужен Node.js 22 или новее. Некоторые тесты используют внешние корпуса DISRPT. Без них эти проверки пропускаются. [Инструкция по загрузке корпусов и повторению экспериментов](REPRODUCE.md).
