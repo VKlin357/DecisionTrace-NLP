@@ -50,7 +50,7 @@ python3 -m unittest discover -s tests -v
 
 ## 3. Как повторить обучение на RTX A5000
 
-На чистом сервере использовались Linux, Python 3.12, RTX A5000 24 ГБ и образ `runpod/pytorch:2.1.0-cu1281-torch280-ubuntu2404`. Нужен доступ к PyPI, Hugging Face и GitHub. Все три энкодера и их ревизии указаны в [run.py](../study/run.py). Установку зависимостей выполняют сами сценарии. Используйте отдельную рабочую копию.
+На чистом сервере использовались Linux, Python 3.12, RTX A5000 24 ГБ и образ `runpod/pytorch:2.1.0-cu1281-torch280-ubuntu2404`. Нужен доступ к PyPI, Hugging Face и GitHub. Все три энкодера и их ревизии указаны в [run.py](https://github.com/VKlin357/DecisionTrace/blob/c4d8ec0e308e1d485fac1e0964a52e22c8da7d19/study/run.py). Установку зависимостей выполняют сами сценарии. Используйте отдельную рабочую копию.
 
 ```bash
 python3 -m venv --system-site-packages /workspace/dt-env
