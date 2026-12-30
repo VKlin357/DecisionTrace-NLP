@@ -1,0 +1,69 @@
+{
+  "snapshot": "repro-v1",
+  "modules": {
+    "VKlin357": {
+      "title": "Трекер, Qwen и сборка проекта",
+      "files": {
+        "ablate.py": "54c611eadf45d75f38a68a17f6cb15bde067077895d58037d26af4ba74d3d237",
+        "bridge.js": "a6d5ff32001ab392d7c0f6427b3ae6b0ffb3549194943de7f2965ab07bcfec6c",
+        "build.py": "d856bdd96d0bbea000b8b18fb831e6fe23aaf77698d938e30d50b41656489467",
+        "common.py": "44ecb9e30bd0cee6f188318b0c285e77d92651598695a97e84e9c56030ab336e",
+        "evaluate.py": "02da8bce3a7a7b9c3c80cd5f3d46c89d8b7a2888ed60aae23b1c2145194072e2",
+        "extension/fit.sh": "69bfc519d79ea4cd481b1c9ae545d104730251d34585fe817d32f6fcbc861d38",
+        "extension/lora.py": "7cb214a72b4444e5571ba4b27b19c2c431ce12758c057acb9bbc1de93a9ab78b",
+        "extension/replay.py": "742b9999314a7c9514f4edfe2790a610cc1885ff267e838e05965ec5f39d1f3a",
+        "extension/routing.py": "7751f10b7d293ba8e48abaf4bfbde54bb634c19307f4c5409d3addd3647d023d",
+        "gpu.sh": "519c20d41e273b37e3b709da5fcdc5baa98b69aaf78b414784f270c76ee8c606",
+        "qwen.py": "9e3aa56c3d7812ff9b62c9d4bc5b31f63c7396da65475222cd7b3ec4e4a309b5",
+        "study/explorer.py": "6a3130175ffa232da55b468fff84aa76cea437cb695880acf3f6cef54ca7edf2",
+        "tests/explorer.js": "f80343479841362b8cc4493316bb3c029c91bd4e80f1b26636015ad10cebfab0",
+        "tests/test_results.py": "34c6d7f0ad17bbafa430ed289a70f161054eb5e813bb49b7780297431f5a9b9a",
+        "tests/tracker.js": "5364edc83f17ad74fb0ea6b84df1f97955907a5510685d3b22ab23017727558f",
+        "train.py": "28647676d9be296ac621038164537047b784bf0314b05ea908330fa125813b6e",
+        "web/app.js": "f13ec3a0159a2a209b077391edf46deb48397f1e22dc35244d13b603899425de",
+        "web/engine.js": "94e1ae9171a52f9673f4c98e18729b7c52a089d1f7b4ea8e9c76595a3210e94e",
+        "web/explorer.html": "701c517070044648ddeeda96988f5e9e54bfb21164e2174672cc220a849edb09",
+        "web/index.html": "417d9492b2047a9288691d5c95453d5d89c2690d1d12bce5e20bcb6ef88b27dd"
+      }
+    },
+    "ne-olya": {
+      "title": "Данные и разметка",
+      "files": {
+        "challenge.py": "70a4e98bbd9d7954180f314cbdfca402d8b4ec955b574f7cdac405a0e9d7ef20",
+        "extension/data.py": "59b2b4ae31e4009f87919a4a0e5c28f07356e913ca011aa6949d3d0e15fee182",
+        "extension/overlap.py": "3c7e21ad1c0ad44d08ce1ad07de8c1f629efaf0d7827e099313de506c18c07d9",
+        "generate.py": "15ab78e4d2d73cb6743fa895e0e335f727fb6bf6fa33769124afac6777c8dff0",
+        "study/corpus.py": "deed4f939db21798c535a4bfdf12e0c07e3ea25d4517c52765b9622cf1292bed",
+        "study/routing.py": "4a0f6150f7d35481fbae9c9b142c4cfe158aa9bc872daefe8a88266fff87d999",
+        "tests/test_data.py": "fe7646f94a4ca85540cea673b978004ab3606d5c7f21515c7296e740b77066fc",
+        "tests/test_replay.py": "67fed8215f340eaba7b89eae1e2064159e869aeb4eb259937f8ad25e32c28927"
+      }
+    },
+    "ez3nx": {
+      "title": "RuBERT и графовые модели",
+      "files": {
+        "encoder.py": "362d193982da090e76aca67b2ce99dcb9a2577aef7cf74fd9e018da48242ad90",
+        "extension/plan.py": "6ea7c2bb220d0e9814785c53da548d9072f4e1d91831f1021402112ab37841ab",
+        "extension/train.py": "7662673be6bc0c0e4d1dc3507624db9122ed9764fbe07f64462c3cac689cc453",
+        "study/fit.sh": "c79b4668488098b85966bc16a6404e2a8d68e873b2fdbce04e1af38058eab13a",
+        "study/network.py": "a4591e2278e485a90d95e600af9e47e17f732f211134a5c144dd393161154577",
+        "study/run.py": "64b4231615206543efac306413569e0350ce18444230d4341471ee98dd8673c8",
+        "study/score.py": "ed2da73f5fa868106b108c8322ec5e43b96f62774cc946f005be5caa7216b9ea",
+        "tests/test_extension.py": "89c9d213724396f30d0e236c4a8cac24f92847a11e81bf0b7457c2ad2d1bec52",
+        "tests/test_graph.py": "ae3e5a2778a2e6c8c517c7eef05798c9c0021f14b9cb8c2e0524227b69cfa44a"
+      }
+    },
+    "boboxa2010": {
+      "title": "Проверка результатов и ошибки",
+      "files": {
+        "audit.py": "8697a3a7c69aa655a428a6139c36bf54310161d3e47c2cbd56beddf7dbb09f5c",
+        "extension/evaluate.py": "dc5236e46e1737c179471f497b655339a92e598149548e23bd2c8311a6052461",
+        "study/crosscheck.py": "0fa3640e61002e343aa59228a6a07dd8c9a1c93744bfb2259d073ca43a540620",
+        "study/verify.py": "bead6bebfe56c20002073a136425b2b26af4e4a586e752ead7b5a651338433ec",
+        "tests/test_audit.py": "1b4cf6b3c73bf9dd3c9d1cc8cc7d159c5ba477f57111bb5ae7061edf2462a515",
+        "tests/test_exports.py": "8314b67aee797bc6c6597a3079b439a9226fc693d5afab003eeb41f51e3160ca",
+        "tests/test_paper.py": "0db4093e485d64473d43094ad2a3dfc457c9a21c38ea08650dd0722a0720e3cc"
+      }
+    }
+  }
+}
