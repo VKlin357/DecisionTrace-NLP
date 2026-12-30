@@ -1,0 +1,48 @@
+\subsection{Two new tests of the graph architecture}
+We fixed the follow-up comparisons in revision \texttt{e9b8e39} after seeing the original results. We trained 25 additional encoders on an H100. Eight runs test whether the same architecture helps on two unseen English corpora. Each corpus has its own training split and label vocabulary. No parameters are transferred from STAC.
+
+\textbf{Data.} The Minecraft Structured Dialogue Corpus (MSDC) records instructions and building actions \citep{msdc}. SciDTB contains scientific abstracts \citep{scidtb}. We use their English relation files from the same DISRPT 2025 release as STAC, including repeated links and discontinuous spans. The two inputs are the directed unit texts. We use 18 local features covering direction, span positions, length, punctuation and lexical overlap, with no speaker features or extra sentence text.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Corpus & Classes & Train & Development & Test\\
+\midrule
+MSDC & 10 & 19,598 / 307 & 2,232 / 32 & 6,018 / 101\\
+SciDTB & 14 & 6,060 / 492 & 1,933 / 154 & 1,910 / 152\\
+\bottomrule
+\end{tabular}
+\caption{Relations / documents in the release. No document ID occurs in more than one split.}
+\end{table}
+
+\textbf{Matched comparison.} We fit RoBERTa-base with and without graph propagation at seeds 17 and 31, using the five-epoch schedule in Section 5. We average probabilities within each condition. The graph ensemble and the separately trained pair ensemble are the planned comparison. The official relation scorer confirms the graph results in both corpora.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Corpus & Model & Seed & Dev (\%) & Hits & Test (\%) & Macro-F1\\
+\midrule
+MSDC & Pair & 17 & 88.98 & 5,311 & 88.25 & 72.72\\
+ & Pair & 31 & 88.98 & 5,318 & 88.37 & 72.91\\
+ & Graph & 17 & 91.13 & 5,432 & 90.26 & 74.43\\
+ & Graph & 31 & 91.35 & 5,461 & 90.74 & 75.10\\
+ & Pair ensemble & --- & 89.20 & 5,326 & 88.50 & 72.77\\
+ & \textbf{Graph ensemble} & --- & 91.26 & 5,458 & \textbf{90.69} & 75.32\\
+\midrule
+SciDTB & Pair & 17 & 83.86 & 1,567 & 82.04 & 70.69\\
+ & Pair & 31 & 83.86 & 1,547 & 80.99 & 70.06\\
+ & Graph & 17 & 84.58 & 1,586 & 83.04 & 71.56\\
+ & Graph & 31 & 84.58 & 1,576 & 82.51 & 70.58\\
+ & Pair ensemble & --- & 84.07 & 1,557 & 81.52 & 70.97\\
+ & \textbf{Graph ensemble} & --- & 84.74 & 1,594 & \textbf{83.46} & 72.19\\
+\bottomrule
+\end{tabular}
+\caption{Specialized English models. The best multilingual entries in the organizers' Table 4 \citep{disrpt} score 90.00 on MSDC and 84.29 on SciDTB. Both lie inside our respective 95\% accuracy intervals of 89.63--91.72 and 81.69--85.19.}
+\end{table}
+
+\textbf{Where the gains come from.} On MSDC the graph fixes 192 pair errors and introduces 60, a gain of 2.19 points (95\% paired document interval 1.61 to 2.78). On SciDTB the counts are 61 and 24, a gain of 1.94 points (0.87 to 3.03). Both seeds improve in both domains. These intervals condition on the trained models.
+
+\textbf{Repeated inputs.} We compared both directed unit texts and all local numeric features before tokenization. No SciDTB test input matched training. In MSDC, both ensembles get 22 of 27 matching inputs right. Excluding them from scoring leaves 5,436 of 5,991 correct for the graph (90.74\%) and the same net advantage of 132 links.
+\newpage

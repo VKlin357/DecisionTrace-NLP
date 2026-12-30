@@ -1,0 +1,578 @@
+{
+  "test_order_changes": 152,
+  "test": {
+    "last": {
+      "n": 480,
+      "focus": 113,
+      "joint": 14,
+      "evidence": 0,
+      "both": 0
+    },
+    "rule": {
+      "n": 480,
+      "focus": 438,
+      "joint": 398,
+      "evidence": 438,
+      "both": 198
+    },
+    "linear": {
+      "n": 480,
+      "focus": 320,
+      "joint": 217,
+      "evidence": 268,
+      "both": 113
+    },
+    "unlinked": {
+      "n": 480,
+      "focus": 366,
+      "joint": 275,
+      "evidence": 332,
+      "both": 141
+    },
+    "hybrid": {
+      "n": 480,
+      "focus": 405,
+      "joint": 331,
+      "evidence": 382,
+      "both": 179
+    },
+    "encoder": {
+      "n": 480,
+      "focus": 347,
+      "joint": 285,
+      "evidence": 300,
+      "both": 134
+    },
+    "qwen": {
+      "n": 480,
+      "focus": 200,
+      "both": 33
+    },
+    "reverse": {
+      "n": 480,
+      "focus": 205,
+      "both": 34
+    }
+  },
+  "test_ci": {
+    "last": [
+      60.83,
+      56.25,
+      65.21
+    ],
+    "rule": [
+      -6.88,
+      -10.21,
+      -3.54
+    ],
+    "linear": [
+      17.71,
+      13.75,
+      21.88
+    ],
+    "unlinked": [
+      8.12,
+      5.83,
+      10.62
+    ],
+    "hybrid": [
+      84.38,
+      80.62,
+      87.92
+    ],
+    "encoder": [
+      12.08,
+      7.92,
+      16.46
+    ],
+    "qwen": [
+      42.71,
+      37.92,
+      47.5
+    ],
+    "reverse": [
+      41.67,
+      36.67,
+      46.67
+    ]
+  },
+  "by_kind": {
+    "cancelled": {
+      "last": {
+        "n": 80,
+        "focus": 21,
+        "joint": 2,
+        "evidence": 0,
+        "both": 0
+      },
+      "rule": {
+        "n": 80,
+        "focus": 72,
+        "joint": 60,
+        "evidence": 72,
+        "both": 32
+      },
+      "linear": {
+        "n": 80,
+        "focus": 53,
+        "joint": 34,
+        "evidence": 48,
+        "both": 21
+      },
+      "unlinked": {
+        "n": 80,
+        "focus": 63,
+        "joint": 48,
+        "evidence": 61,
+        "both": 27
+      },
+      "hybrid": {
+        "n": 80,
+        "focus": 64,
+        "joint": 53,
+        "evidence": 62,
+        "both": 28
+      },
+      "encoder": {
+        "n": 80,
+        "focus": 60,
+        "joint": 54,
+        "evidence": 56,
+        "both": 26
+      },
+      "qwen": {
+        "n": 80,
+        "focus": 44,
+        "both": 12
+      },
+      "reverse": {
+        "n": 80,
+        "focus": 37,
+        "both": 6
+      }
+    },
+    "change": {
+      "last": {
+        "n": 80,
+        "focus": 22,
+        "joint": 2,
+        "evidence": 0,
+        "both": 0
+      },
+      "rule": {
+        "n": 80,
+        "focus": 74,
+        "joint": 72,
+        "evidence": 74,
+        "both": 34
+      },
+      "linear": {
+        "n": 80,
+        "focus": 58,
+        "joint": 36,
+        "evidence": 52,
+        "both": 24
+      },
+      "unlinked": {
+        "n": 80,
+        "focus": 67,
+        "joint": 52,
+        "evidence": 62,
+        "both": 28
+      },
+      "hybrid": {
+        "n": 80,
+        "focus": 70,
+        "joint": 55,
+        "evidence": 65,
+        "both": 31
+      },
+      "encoder": {
+        "n": 80,
+        "focus": 60,
+        "joint": 43,
+        "evidence": 51,
+        "both": 24
+      },
+      "qwen": {
+        "n": 80,
+        "focus": 39,
+        "both": 8
+      },
+      "reverse": {
+        "n": 80,
+        "focus": 45,
+        "both": 13
+      }
+    },
+    "crossed": {
+      "last": {
+        "n": 80,
+        "focus": 22,
+        "joint": 5,
+        "evidence": 0,
+        "both": 0
+      },
+      "rule": {
+        "n": 80,
+        "focus": 74,
+        "joint": 64,
+        "evidence": 74,
+        "both": 34
+      },
+      "linear": {
+        "n": 80,
+        "focus": 58,
+        "joint": 36,
+        "evidence": 51,
+        "both": 21
+      },
+      "unlinked": {
+        "n": 80,
+        "focus": 39,
+        "joint": 26,
+        "evidence": 25,
+        "both": 3
+      },
+      "hybrid": {
+        "n": 80,
+        "focus": 69,
+        "joint": 57,
+        "evidence": 66,
+        "both": 32
+      },
+      "encoder": {
+        "n": 80,
+        "focus": 58,
+        "joint": 48,
+        "evidence": 52,
+        "both": 23
+      },
+      "qwen": {
+        "n": 80,
+        "focus": 33,
+        "both": 3
+      },
+      "reverse": {
+        "n": 80,
+        "focus": 34,
+        "both": 6
+      }
+    },
+    "delayed": {
+      "last": {
+        "n": 80,
+        "focus": 17,
+        "joint": 2,
+        "evidence": 0,
+        "both": 0
+      },
+      "rule": {
+        "n": 80,
+        "focus": 69,
+        "joint": 63,
+        "evidence": 69,
+        "both": 29
+      },
+      "linear": {
+        "n": 80,
+        "focus": 41,
+        "joint": 33,
+        "evidence": 24,
+        "both": 7
+      },
+      "unlinked": {
+        "n": 80,
+        "focus": 62,
+        "joint": 49,
+        "evidence": 56,
+        "both": 24
+      },
+      "hybrid": {
+        "n": 80,
+        "focus": 65,
+        "joint": 58,
+        "evidence": 59,
+        "both": 27
+      },
+      "encoder": {
+        "n": 80,
+        "focus": 53,
+        "joint": 38,
+        "evidence": 43,
+        "both": 16
+      },
+      "qwen": {
+        "n": 80,
+        "focus": 30,
+        "both": 3
+      },
+      "reverse": {
+        "n": 80,
+        "focus": 28,
+        "both": 1
+      }
+    },
+    "superseded": {
+      "last": {
+        "n": 80,
+        "focus": 14,
+        "joint": 1,
+        "evidence": 0,
+        "both": 0
+      },
+      "rule": {
+        "n": 80,
+        "focus": 72,
+        "joint": 68,
+        "evidence": 72,
+        "both": 32
+      },
+      "linear": {
+        "n": 80,
+        "focus": 54,
+        "joint": 40,
+        "evidence": 44,
+        "both": 19
+      },
+      "unlinked": {
+        "n": 80,
+        "focus": 64,
+        "joint": 47,
+        "evidence": 60,
+        "both": 26
+      },
+      "hybrid": {
+        "n": 80,
+        "focus": 65,
+        "joint": 48,
+        "evidence": 61,
+        "both": 27
+      },
+      "encoder": {
+        "n": 80,
+        "focus": 58,
+        "joint": 47,
+        "evidence": 48,
+        "both": 22
+      },
+      "qwen": {
+        "n": 80,
+        "focus": 24,
+        "both": 4
+      },
+      "reverse": {
+        "n": 80,
+        "focus": 33,
+        "both": 5
+      }
+    },
+    "vacant": {
+      "last": {
+        "n": 80,
+        "focus": 17,
+        "joint": 2,
+        "evidence": 0,
+        "both": 0
+      },
+      "rule": {
+        "n": 80,
+        "focus": 77,
+        "joint": 71,
+        "evidence": 77,
+        "both": 37
+      },
+      "linear": {
+        "n": 80,
+        "focus": 56,
+        "joint": 38,
+        "evidence": 49,
+        "both": 21
+      },
+      "unlinked": {
+        "n": 80,
+        "focus": 71,
+        "joint": 53,
+        "evidence": 68,
+        "both": 33
+      },
+      "hybrid": {
+        "n": 80,
+        "focus": 72,
+        "joint": 60,
+        "evidence": 69,
+        "both": 34
+      },
+      "encoder": {
+        "n": 80,
+        "focus": 58,
+        "joint": 55,
+        "evidence": 50,
+        "both": 23
+      },
+      "qwen": {
+        "n": 80,
+        "focus": 30,
+        "both": 3
+      },
+      "reverse": {
+        "n": 80,
+        "focus": 28,
+        "both": 3
+      }
+    }
+  },
+  "test_by_target": {
+    "owner": {
+      "last": 46,
+      "rule": 218,
+      "linear": 156,
+      "unlinked": 203,
+      "hybrid": 219,
+      "encoder": 168,
+      "qwen": 93,
+      "reverse": 92,
+      "n": 234
+    },
+    "due": {
+      "last": 67,
+      "rule": 220,
+      "linear": 164,
+      "unlinked": 163,
+      "hybrid": 186,
+      "encoder": 179,
+      "qwen": 107,
+      "reverse": 113,
+      "n": 246
+    },
+    "empty": {
+      "last": 0,
+      "rule": 80,
+      "linear": 46,
+      "unlinked": 66,
+      "hybrid": 66,
+      "encoder": 49,
+      "qwen": 30,
+      "reverse": 27,
+      "n": 80
+    }
+  },
+  "challenge_order_changes": 2,
+  "challenge": {
+    "last": {
+      "n": 32,
+      "focus": 8,
+      "evidence": 5
+    },
+    "rule": {
+      "n": 32,
+      "focus": 24,
+      "evidence": 24
+    },
+    "linear": {
+      "n": 32,
+      "focus": 14,
+      "evidence": 14
+    },
+    "unlinked": {
+      "n": 32,
+      "focus": 22,
+      "evidence": 21
+    },
+    "hybrid": {
+      "n": 32,
+      "focus": 22,
+      "evidence": 22
+    },
+    "encoder": {
+      "n": 32,
+      "focus": 16,
+      "evidence": 16
+    },
+    "qwen": {
+      "n": 32,
+      "focus": 29
+    },
+    "reverse": {
+      "n": 32,
+      "focus": 29
+    }
+  },
+  "challenge_ci": {
+    "last": [
+      43.75,
+      28.12,
+      62.5
+    ],
+    "rule": [
+      -6.25,
+      -15.62,
+      0.0
+    ],
+    "linear": [
+      25.0,
+      3.12,
+      46.88
+    ],
+    "unlinked": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hybrid": [
+      68.75,
+      53.12,
+      84.38
+    ],
+    "encoder": [
+      18.75,
+      0.0,
+      37.5
+    ],
+    "qwen": [
+      -21.88,
+      -40.62,
+      -6.25
+    ],
+    "reverse": [
+      -21.88,
+      -37.5,
+      -9.38
+    ]
+  },
+  "challenge_by_target": {
+    "owner": {
+      "last": 6,
+      "rule": 14,
+      "linear": 7,
+      "unlinked": 13,
+      "hybrid": 13,
+      "encoder": 7,
+      "qwen": 14,
+      "reverse": 14,
+      "n": 16
+    },
+    "due": {
+      "last": 2,
+      "rule": 10,
+      "linear": 7,
+      "unlinked": 9,
+      "hybrid": 9,
+      "encoder": 9,
+      "qwen": 15,
+      "reverse": 15,
+      "n": 16
+    },
+    "empty": {
+      "last": 0,
+      "rule": 5,
+      "linear": 6,
+      "unlinked": 5,
+      "hybrid": 5,
+      "encoder": 6,
+      "qwen": 6,
+      "reverse": 7,
+      "n": 7
+    }
+  }
+}

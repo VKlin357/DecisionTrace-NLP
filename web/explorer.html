@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>DecisionTrace · Диалоги и результаты</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e35;--muted:#51696e;--bg:#f4f6f2;--line:#d8e2dd;--green:#08695d;--mint:#e1f3eb;--gold:#ffda8d;--red:#9f3f22}
+body{margin:0;color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);font-variant-numeric:tabular-nums}main,header{width:min(1160px,94%);margin:auto}
+header,.row,.switch,.metrics,.tag{display:flex;align-items:center;gap:12px}header,.row{justify-content:space-between}header{min-height:84px;border-bottom:1px solid var(--line);flex-wrap:wrap;padding:16px 0}.brand{font-size:21px;font-weight:720;letter-spacing:-.7px;display:flex;align-items:center;gap:10px}
+button,input,select{font:inherit;color:inherit}button,select{font-size:14px;background:white;border-radius:10px;border:1px solid #c9d6d3;font-weight:560;padding:8px 13px;cursor:pointer}button:hover,select:hover{border-color:var(--green)}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}button:focus-visible,select:focus-visible{outline:3px solid #62afaa;outline-offset:2px}.switch{gap:4px;padding:4px;background:#e4ebe6;border-radius:13px}.switch button{border:0;background:transparent}.switch button[aria-pressed=true]{background:var(--ink)}
+h1{font-size:clamp(29px,4vw,47px);letter-spacing:-.043em;font-weight:680;line-height:1.13;margin:28px 0 9px}h2,h3,p{margin:0}h2{font-size:19px;letter-spacing:-.4px}p,.muted,small{color:var(--muted)}.lead{font-size:16px;max-width:870px;margin-bottom:22px}.layout{display:grid;grid-template-columns:1.18fr 1fr;gap:18px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:18px;min-width:0;padding:20px;margin-bottom:16px}.dark{background:#143d40;color:white;border:0}.dark p{color:#d1e6e2;margin:5px 0 14px}.dark button{background:transparent;color:white;border-color:#789796;flex:1}.dark button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}.dark button:hover{border-color:var(--gold)}
+.msg{display:grid;grid-template-columns:22px 72px 1fr auto;align-items:baseline;gap:8px;padding:12px 9px;margin:2px 0;border-radius:8px;overflow-wrap:anywhere}.msg small{font-size:12px}.msg b{font-size:14px}.msg:nth-child(5),.msg:nth-child(6){background:#eef4f1}.msg:nth-child(n+7){background:#fff4d9}.msg span:last-child{font-size:14px;font-weight:650;color:#965014}
+#decisions>.row{display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:6px;overflow-wrap:anywhere}#decisions>.row>span:last-child{text-align:right}.rows{margin-top:12px}.rows>.row{padding:10px 0;border-top:1px solid var(--line)}.bold{font-weight:620}.actual{color:var(--green);font-weight:680}.wrong{color:var(--red);font-weight:680}.block{font-size:13px;color:var(--muted);margin:7px 0}.kpi{flex:1;padding:13px;background:#eff5f1;border-radius:12px}.kpi b{display:block;font-size:23px;letter-spacing:-.6px}.kpi small{display:block}.tag{color:var(--green);font-weight:600;font-size:13px}
+.bar{margin:14px 0}.bar .row{margin-bottom:5px;font-size:14px}.barbg{background:#edf1ef;height:9px;border-radius:5px;overflow:hidden}.barbg div{height:100%;background:#79a6a0}.barbg .ours{background:var(--green)}.barbg .ref{background:#b97b26}
+.scroller{overflow:auto}table{border-collapse:separate;border-spacing:3px;margin:11px 0;font-size:12px;width:100%;text-align:center}td,th{padding:0}th{font-weight:540}th:first-child{text-align:left;padding-right:6px}td button{color:inherit;background:transparent;border:0;padding:0;min-width:29px;height:29px;border-radius:6px;width:100%;font-size:12px}td button:hover,td button.chosen{box-shadow:0 0 0 2px var(--ink)}#hint{background:#fff5da;padding:12px 14px;border-radius:12px;min-height:68px;color:#66451e;font-size:14px}.num{font-size:14px;color:var(--muted)}a{color:var(--green)}footer{margin:6px 0 25px;color:var(--muted);font-size:13px}#game .row{font-size:14px}.min{font-size:13px}.actions{display:flex;gap:5px;align-items:center}.actions button{line-height:1.3}
+[hidden]{display:none!important}
+@media(max-width:930px){.layout{grid-template-columns:1fr}.row{flex-wrap:wrap}.panel{padding:16px}.metrics{flex-wrap:wrap}.msg{grid-template-columns:16px 55px 1fr auto;gap:5px;padding:10px 5px;font-size:14px}.msg b{font-size:13px}.switch button{font-size:13px}.kpi b{font-size:20px}.switch{gap:2px}}
+.switch{flex-wrap:wrap}.switch button{flex-grow:1}select{max-width:100%}.layout>div{min-width:0}
+#transfer table{font-size:14px;min-width:405px;border-spacing:0;border-collapse:collapse}
+#transfer table td,#transfer table th{border-bottom:1px solid var(--line);padding:10px 5px;text-align:right}
+#transfer table th{font-size:12px;color:var(--muted)}
+#transfer table td:first-child,#transfer table th:first-child{text-align:left}
+#transfer tr.highlight{background:var(--mint);font-weight:620}
+#transfer .block{line-height:1.55}.lift{margin:21px 0 6px}.scale{height:24px;position:relative;margin:8px 0;background:#f1f5f2;border-radius:4px}
+.scale:before{content:"";position:absolute;left:50%;height:100%;border-left:1px dashed #687e7a}
+.whisker{position:absolute;height:3px;top:11px;background:var(--green)}.dot{position:absolute;top:6px;transform:translateX(-50%);width:13px;height:13px;border:2px solid white;box-shadow:0 0 0 1px var(--green);border-radius:100%;background:var(--green)}
+#transfer .dark b{font-size:26px}#transfer .dark small{color:#d1e6e2}#transfer .dark .kpi{background:transparent;padding:0}
+#transfer .dark .metrics{margin:10px 0 12px}.summaryText{font-size:14px}
+@media(max-width:540px){.switch{width:100%}.switch button{font-size:12px;padding:8px}.layout{gap:0}#transfer table{min-width:340px;font-size:12px}}
+</style>
+<header><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#14675c"/><path d="M9 8v9q0 6 6 6h7M9 15h7l6-6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="9" cy="8" r="3" fill="white"/><circle cx="22" cy="9" r="3" fill="#f6cb75"/><circle cx="22" cy="23" r="3" fill="#f6cb75"/></svg>DecisionTrace</div>
+<div class="switch"><button id="openRu" aria-pressed="true">Эксперимент с ответами</button><button id="openEn" aria-pressed="false">Результаты STAC</button><button id="openMore" aria-pressed="false">Проверка моделей</button></div></header>
+<main>
+<section id="ru">
+<h1>О чём договорились в чате?</h1>
+<p class="lead">Переключитесь с варианта А на Б. Слова останутся теми же, а два последних ответа будут относиться к другим предложениям.</p>
+<div class="layout"><div>
+<section class="panel"><div class="row"><h2>Чат команды</h2><div class="actions"><button id="prev" aria-label="Предыдущая пара">←</button><span id="counter" class="num"></span><button id="next" aria-label="Следующая пара">→</button></div></div><div id="chat" class="rows"></div></section>
+<div class="block">Стрелка справа показывает, на какое сообщение ответил участник. Все 160 пар диалогов мы составили для этого эксперимента.</div>
+</div><div>
+<section class="panel dark"><h2>К чему относится ответ?</h2><p>В варианте А участник отвечает на предложение № 5, а в варианте Б — на № 6. Посмотрите на строку 7.</p><div class="row"><button id="a">Вариант А</button><button id="b">Вариант Б</button></div></section>
+<section class="panel"><div class="row"><h2 id="decisionTitle">Два решения</h2><select id="method" aria-label="Метод"><option>Правила со связями</option><option>Правила без связей</option><option>Графовый RuBERT</option><option>Qwen3-8B</option><option>Qwen3-8B + LoRA</option><option>LoRA без связей</option></select></div><div id="decisions" class="rows" aria-live="polite"></div></section>
+<section class="panel"><h2>Результаты по 160 парам</h2><div class="metrics rows" id="routeScore"></div>
+<p class="block">Звёздочкой отмечен вопрос, который мы проверяем. Засчитываем пару, если ответ верен в обоих вариантах. Для «Всех полей» нужно угадать обоих исполнителей и оба срока в одном диалоге.</p></section>
+</div></div>
+</section>
+<section id="en" hidden>
+<h1>Как связаны реплики игроков?</h1>
+<p class="lead">В STAC уже известно, какие реплики связаны. Модель выбирает один из 11 типов связи, например ответ на вопрос, комментарий или пояснение.</p>
+<div class="layout">
+<div><section class="panel"><div class="row"><h2>Матрица ошибок</h2><span class="tag">1 128 связей · 109 фрагментов</span></div>
+<p class="block">По строкам идёт разметка, по столбцам — ответы модели. Нажмите на ячейку, чтобы узнать, сколько раз модель дала такой ответ.</p>
+<div class="scroller"><table id="matrix" aria-label="Матрица ошибок"></table></div><div id="hint" aria-live="polite"></div></section>
+<section class="panel"><h2>Четыре игры в тесте</h2><div class="rows" id="game"></div></section></div>
+<div><section class="panel"><div class="row"><h2>Точность на STAC</h2><span class="num">от 0 до 100%</span></div><div id="compare"></div>
+<p class="block">Золотым отмечена лучшая система в таблице 4 официальной статьи DISRPT 2025. Участники решали многоязычную задачу. Здесь сравниваем только один корпус.</p></section>
+<section class="panel"><h2>Вклад соседних связей</h2><p class="block">Сравнение парной и графовой моделей с одинаковым seed 17. Интервал получен повторной выборкой целых фрагментов.</p><div id="gains" class="rows"></div></section>
+</div></div>
+</section>
+<section id="transfer" hidden>
+<h1>Где помогает граф?</h1>
+<p class="lead">Для каждого корпуса мы обучили модели отдельно. Выберите корпус и посмотрите, как меняется точность на одних и тех же примерах.</p>
+<div class="layout"><div>
+<section class="panel"><div class="row"><h2>Проверка на трёх корпусах</h2>
+<select id="dataset" aria-label="Корпус"><option value="scidtb">SciDTB</option><option value="msdc">MSDC</option><option value="stac">STAC</option></select></div>
+<p class="block" id="sample"></p>
+<div class="scroller"><table aria-label="Качество классификации"><thead><tr><th>Модель</th><th>Верно</th><th>Точность</th><th>Macro-F1</th></tr></thead><tbody id="crossTable"></tbody></table></div>
+<p class="summaryText" id="benchmark"></p></section>
+<section class="panel"><h2>Разница в точности</h2>
+<p class="block">Точка показывает разницу в процентных пунктах. Справа от нуля результат выше у первой модели в подписи. Полоса показывает 95%-й интервал по повторным выборкам документов.</p>
+<div id="intervals" aria-live="polite"></div><p class="block" id="disclosure"></p></section>
+</div><div>
+<section class="panel dark"><h2>Дообучение Qwen3-8B</h2>
+<p>Мы задали модели 480 вопросов об исполнителях и сроках. На одной H100 сравнили ответы с адаптером LoRA и без него.</p>
+<div class="metrics" id="adapt"></div><p class="summaryText" id="flip"></p></section>
+<section class="panel"><div class="row"><h2>Когда меняется только адресат</h2></div>
+<div class="scroller"><table aria-label="Сценарии с перестановкой адресатов"><thead><tr><th>Модель</th><th>Вопросы</th><th>Обе версии</th></tr></thead><tbody id="links"></tbody></table></div>
+<p class="block">В каждой паре меняются только ссылки на сообщения. В последнем столбце считаем пары, где модель правильно ответила оба раза.</p>
+<button id="tryQwen">Посмотреть ответы Qwen →</button></section>
+<section class="panel"><h2>Восемь проверок на STAC</h2><p class="block">В каждом запуске мы отключали один компонент и заново обучали RoBERTa с тем же начальным значением (17). Выберите компонент для сравнения.</p>
+<select aria-label="Отключённый компонент" id="omit"></select><p class="block" id="removed" aria-live="polite"></p></section>
+</div></div></section>
+<footer>Здесь показаны сохранённые ответы моделей. Интернет для просмотра не нужен. <a href="report/main.pdf">Статья</a> · <a href="demo.html">Свой диалог</a> · <a href="https://aclanthology.org/2025.disrpt-1.1/">DISRPT 2025</a></footer>
+</main>
+<script type="application/json" id="records">/*RECORDS*/</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const db=JSON.parse(byId('records').textContent),st=db.stac;
+const make=(tag,cls,txt)=>{const a=document.createElement(tag);a.className=cls;a.textContent=txt;return a;};
+const press=(id,on)=>byId(id).setAttribute('aria-pressed',String(on));
+function go(name){
+  for(const [section,button] of [['ru','openRu'],['en','openEn'],['transfer','openMore']]){
+    byId(section).hidden=name!==section;press(button,name===section);
+  }
+}
+byId('openRu').onclick=()=>go('ru');byId('openEn').onclick=()=>go('en');
+byId('openMore').onclick=()=>go('transfer');
+function kpi(title,text){const div=make('div','kpi','');div.append(make('small','',title),make('b','',text));return div;}
+let cursor=0,variant=0;
+function render(){
+  const item=db.cases[cursor],record=item.variants[variant],method=byId('method').selectedIndex;
+  const stats=db.ru[['rules','rules_flat','ensemble','routing_frozen','routing_lora','flat_lora'][method]];
+  byId('counter').textContent=(cursor+1)+' / '+db.cases.length;
+  press('a',!variant);press('b',!!variant);
+  byId('chat').replaceChildren();byId('decisions').replaceChildren();
+  item.messages.forEach(([who,txt],i)=>{
+    const row=make('div','msg','');row.append(make('small','',i+1),make('b','',who),make('div','',txt),
+      make('span','',i<6?'':'↳ №'+record.refs[i-6]));byId('chat').append(row);
+  });
+  const head=make('div','row min muted','');
+  for(const name of ['Поле','Эталон','Прогноз'])head.append(make('span','',name));
+  byId('decisions').append(head);
+  byId('decisionTitle').textContent=method<3?'Два решения':'Вопрос к Qwen';
+  item.keys.forEach((key,i)=>{
+    if(method>=3&&key!==item.focus)return;
+    const row=make('div','row',''),val=record.predictions[method][i],ok=record.gold[i]===val;
+    const [t,k]=key.split('.');
+    row.append(make('span','',(item.focus===key?'★ ':'')+t+' · '+(k==='owner'?'кто':'срок')),make('span','bold',record.gold[i]),
+               make('span',ok?'actual':'wrong',(ok?'✓ ':'× ')+(val||'нет')));
+    byId('decisions').append(row);
+  });
+  byId('routeScore').replaceChildren(kpi('Верных ответов',stats.focus+' / 320'),
+     kpi('Обе версии',stats.both+' / 160'));
+  if(method<3)byId('routeScore').append(kpi('Все поля',stats.joint+' / 320'));
+  else byId('routeScore').append(kpi('Ссылки',method===5?'Скрыты':'Видны'));
+}
+byId('a').onclick=()=>{variant=0;render()};byId('b').onclick=()=>{variant=1;render()};
+byId('prev').onclick=()=>{cursor=(cursor+db.cases.length-1)%db.cases.length;render()};
+byId('next').onclick=()=>{cursor=(cursor+1)%db.cases.length;render()};
+byId('method').onchange=render;
+const fmt=x=>x.toFixed(2).replace('.',',');
+const signed=x=>(x>0?'+':'')+fmt(x);
+const titles={'query':'вопрос или ответ','comment':'комментарий','elaboration':'уточнение','explanation':'объяснение',
+ 'conjunction':'продолжение','frame':'фон','causal':'причинная связь','condition':'условие',
+ 'contrast':'противопоставление','temporal':'временная связь','alternation':'альтернатива'};
+function buildMatrix(){
+  const tbl=byId('matrix'),tr=make('tr','','');tr.append(make('th','','Эталон'));
+  st.labels.forEach((l,i)=>{const h=make('th','',i+1);h.title=l;tr.append(h)});tbl.append(tr);
+  let largest=0,chosen;
+  st.confusion.forEach((counts,i)=>{
+    const tr=make('tr','',''),name=st.labels[i],n=counts.reduce((x,y)=>x+y,0);
+    tr.append(make('th','',(i+1)+'. '+name));
+    counts.forEach((v,j)=>{
+      const td=make('td','',''),button=make('button','',v||'·');
+      const target=st.labels[j];
+      button.title=name+' → '+target+' · '+v;
+      button.setAttribute('aria-label',button.title);
+      button.style.backgroundColor=v?'rgba('+(i===j?'8,105,93,':'209,123,54,')+(0.08+.92*Math.sqrt(v/n))+')':'#f3f5f2';
+      button.style.color=i===j&&v/n>.34?'white':'#26393b';
+      button.onclick=()=>{
+        tbl.querySelector('.chosen')?.classList.remove('chosen');button.classList.add('chosen');
+        byId('hint').textContent='Эталон — '+titles[name]+'. Прогноз — '+titles[target]+'. '+v+' из '+n+
+          ' в этой строке'+(n?' ('+fmt(100*v/n)+'%).':'.');
+      };
+      if(i!==j&&v>largest){largest=v;chosen=button;}
+      td.append(button);tr.append(td);
+    });
+    tbl.append(tr);
+  });
+  chosen?.click();
+}
+function results(){
+  const bars=[['Ансамбль DecisionTrace',st.test.ensemble.accuracy,'ours'],
+    ['RoBERTa · 3 запуска',st.test.roberta_mean.accuracy,''],
+    ['DeBERTa · 3 запуска',st.test.deberta_mean.accuracy,''],
+    ['DeDisCo · DISRPT 2025',st.reference.DeDisCo,'ref'],
+    ['HITS · DISRPT 2025',st.reference.HITS,''],['Частый класс',st.test.majority.accuracy,'']];
+  for(const [name,value,type] of bars.sort((a,b)=>b[1]-a[1])){
+    const bar=make('div','bar',''),row=make('div','row',''),bg=make('div','barbg',''),fill=make('div',type,'');
+    row.append(make('span',type==='ours'?'bold':'',name),make('b','',fmt(value)+'%'));
+    fill.style.width=value+'%';bg.append(fill);bar.append(row,bg);byId('compare').append(bar);
+  }
+  for(const [game,v] of Object.entries(st.games)){
+    const row=make('div','row','');row.append(make('span','',game),make('span','',v.correct+' / '+v.n),
+                                       make('b','',fmt(100*v.correct/v.n)+'%'));byId('game').append(row);
+  }
+  for(const name of ['roberta','deberta']){
+    const [delta,a,b]=st.ablations[name],row=make('div','row','');
+    row.append(make('span','bold',name==='roberta'?'RoBERTa':'DeBERTa'),make('span','',signed(delta)+' п. п.'),
+               make('span','min muted','95% ДИ ['+signed(a)+' … '+signed(b)+']'));byId('gains').append(row);
+  }
+}
+function followup(){
+  const data=db.followup,q=data.qwen;
+  function cells(id,items,highlight){
+    const tr=make('tr',highlight?'highlight':'','');
+    for(const text of items)tr.append(make('td','',text));
+    byId(id).append(tr);
+  }
+  function change(label,values,limit){
+    const [delta,a,b]=values;
+    const plot=make('div','lift',''),head=make('div','row',''),scale=make('div','scale','');
+    const line=make('span','whisker',''),dot=make('span','dot','');
+    const pos=value=>(50+50*value/limit)+'%';
+    line.style.left=pos(a);line.style.width=(50*(b-a)/limit)+'%';dot.style.left=pos(delta);
+    head.append(make('span','bold',label),make('b','',signed(delta)+' п. п.'));
+    scale.append(line,dot);
+    plot.append(head,scale,make('small','','95% ДИ от '+signed(a)+' до '+signed(b)+' п. п.'));
+    byId('intervals').append(plot);
+  }
+  function draw(){
+    const code=byId('dataset').value,d=data[code],t=d.test,[docs,n]=d.sizes.test;
+    const labels={stac:'Переговоры игроков',msdc:'Совместное строительство в Minecraft',scidtb:'Аннотации научных статей'};
+    byId('sample').textContent=labels[code]+' · Документов '+docs+' · Связей '+n.toLocaleString('ru-RU')+' · Классов '+d.labels.length;
+    byId('crossTable').replaceChildren();byId('intervals').replaceChildren();
+    function line(label,score,highlight=false){
+      cells('crossTable',[label,score.correct,fmt(score.accuracy)+'%',fmt(score.macro_f1)+'%'],highlight);
+    }
+    if(code==='stac'){
+      line('Первый запуск, 6 моделей',st.test.ensemble);
+      line('Повтор на H100',t.graph,true);line('До учёта соседей',t.local);
+      line('Две большие модели',t.large);
+    }else{
+      line('Граф · два запуска',t.graph,true);line('Только пара',t.pair);line('До учёта соседей',t.local);
+    }
+    byId('benchmark').textContent='Лучший результат в таблице 4 DISRPT 2025 — '+fmt(d.reference)+'%. Разница с ним у выделенной модели '+signed(t.graph.accuracy-d.reference)+' п. п.';
+    const comparisons=code==='stac'?[['Повтор на H100 и первый запуск',d.vs_original]]:[['Граф и отдельно обученная модель пары',d.vs_pair]];
+    comparisons.push(['Прогноз после и до учёта соседей',d.vs_local]);
+    const limit=Math.max(1,Math.ceil(Math.max(...comparisons.flatMap(([,v])=>v.interval.map(Math.abs)))));
+    for(const [name,val] of comparisons)change(name,val.interval,limit);
+    const v=comparisons[0][1];
+    byId('disclosure').textContent='В первом сравнении исправлено '+v.gained+' из прежних ошибок. Новых ошибок — '+v.lost+'. '+(code==='stac'?'В тесте всего четыре игры. Интервалы по фрагментам не учитывают зависимость внутри игры.':'Во втором сравнении смотрим, как изменились ответы одной и той же сети после учёта соседей.');
+  }
+  byId('dataset').onchange=draw;draw();
+  byId('adapt').append(kpi('Без адаптера',q.test.matched.correct+' / 480'),kpi('С LoRA',q.test.lora.correct+' / 480'));
+  byId('flip').textContent='Когда мы поменяли порядок вариантов, исходная модель изменила '+q.test_changes.matched+' ответа, а дообученная — '+q.test_changes.lora+'. На 32 дополнительных примерах число верных ответов выросло с '+q.challenge.matched.correct+' до '+q.challenge.lora.correct+'.';
+  for(const [key,name] of [['flat_lora','LoRA без связей'],['routing_frozen','Qwen3-8B'],['routing_lora','Qwen3-8B + LoRA'],['ensemble','Графовый RuBERT'],['rules','Правила']]){
+    const v=db.ru[key];cells('links',[name,v.focus+' / 320',v.both+' / 160'],key==='routing_lora');
+  }
+  byId('tryQwen').onclick=()=>{byId('method').selectedIndex=4;go('ru');render();window.scrollTo(0,0)};
+  const omit=byId('omit');
+  for(const [key,name] of Object.entries({no_links:'Все соседние связи',no_role0:'Общее начало',no_role1:'Общий конец',no_role2:'Входящие в начало',no_role3:'Выходящие из конца',no_meta:'Числовые признаки',no_gate:'Обучаемый фильтр',no_aux:'Дополнительная функция потерь'})){
+    const o=make('option','',name);o.value=key;omit.append(o);
+  }
+  omit.onchange=()=>{
+    const full=data.stac.test.stac_roberta_17_full,ablation=data.stac.test['stac_roberta_17_'+omit.value];
+    byId('removed').textContent='Полная модель — '+full.correct+' верных ответов из 1 128. После отключения — '+ablation.correct+'. Изменение точности '+signed(ablation.accuracy-full.accuracy)+' п. п.';
+  };omit.onchange();
+}
+
+render();buildMatrix();results();followup();
+</script>
+</html>

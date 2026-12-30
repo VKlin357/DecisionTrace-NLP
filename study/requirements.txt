@@ -1,0 +1,7 @@
+torch==2.8.0
+transformers==4.57.3
+sentencepiece==0.2.1
+protobuf==5.29.5
+numpy==2.2.6
+scikit-learn==1.7.2
+nodejs-wheel==22.20.0

@@ -1,0 +1,91 @@
+{
+  "doc_name": "eng.sdrt.stac_test.rels",
+  "options": {
+    "s": false,
+    "rt": false
+  },
+  "labels_accuracy": 0.7819148936170213,
+  "labels_gold_count": 1128,
+  "labels_pred_count": 1128,
+  "labels_classification_report": {
+    "alternation": {
+      "precision": 0.9375,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.8571428571428571,
+      "support": 19.0
+    },
+    "causal": {
+      "precision": 0.7037037037037037,
+      "recall": 0.6551724137931034,
+      "f1-score": 0.6785714285714286,
+      "support": 29.0
+    },
+    "comment": {
+      "precision": 0.7192982456140351,
+      "recall": 0.7454545454545455,
+      "f1-score": 0.7321428571428571,
+      "support": 165.0
+    },
+    "condition": {
+      "precision": 0.9333333333333333,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8484848484848485,
+      "support": 18.0
+    },
+    "conjunction": {
+      "precision": 0.6548672566371682,
+      "recall": 0.578125,
+      "f1-score": 0.6141078838174274,
+      "support": 128.0
+    },
+    "contrast": {
+      "precision": 0.6590909090909091,
+      "recall": 0.4461538461538462,
+      "f1-score": 0.5321100917431193,
+      "support": 65.0
+    },
+    "elaboration": {
+      "precision": 0.6260869565217392,
+      "recall": 0.7128712871287128,
+      "f1-score": 0.6666666666666666,
+      "support": 101.0
+    },
+    "explanation": {
+      "precision": 0.6538461538461539,
+      "recall": 0.5483870967741935,
+      "f1-score": 0.5964912280701754,
+      "support": 31.0
+    },
+    "frame": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "query": {
+      "precision": 0.8635607321131448,
+      "recall": 0.9301075268817204,
+      "f1-score": 0.8955996548748921,
+      "support": 558.0
+    },
+    "temporal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 13.0
+    },
+    "accuracy": 0.7819148936170213,
+    "macro avg": {
+      "precision": 0.6137533900781988,
+      "recall": 0.5621384707431296,
+      "f1-score": 0.5837561378649337,
+      "support": 1128.0
+    },
+    "weighted avg": {
+      "precision": 0.7674990583078466,
+      "recall": 0.7819148936170213,
+      "f1-score": 0.7719882254709366,
+      "support": 1128.0
+    }
+  }
+}

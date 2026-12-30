@@ -1,0 +1,1183 @@
+{
+  "stac": {
+    "reference": 77.04,
+    "sizes": {
+      "train": [
+        887,
+        9912
+      ],
+      "dev": [
+        105,
+        1231
+      ],
+      "test": [
+        109,
+        1128
+      ]
+    },
+    "runs": {
+      "stac_roberta_17_full": {
+        "selected": 3,
+        "parameters": 125294731,
+        "seconds": 56.18,
+        "peak_bytes": 8336160768,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_pair": {
+        "selected": 4,
+        "parameters": 125108107,
+        "seconds": 47.68,
+        "peak_bytes": 8332471808,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_31_full": {
+        "selected": 4,
+        "parameters": 125294731,
+        "seconds": 49.43,
+        "peak_bytes": 8343558656,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_53_full": {
+        "selected": 5,
+        "parameters": 125294731,
+        "seconds": 50.25,
+        "peak_bytes": 8346334208,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_large_17_full": {
+        "selected": 4,
+        "parameters": 356140939,
+        "seconds": 83.87,
+        "peak_bytes": 21977311232,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_deberta_large_17_full": {
+        "selected": 5,
+        "parameters": 434793355,
+        "seconds": 139.69,
+        "peak_bytes": 50270206464,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_deberta_17_full": {
+        "selected": 5,
+        "parameters": 184480651,
+        "seconds": 74.92,
+        "peak_bytes": 19231172096,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_deberta_31_full": {
+        "selected": 5,
+        "parameters": 184480651,
+        "seconds": 64.61,
+        "peak_bytes": 19219714560,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_deberta_53_full": {
+        "selected": 5,
+        "parameters": 184480651,
+        "seconds": 63.24,
+        "peak_bytes": 19209034752,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_role0": {
+        "selected": 5,
+        "parameters": 125294731,
+        "seconds": 68.87,
+        "peak_bytes": 8336160768,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_role1": {
+        "selected": 5,
+        "parameters": 125294731,
+        "seconds": 52.78,
+        "peak_bytes": 8334718976,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_role2": {
+        "selected": 4,
+        "parameters": 125294731,
+        "seconds": 51.17,
+        "peak_bytes": 8334718976,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_role3": {
+        "selected": 3,
+        "parameters": 125294731,
+        "seconds": 52.29,
+        "peak_bytes": 8334718976,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_links": {
+        "selected": 5,
+        "parameters": 125294731,
+        "seconds": 52.58,
+        "peak_bytes": 8334718976,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_meta": {
+        "selected": 5,
+        "parameters": 125294731,
+        "seconds": 52.69,
+        "peak_bytes": 8334718976,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_gate": {
+        "selected": 3,
+        "parameters": 125294731,
+        "seconds": 50.62,
+        "peak_bytes": 8334021632,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "stac_roberta_17_no_aux": {
+        "selected": 4,
+        "parameters": 125294731,
+        "seconds": 51.57,
+        "peak_bytes": 8334741504,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      }
+    },
+    "labels": [
+      "alternation",
+      "causal",
+      "comment",
+      "condition",
+      "conjunction",
+      "contrast",
+      "elaboration",
+      "explanation",
+      "frame",
+      "query",
+      "temporal"
+    ],
+    "dev": {
+      "stac_roberta_17_full": {
+        "correct": 919,
+        "accuracy": 74.65475223395613,
+        "macro_f1": 53.19035564502316
+      },
+      "stac_roberta_17_pair": {
+        "correct": 905,
+        "accuracy": 73.5174654752234,
+        "macro_f1": 51.5192921364482
+      },
+      "stac_roberta_31_full": {
+        "correct": 920,
+        "accuracy": 74.73598700243704,
+        "macro_f1": 55.40167002397302
+      },
+      "stac_roberta_53_full": {
+        "correct": 917,
+        "accuracy": 74.49228269699432,
+        "macro_f1": 52.518311947160456
+      },
+      "stac_roberta_large_17_full": {
+        "correct": 930,
+        "accuracy": 75.54833468724614,
+        "macro_f1": 56.38292770340362
+      },
+      "stac_deberta_large_17_full": {
+        "correct": 912,
+        "accuracy": 74.08610885458977,
+        "macro_f1": 49.11589989727567
+      },
+      "stac_deberta_17_full": {
+        "correct": 884,
+        "accuracy": 71.81153533712428,
+        "macro_f1": 46.179567939814824
+      },
+      "stac_deberta_31_full": {
+        "correct": 891,
+        "accuracy": 72.38017871649066,
+        "macro_f1": 48.01355663414176
+      },
+      "stac_deberta_53_full": {
+        "correct": 901,
+        "accuracy": 73.19252640129974,
+        "macro_f1": 49.48800436266551
+      },
+      "stac_roberta_17_no_role0": {
+        "correct": 919,
+        "accuracy": 74.65475223395613,
+        "macro_f1": 57.72469386995965
+      },
+      "stac_roberta_17_no_role1": {
+        "correct": 914,
+        "accuracy": 74.24857839155159,
+        "macro_f1": 55.976059837045
+      },
+      "stac_roberta_17_no_role2": {
+        "correct": 918,
+        "accuracy": 74.57351746547522,
+        "macro_f1": 53.32791710365237
+      },
+      "stac_roberta_17_no_role3": {
+        "correct": 928,
+        "accuracy": 75.38586515028433,
+        "macro_f1": 52.83723553565611
+      },
+      "stac_roberta_17_no_links": {
+        "correct": 913,
+        "accuracy": 74.16734362307066,
+        "macro_f1": 54.267084430720914
+      },
+      "stac_roberta_17_no_meta": {
+        "correct": 914,
+        "accuracy": 74.24857839155159,
+        "macro_f1": 54.1081189284118
+      },
+      "stac_roberta_17_no_gate": {
+        "correct": 914,
+        "accuracy": 74.24857839155159,
+        "macro_f1": 53.97673128958181
+      },
+      "stac_roberta_17_no_aux": {
+        "correct": 917,
+        "accuracy": 74.49228269699432,
+        "macro_f1": 53.76360514301073
+      },
+      "graph": {
+        "correct": 926,
+        "accuracy": 75.2233956133225,
+        "macro_f1": 54.14824660841465
+      },
+      "local": {
+        "correct": 914,
+        "accuracy": 74.24857839155159,
+        "macro_f1": 51.21835816301489
+      },
+      "large": {
+        "correct": 942,
+        "accuracy": 76.52315190901706,
+        "macro_f1": 55.398134475120244
+      }
+    },
+    "test": {
+      "stac_roberta_17_full": {
+        "correct": 840,
+        "accuracy": 74.46808510638297,
+        "macro_f1": 52.9270975271005
+      },
+      "stac_roberta_17_pair": {
+        "correct": 849,
+        "accuracy": 75.2659574468085,
+        "macro_f1": 53.057723173331006
+      },
+      "stac_roberta_31_full": {
+        "correct": 861,
+        "accuracy": 76.32978723404256,
+        "macro_f1": 56.62426350891875
+      },
+      "stac_roberta_53_full": {
+        "correct": 866,
+        "accuracy": 76.77304964539007,
+        "macro_f1": 58.42509886626135
+      },
+      "stac_roberta_large_17_full": {
+        "correct": 872,
+        "accuracy": 77.30496453900709,
+        "macro_f1": 56.56197252918225
+      },
+      "stac_deberta_large_17_full": {
+        "correct": 826,
+        "accuracy": 73.22695035460993,
+        "macro_f1": 48.834972339878625
+      },
+      "stac_deberta_17_full": {
+        "correct": 847,
+        "accuracy": 75.08865248226951,
+        "macro_f1": 51.72934688151399
+      },
+      "stac_deberta_31_full": {
+        "correct": 856,
+        "accuracy": 75.88652482269504,
+        "macro_f1": 53.74927333352964
+      },
+      "stac_deberta_53_full": {
+        "correct": 862,
+        "accuracy": 76.41843971631207,
+        "macro_f1": 53.75810216289175
+      },
+      "stac_roberta_17_no_role0": {
+        "correct": 855,
+        "accuracy": 75.79787234042553,
+        "macro_f1": 55.150769007890666
+      },
+      "stac_roberta_17_no_role1": {
+        "correct": 852,
+        "accuracy": 75.53191489361703,
+        "macro_f1": 54.54300369452149
+      },
+      "stac_roberta_17_no_role2": {
+        "correct": 847,
+        "accuracy": 75.08865248226951,
+        "macro_f1": 54.06203117458534
+      },
+      "stac_roberta_17_no_role3": {
+        "correct": 850,
+        "accuracy": 75.35460992907801,
+        "macro_f1": 53.72117155278334
+      },
+      "stac_roberta_17_no_links": {
+        "correct": 843,
+        "accuracy": 74.7340425531915,
+        "macro_f1": 53.899347267292974
+      },
+      "stac_roberta_17_no_meta": {
+        "correct": 850,
+        "accuracy": 75.35460992907801,
+        "macro_f1": 55.68963149536879
+      },
+      "stac_roberta_17_no_gate": {
+        "correct": 835,
+        "accuracy": 74.02482269503547,
+        "macro_f1": 51.70737813562698
+      },
+      "stac_roberta_17_no_aux": {
+        "correct": 850,
+        "accuracy": 75.35460992907801,
+        "macro_f1": 54.49240832478869
+      },
+      "graph": {
+        "correct": 882,
+        "accuracy": 78.19148936170212,
+        "macro_f1": 58.375613786493375
+      },
+      "local": {
+        "correct": 877,
+        "accuracy": 77.74822695035462,
+        "macro_f1": 56.789782813974895
+      },
+      "large": {
+        "correct": 880,
+        "accuracy": 78.01418439716312,
+        "macro_f1": 56.73391604664375
+      }
+    },
+    "accuracy_ci": [
+      78.191,
+      74.913,
+      81.737
+    ],
+    "vs_local": {
+      "gained": 18,
+      "lost": 13,
+      "interval": [
+        0.443,
+        -0.741,
+        1.646
+      ]
+    },
+    "vs_original": {
+      "gained": 14,
+      "lost": 17,
+      "interval": [
+        -0.266,
+        -1.354,
+        0.802
+      ]
+    },
+    "agreement": 1077,
+    "games": {
+      "pilot02": {
+        "local": 235,
+        "graph": 235
+      },
+      "s1-league3-game3": {
+        "local": 202,
+        "graph": 205
+      },
+      "s2-league4-game2": {
+        "local": 368,
+        "graph": 371
+      },
+      "s2-leagueM-game4": {
+        "local": 72,
+        "graph": 71
+      }
+    },
+    "components": {
+      "pair": {
+        "gained": 39,
+        "lost": 48,
+        "interval": [
+          -0.798,
+          -2.733,
+          1.21
+        ]
+      },
+      "no_role0": {
+        "gained": 31,
+        "lost": 46,
+        "interval": [
+          -1.33,
+          -2.761,
+          0.182
+        ]
+      },
+      "no_role1": {
+        "gained": 38,
+        "lost": 50,
+        "interval": [
+          -1.064,
+          -2.914,
+          0.772
+        ]
+      },
+      "no_role2": {
+        "gained": 35,
+        "lost": 42,
+        "interval": [
+          -0.621,
+          -2.27,
+          1.024
+        ]
+      },
+      "no_role3": {
+        "gained": 25,
+        "lost": 35,
+        "interval": [
+          -0.887,
+          -2.204,
+          0.401
+        ]
+      },
+      "no_links": {
+        "gained": 36,
+        "lost": 39,
+        "interval": [
+          -0.266,
+          -1.701,
+          1.177
+        ]
+      },
+      "no_meta": {
+        "gained": 33,
+        "lost": 43,
+        "interval": [
+          -0.887,
+          -2.308,
+          0.498
+        ]
+      },
+      "no_gate": {
+        "gained": 22,
+        "lost": 17,
+        "interval": [
+          0.443,
+          -0.678,
+          1.583
+        ]
+      },
+      "no_aux": {
+        "gained": 32,
+        "lost": 42,
+        "interval": [
+          -0.887,
+          -2.417,
+          0.677
+        ]
+      }
+    }
+  },
+  "scidtb": {
+    "reference": 84.29,
+    "sizes": {
+      "train": [
+        492,
+        6060
+      ],
+      "dev": [
+        154,
+        1933
+      ],
+      "test": [
+        152,
+        1910
+      ]
+    },
+    "runs": {
+      "scidtb_roberta_17_full": {
+        "selected": 4,
+        "parameters": 125295374,
+        "seconds": 35.2,
+        "peak_bytes": 3662793216,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "scidtb_roberta_17_pair": {
+        "selected": 4,
+        "parameters": 125108750,
+        "seconds": 33.25,
+        "peak_bytes": 3659798016,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "scidtb_roberta_31_full": {
+        "selected": 5,
+        "parameters": 125295374,
+        "seconds": 34.33,
+        "peak_bytes": 3590497792,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "scidtb_roberta_31_pair": {
+        "selected": 4,
+        "parameters": 125108750,
+        "seconds": 33.68,
+        "peak_bytes": 3587502592,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      }
+    },
+    "labels": [
+      "attribution",
+      "causal",
+      "comment",
+      "concession",
+      "condition",
+      "conjunction",
+      "contrast",
+      "elaboration",
+      "explanation",
+      "frame",
+      "mode",
+      "organization",
+      "purpose",
+      "temporal"
+    ],
+    "dev": {
+      "scidtb_roberta_17_full": {
+        "correct": 1635,
+        "accuracy": 84.58354888773927,
+        "macro_f1": 71.92982649021074
+      },
+      "scidtb_roberta_17_pair": {
+        "correct": 1621,
+        "accuracy": 83.85928608380755,
+        "macro_f1": 71.39003179819768
+      },
+      "scidtb_roberta_31_full": {
+        "correct": 1635,
+        "accuracy": 84.58354888773927,
+        "macro_f1": 71.3763879779577
+      },
+      "scidtb_roberta_31_pair": {
+        "correct": 1621,
+        "accuracy": 83.85928608380755,
+        "macro_f1": 70.89234336319932
+      },
+      "graph": {
+        "correct": 1638,
+        "accuracy": 84.73874806001035,
+        "macro_f1": 72.28460592245828
+      },
+      "local": {
+        "correct": 1618,
+        "accuracy": 83.70408691153646,
+        "macro_f1": 71.06702617319712
+      },
+      "pair": {
+        "correct": 1625,
+        "accuracy": 84.06621831350233,
+        "macro_f1": 71.4506747883913
+      }
+    },
+    "test": {
+      "scidtb_roberta_17_full": {
+        "correct": 1586,
+        "accuracy": 83.03664921465969,
+        "macro_f1": 71.55527657907169
+      },
+      "scidtb_roberta_17_pair": {
+        "correct": 1567,
+        "accuracy": 82.04188481675394,
+        "macro_f1": 70.6903456311997
+      },
+      "scidtb_roberta_31_full": {
+        "correct": 1576,
+        "accuracy": 82.51308900523561,
+        "macro_f1": 70.57611425667393
+      },
+      "scidtb_roberta_31_pair": {
+        "correct": 1547,
+        "accuracy": 80.99476439790575,
+        "macro_f1": 70.06388616747282
+      },
+      "graph": {
+        "correct": 1594,
+        "accuracy": 83.45549738219896,
+        "macro_f1": 72.19089035822675
+      },
+      "local": {
+        "correct": 1563,
+        "accuracy": 81.83246073298429,
+        "macro_f1": 70.18459826914459
+      },
+      "pair": {
+        "correct": 1557,
+        "accuracy": 81.51832460732984,
+        "macro_f1": 70.9677406867175
+      }
+    },
+    "accuracy_ci": [
+      83.455,
+      81.69,
+      85.189
+    ],
+    "vs_local": {
+      "gained": 40,
+      "lost": 9,
+      "interval": [
+        1.623,
+        0.849,
+        2.4
+      ]
+    },
+    "vs_pair": {
+      "gained": 61,
+      "lost": 24,
+      "interval": [
+        1.937,
+        0.869,
+        3.034
+      ]
+    }
+  },
+  "msdc": {
+    "reference": 90.0,
+    "sizes": {
+      "train": [
+        307,
+        19598
+      ],
+      "dev": [
+        32,
+        2232
+      ],
+      "test": [
+        101,
+        6018
+      ]
+    },
+    "runs": {
+      "msdc_roberta_17_full": {
+        "selected": 3,
+        "parameters": 125294602,
+        "seconds": 81.93,
+        "peak_bytes": 9172057600,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "msdc_roberta_17_pair": {
+        "selected": 5,
+        "parameters": 125107978,
+        "seconds": 75.88,
+        "peak_bytes": 9169810432,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "msdc_roberta_31_full": {
+        "selected": 5,
+        "parameters": 125294602,
+        "seconds": 91.45,
+        "peak_bytes": 9154775040,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      },
+      "msdc_roberta_31_pair": {
+        "selected": 5,
+        "parameters": 125107978,
+        "seconds": 64.03,
+        "peak_bytes": 9152527872,
+        "device": "NVIDIA H100 80GB HBM3",
+        "checkpoint": false
+      }
+    },
+    "labels": [
+      "alternation",
+      "causal",
+      "comment",
+      "condition",
+      "conjunction",
+      "contrast",
+      "elaboration",
+      "explanation",
+      "query",
+      "temporal"
+    ],
+    "dev": {
+      "msdc_roberta_17_full": {
+        "correct": 2034,
+        "accuracy": 91.12903225806451,
+        "macro_f1": 72.8694501079876
+      },
+      "msdc_roberta_17_pair": {
+        "correct": 1986,
+        "accuracy": 88.97849462365592,
+        "macro_f1": 71.6408956985003
+      },
+      "msdc_roberta_31_full": {
+        "correct": 2039,
+        "accuracy": 91.35304659498208,
+        "macro_f1": 74.64739493037114
+      },
+      "msdc_roberta_31_pair": {
+        "correct": 1986,
+        "accuracy": 88.97849462365592,
+        "macro_f1": 71.58583966181709
+      },
+      "graph": {
+        "correct": 2037,
+        "accuracy": 91.26344086021506,
+        "macro_f1": 75.16367659147699
+      },
+      "local": {
+        "correct": 1983,
+        "accuracy": 88.84408602150538,
+        "macro_f1": 70.79773628602138
+      },
+      "pair": {
+        "correct": 1991,
+        "accuracy": 89.20250896057348,
+        "macro_f1": 71.81381000572762
+      }
+    },
+    "test": {
+      "msdc_roberta_17_full": {
+        "correct": 5432,
+        "accuracy": 90.2625456962446,
+        "macro_f1": 74.42760284855005
+      },
+      "msdc_roberta_17_pair": {
+        "correct": 5311,
+        "accuracy": 88.25191093386508,
+        "macro_f1": 72.71953776026191
+      },
+      "msdc_roberta_31_full": {
+        "correct": 5461,
+        "accuracy": 90.74443336656697,
+        "macro_f1": 75.10314448837165
+      },
+      "msdc_roberta_31_pair": {
+        "correct": 5318,
+        "accuracy": 88.36822864739116,
+        "macro_f1": 72.91254769333281
+      },
+      "graph": {
+        "correct": 5458,
+        "accuracy": 90.69458291791292,
+        "macro_f1": 75.31815541191953
+      },
+      "local": {
+        "correct": 5307,
+        "accuracy": 88.18544366899303,
+        "macro_f1": 73.03384965753027
+      },
+      "pair": {
+        "correct": 5326,
+        "accuracy": 88.50116317713525,
+        "macro_f1": 72.76524874704332
+      }
+    },
+    "accuracy_ci": [
+      90.695,
+      89.633,
+      91.719
+    ],
+    "vs_local": {
+      "gained": 186,
+      "lost": 35,
+      "interval": [
+        2.509,
+        1.986,
+        3.043
+      ]
+    },
+    "vs_pair": {
+      "gained": 192,
+      "lost": 60,
+      "interval": [
+        2.193,
+        1.611,
+        2.78
+      ]
+    }
+  },
+  "qwen": {
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.9571134448051453,
+        "dev_correct": 226,
+        "seconds": 113.57
+      },
+      {
+        "epoch": 2,
+        "loss": 0.06685307621955872,
+        "dev_correct": 232,
+        "seconds": 228.35
+      }
+    ],
+    "trainable": 7667712,
+    "seconds": 255.54,
+    "peak_bytes": 29718571008,
+    "selected": 2,
+    "device": "NVIDIA H100 80GB HBM3",
+    "routing": {
+      "frozen": {
+        "correct": 167,
+        "both": 21,
+        "flat_correct": 137,
+        "changes": 26,
+        "with_links": {
+          "gained": 31,
+          "lost": 1,
+          "interval": [
+            9.375,
+            6.25,
+            12.812
+          ]
+        }
+      },
+      "lora": {
+        "correct": 291,
+        "both": 131,
+        "flat_correct": 160,
+        "changes": 132,
+        "with_links": {
+          "gained": 133,
+          "lost": 2,
+          "interval": [
+            40.938,
+            37.812,
+            43.75
+          ]
+        }
+      },
+      "adaptation": {
+        "gained": 129,
+        "lost": 5,
+        "interval": [
+          38.75,
+          34.062,
+          43.125
+        ]
+      }
+    },
+    "test": {
+      "frozen": {
+        "correct": 200,
+        "n": 480,
+        "accuracy_ci": [
+          41.667,
+          37.5,
+          45.625
+        ],
+        "both": 33,
+        "owner": [
+          93,
+          234
+        ],
+        "due": [
+          107,
+          246
+        ]
+      },
+      "lora": {
+        "correct": 448,
+        "n": 480,
+        "accuracy_ci": [
+          93.333,
+          91.042,
+          95.417
+        ],
+        "both": 208,
+        "owner": [
+          209,
+          234
+        ],
+        "due": [
+          239,
+          246
+        ]
+      },
+      "matched": {
+        "correct": 200,
+        "n": 480,
+        "accuracy_ci": [
+          41.667,
+          37.708,
+          45.625
+        ],
+        "both": 32,
+        "owner": [
+          93,
+          234
+        ],
+        "due": [
+          107,
+          246
+        ]
+      },
+      "frozen_reverse": {
+        "correct": 205,
+        "n": 480,
+        "accuracy_ci": [
+          42.708,
+          38.75,
+          46.875
+        ],
+        "both": 34,
+        "owner": [
+          92,
+          234
+        ],
+        "due": [
+          113,
+          246
+        ]
+      },
+      "lora_reverse": {
+        "correct": 443,
+        "n": 480,
+        "accuracy_ci": [
+          92.292,
+          89.792,
+          94.583
+        ],
+        "both": 203,
+        "owner": [
+          208,
+          234
+        ],
+        "due": [
+          235,
+          246
+        ]
+      },
+      "matched_reverse": {
+        "correct": 207,
+        "n": 480,
+        "accuracy_ci": [
+          43.125,
+          39.167,
+          47.292
+        ],
+        "both": 35,
+        "owner": [
+          92,
+          234
+        ],
+        "due": [
+          115,
+          246
+        ]
+      }
+    },
+    "test_changes": {
+      "frozen": 152,
+      "matched": 152,
+      "lora": 30
+    },
+    "test_device_changes": 10,
+    "test_matched_gain": {
+      "gained": 252,
+      "lost": 4,
+      "interval": [
+        51.667,
+        47.292,
+        56.042
+      ]
+    },
+    "test_vs_rule": {
+      "gained": 36,
+      "lost": 26,
+      "interval": [
+        2.083,
+        -1.042,
+        5.208
+      ]
+    },
+    "test_gain": {
+      "gained": 252,
+      "lost": 4,
+      "interval": [
+        51.667,
+        47.292,
+        56.042
+      ]
+    },
+    "test_reverse_gain": {
+      "gained": 245,
+      "lost": 7,
+      "interval": [
+        49.583,
+        45.0,
+        53.958
+      ]
+    },
+    "challenge": {
+      "frozen": {
+        "correct": 29,
+        "n": 32,
+        "accuracy_ci": [
+          90.625,
+          78.125,
+          100.0
+        ],
+        "owner": [
+          14,
+          16
+        ],
+        "due": [
+          15,
+          16
+        ]
+      },
+      "lora": {
+        "correct": 31,
+        "n": 32,
+        "accuracy_ci": [
+          96.875,
+          90.625,
+          100.0
+        ],
+        "owner": [
+          16,
+          16
+        ],
+        "due": [
+          15,
+          16
+        ]
+      },
+      "matched": {
+        "correct": 29,
+        "n": 32,
+        "accuracy_ci": [
+          90.625,
+          78.125,
+          100.0
+        ],
+        "owner": [
+          14,
+          16
+        ],
+        "due": [
+          15,
+          16
+        ]
+      },
+      "frozen_reverse": {
+        "correct": 29,
+        "n": 32,
+        "accuracy_ci": [
+          90.625,
+          78.125,
+          100.0
+        ],
+        "owner": [
+          14,
+          16
+        ],
+        "due": [
+          15,
+          16
+        ]
+      },
+      "lora_reverse": {
+        "correct": 31,
+        "n": 32,
+        "accuracy_ci": [
+          96.875,
+          90.625,
+          100.0
+        ],
+        "owner": [
+          16,
+          16
+        ],
+        "due": [
+          15,
+          16
+        ]
+      },
+      "matched_reverse": {
+        "correct": 29,
+        "n": 32,
+        "accuracy_ci": [
+          90.625,
+          78.125,
+          100.0
+        ],
+        "owner": [
+          14,
+          16
+        ],
+        "due": [
+          15,
+          16
+        ]
+      }
+    },
+    "challenge_changes": {
+      "frozen": 2,
+      "matched": 2,
+      "lora": 0
+    },
+    "challenge_device_changes": 0,
+    "challenge_matched_gain": {
+      "gained": 3,
+      "lost": 1,
+      "interval": [
+        6.25,
+        -6.25,
+        18.75
+      ]
+    },
+    "challenge_vs_rule": {
+      "gained": 7,
+      "lost": 0,
+      "interval": [
+        21.875,
+        9.375,
+        37.5
+      ]
+    },
+    "challenge_gain": {
+      "gained": 3,
+      "lost": 1,
+      "interval": [
+        6.25,
+        -6.25,
+        18.75
+      ]
+    },
+    "challenge_reverse_gain": {
+      "gained": 3,
+      "lost": 1,
+      "interval": [
+        6.25,
+        -6.25,
+        18.75
+      ]
+    }
+  }
+}

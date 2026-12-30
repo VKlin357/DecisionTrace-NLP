@@ -1,0 +1,76 @@
+{
+  "scidtb": {
+    "identical_documents": 0,
+    "repeated_edges": 0,
+    "matched": {
+      "n": 0
+    },
+    "unmatched": {
+      "n": 1910,
+      "graph": 1594,
+      "pair": 1557,
+      "delta": [
+        1.937,
+        0.869,
+        3.034
+      ]
+    },
+    "isolated": {
+      "n": 9,
+      "graph": 8,
+      "pair": 8,
+      "delta": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "linked": {
+      "n": 1901,
+      "graph": 1586,
+      "pair": 1549,
+      "delta": [
+        1.946,
+        0.873,
+        3.048
+      ]
+    }
+  },
+  "msdc": {
+    "identical_documents": 0,
+    "repeated_edges": 7,
+    "matched": {
+      "n": 27,
+      "graph": 22,
+      "pair": 22,
+      "delta": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "unmatched": {
+      "n": 5991,
+      "graph": 5436,
+      "pair": 5304,
+      "delta": [
+        2.203,
+        1.618,
+        2.793
+      ]
+    },
+    "isolated": {
+      "n": 0
+    },
+    "linked": {
+      "n": 6018,
+      "graph": 5458,
+      "pair": 5326,
+      "delta": [
+        2.193,
+        1.611,
+        2.78
+      ]
+    }
+  }
+}

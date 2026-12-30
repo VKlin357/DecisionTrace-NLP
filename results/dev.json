@@ -1,0 +1,66 @@
+{
+  "grid": [
+    {
+      "threshold": 0.0,
+      "joint": 145,
+      "focus": 170,
+      "evidence": 160
+    },
+    {
+      "threshold": 0.4,
+      "joint": 193,
+      "focus": 205,
+      "evidence": 205
+    },
+    {
+      "threshold": 0.5,
+      "joint": 193,
+      "focus": 205,
+      "evidence": 205
+    },
+    {
+      "threshold": 0.6,
+      "joint": 193,
+      "focus": 205,
+      "evidence": 205
+    },
+    {
+      "threshold": 0.7,
+      "joint": 240,
+      "focus": 240,
+      "evidence": 240
+    },
+    {
+      "threshold": 0.8,
+      "joint": 240,
+      "focus": 240,
+      "evidence": 240
+    },
+    {
+      "threshold": 0.9,
+      "joint": 240,
+      "focus": 240,
+      "evidence": 240
+    },
+    {
+      "threshold": 0.95,
+      "joint": 240,
+      "focus": 240,
+      "evidence": 240
+    },
+    {
+      "threshold": 1.0,
+      "joint": 240,
+      "focus": 240,
+      "evidence": 240
+    }
+  ],
+  "chosen": {
+    "threshold": 0.7,
+    "joint": 240,
+    "focus": 240,
+    "evidence": 240
+  },
+  "export_max_error": 1.5022372235051762e-10,
+  "features": 2301
+}

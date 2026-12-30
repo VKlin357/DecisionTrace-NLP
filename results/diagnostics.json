@@ -1,0 +1,287 @@
+{
+  "test": {
+    "rule": {
+      "linked": {
+        "n": 480,
+        "focus": 438,
+        "joint": 398,
+        "evidence": 438,
+        "both": 198
+      },
+      "flat": {
+        "n": 480,
+        "focus": 403,
+        "joint": 368,
+        "evidence": 391,
+        "both": 166
+      },
+      "ci": [
+        91.25,
+        88.75,
+        93.54
+      ],
+      "gain": [
+        7.29,
+        5.21,
+        9.58
+      ],
+      "crossed_linked": {
+        "n": 80,
+        "focus": 74,
+        "joint": 64,
+        "evidence": 74,
+        "both": 34
+      },
+      "crossed_flat": {
+        "n": 80,
+        "focus": 39,
+        "joint": 34,
+        "evidence": 27,
+        "both": 2
+      }
+    },
+    "linear": {
+      "linked": {
+        "n": 480,
+        "focus": 320,
+        "joint": 217,
+        "evidence": 268,
+        "both": 113
+      },
+      "flat": {
+        "n": 480,
+        "focus": 299,
+        "joint": 201,
+        "evidence": 236,
+        "both": 95
+      },
+      "ci": [
+        66.67,
+        62.08,
+        71.04
+      ],
+      "gain": [
+        4.38,
+        2.71,
+        6.25
+      ],
+      "crossed_linked": {
+        "n": 80,
+        "focus": 58,
+        "joint": 36,
+        "evidence": 51,
+        "both": 21
+      },
+      "crossed_flat": {
+        "n": 80,
+        "focus": 37,
+        "joint": 20,
+        "evidence": 19,
+        "both": 3
+      }
+    },
+    "encoder": {
+      "linked": {
+        "n": 480,
+        "focus": 347,
+        "joint": 285,
+        "evidence": 300,
+        "both": 134
+      },
+      "flat": {
+        "n": 480,
+        "focus": 328,
+        "joint": 262,
+        "evidence": 265,
+        "both": 115
+      },
+      "ci": [
+        72.29,
+        67.92,
+        76.46
+      ],
+      "gain": [
+        3.96,
+        2.29,
+        5.62
+      ],
+      "crossed_linked": {
+        "n": 80,
+        "focus": 58,
+        "joint": 48,
+        "evidence": 52,
+        "both": 23
+      },
+      "crossed_flat": {
+        "n": 80,
+        "focus": 39,
+        "joint": 25,
+        "evidence": 17,
+        "both": 4
+      }
+    },
+    "hybrid": {
+      "linked": {
+        "n": 480,
+        "focus": 405,
+        "joint": 331,
+        "evidence": 382,
+        "both": 179
+      },
+      "flat": {
+        "n": 480,
+        "focus": 366,
+        "joint": 275,
+        "evidence": 332,
+        "both": 141
+      },
+      "ci": [
+        84.38,
+        80.62,
+        87.92
+      ],
+      "gain": [
+        8.12,
+        5.83,
+        10.62
+      ],
+      "crossed_linked": {
+        "n": 80,
+        "focus": 69,
+        "joint": 57,
+        "evidence": 66,
+        "both": 32
+      },
+      "crossed_flat": {
+        "n": 80,
+        "focus": 39,
+        "joint": 26,
+        "evidence": 25,
+        "both": 3
+      }
+    },
+    "few": {
+      "n": 480,
+      "focus": 182,
+      "both": 33
+    },
+    "rule_differences": {
+      "few": [
+        53.33,
+        48.33,
+        58.13
+      ],
+      "qwen": [
+        49.58,
+        44.79,
+        54.37
+      ]
+    }
+  },
+  "challenge": {
+    "rule": {
+      "linked": {
+        "n": 32,
+        "focus": 24,
+        "evidence": 24
+      },
+      "flat": {
+        "n": 32,
+        "focus": 24,
+        "evidence": 23
+      },
+      "ci": [
+        75.0,
+        59.38,
+        90.62
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "linear": {
+      "linked": {
+        "n": 32,
+        "focus": 14,
+        "evidence": 14
+      },
+      "flat": {
+        "n": 32,
+        "focus": 14,
+        "evidence": 14
+      },
+      "ci": [
+        43.75,
+        28.12,
+        62.5
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "encoder": {
+      "linked": {
+        "n": 32,
+        "focus": 16,
+        "evidence": 16
+      },
+      "flat": {
+        "n": 32,
+        "focus": 16,
+        "evidence": 15
+      },
+      "ci": [
+        50.0,
+        34.38,
+        68.75
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "hybrid": {
+      "linked": {
+        "n": 32,
+        "focus": 22,
+        "evidence": 22
+      },
+      "flat": {
+        "n": 32,
+        "focus": 22,
+        "evidence": 21
+      },
+      "ci": [
+        68.75,
+        53.12,
+        84.38
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "few": {
+      "n": 32,
+      "focus": 28
+    },
+    "rule_differences": {
+      "few": [
+        -12.5,
+        -28.12,
+        3.12
+      ],
+      "qwen": [
+        -15.62,
+        -31.25,
+        0.0
+      ]
+    }
+  }
+}

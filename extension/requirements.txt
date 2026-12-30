@@ -1,0 +1,4 @@
+-r ../study/requirements.txt
+accelerate==1.12.0
+peft==0.17.1
+safetensors==0.6.2

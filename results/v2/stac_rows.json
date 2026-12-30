@@ -1,0 +1,7898 @@
+[
+  {
+    "i": 0,
+    "doc": "pilot02_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1,
+    "doc": "pilot02_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 2,
+    "doc": "pilot02_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 3,
+    "doc": "pilot02_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 4,
+    "doc": "pilot02_1",
+    "gold": "comment",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 5,
+    "doc": "pilot02_1",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "contrast"
+  },
+  {
+    "i": 6,
+    "doc": "pilot02_1",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 7,
+    "doc": "pilot02_1",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 8,
+    "doc": "pilot02_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 9,
+    "doc": "pilot02_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 10,
+    "doc": "pilot02_1",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 11,
+    "doc": "pilot02_1",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "conjunction"
+  },
+  {
+    "i": 12,
+    "doc": "pilot02_1",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 13,
+    "doc": "pilot02_1",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 14,
+    "doc": "pilot02_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 15,
+    "doc": "pilot02_1",
+    "gold": "conjunction",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 16,
+    "doc": "pilot02_1",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 17,
+    "doc": "pilot02_1",
+    "gold": "explanation",
+    "predicted": "contrast",
+    "local": "causal"
+  },
+  {
+    "i": 18,
+    "doc": "pilot02_2",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 19,
+    "doc": "pilot02_2",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 20,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 21,
+    "doc": "pilot02_3",
+    "gold": "temporal",
+    "predicted": "frame",
+    "local": "condition"
+  },
+  {
+    "i": 22,
+    "doc": "pilot02_3",
+    "gold": "elaboration",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 23,
+    "doc": "pilot02_3",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 24,
+    "doc": "pilot02_3",
+    "gold": "elaboration",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 25,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 26,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 27,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 28,
+    "doc": "pilot02_3",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 29,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 30,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 31,
+    "doc": "pilot02_3",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 32,
+    "doc": "pilot02_3",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 33,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 34,
+    "doc": "pilot02_3",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 35,
+    "doc": "pilot02_3",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 36,
+    "doc": "pilot02_3",
+    "gold": "condition",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 37,
+    "doc": "pilot02_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 38,
+    "doc": "pilot02_4",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 39,
+    "doc": "pilot02_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 40,
+    "doc": "pilot02_5",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 41,
+    "doc": "pilot02_5",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 42,
+    "doc": "pilot02_5",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 43,
+    "doc": "pilot02_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 44,
+    "doc": "pilot02_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 45,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 46,
+    "doc": "pilot02_6",
+    "gold": "frame",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 47,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 48,
+    "doc": "pilot02_6",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 49,
+    "doc": "pilot02_6",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 50,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 51,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 52,
+    "doc": "pilot02_6",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 53,
+    "doc": "pilot02_6",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 54,
+    "doc": "pilot02_6",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 55,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 56,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 57,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 58,
+    "doc": "pilot02_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 59,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 60,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 61,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 62,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 63,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 64,
+    "doc": "pilot02_7",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 65,
+    "doc": "pilot02_7",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 66,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 67,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 68,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 69,
+    "doc": "pilot02_7",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 70,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 71,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 72,
+    "doc": "pilot02_7",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 73,
+    "doc": "pilot02_7",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 74,
+    "doc": "pilot02_7",
+    "gold": "elaboration",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 75,
+    "doc": "pilot02_7",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 76,
+    "doc": "pilot02_7",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "elaboration"
+  },
+  {
+    "i": 77,
+    "doc": "pilot02_7",
+    "gold": "explanation",
+    "predicted": "elaboration",
+    "local": "explanation"
+  },
+  {
+    "i": 78,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 79,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 80,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 81,
+    "doc": "pilot02_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 82,
+    "doc": "pilot02_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 83,
+    "doc": "pilot02_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 84,
+    "doc": "pilot02_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 85,
+    "doc": "pilot02_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 86,
+    "doc": "pilot02_9",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 87,
+    "doc": "pilot02_9",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 88,
+    "doc": "pilot02_9",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "elaboration"
+  },
+  {
+    "i": 89,
+    "doc": "pilot02_9",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 90,
+    "doc": "pilot02_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 91,
+    "doc": "pilot02_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 92,
+    "doc": "pilot02_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 93,
+    "doc": "pilot02_10",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 94,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 95,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 96,
+    "doc": "pilot02_10",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 97,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 98,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 99,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 100,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 101,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 102,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 103,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 104,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 105,
+    "doc": "pilot02_10",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 106,
+    "doc": "pilot02_10",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 107,
+    "doc": "pilot02_10",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 108,
+    "doc": "pilot02_10",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 109,
+    "doc": "pilot02_10",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 110,
+    "doc": "pilot02_10",
+    "gold": "explanation",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 111,
+    "doc": "pilot02_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 112,
+    "doc": "pilot02_11",
+    "gold": "condition",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 113,
+    "doc": "pilot02_11",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 114,
+    "doc": "pilot02_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 115,
+    "doc": "pilot02_11",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 116,
+    "doc": "pilot02_11",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 117,
+    "doc": "pilot02_11",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 118,
+    "doc": "pilot02_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 119,
+    "doc": "pilot02_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 120,
+    "doc": "pilot02_11",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 121,
+    "doc": "pilot02_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 122,
+    "doc": "pilot02_11",
+    "gold": "temporal",
+    "predicted": "alternation",
+    "local": "conjunction"
+  },
+  {
+    "i": 123,
+    "doc": "pilot02_11",
+    "gold": "contrast",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 124,
+    "doc": "pilot02_11",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 125,
+    "doc": "pilot02_11",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 126,
+    "doc": "pilot02_11",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 127,
+    "doc": "pilot02_11",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 128,
+    "doc": "pilot02_11",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 129,
+    "doc": "pilot02_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 130,
+    "doc": "pilot02_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 131,
+    "doc": "pilot02_11",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 132,
+    "doc": "pilot02_11",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 133,
+    "doc": "pilot02_11",
+    "gold": "contrast",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 134,
+    "doc": "pilot02_11",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 135,
+    "doc": "pilot02_12",
+    "gold": "elaboration",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 136,
+    "doc": "pilot02_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 137,
+    "doc": "pilot02_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 138,
+    "doc": "pilot02_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 139,
+    "doc": "pilot02_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 140,
+    "doc": "pilot02_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 141,
+    "doc": "pilot02_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 142,
+    "doc": "pilot02_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 143,
+    "doc": "pilot02_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 144,
+    "doc": "pilot02_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 145,
+    "doc": "pilot02_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 146,
+    "doc": "pilot02_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 147,
+    "doc": "pilot02_13",
+    "gold": "causal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 148,
+    "doc": "pilot02_13",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 149,
+    "doc": "pilot02_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 150,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 151,
+    "doc": "pilot02_14",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 152,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 153,
+    "doc": "pilot02_14",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 154,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 155,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 156,
+    "doc": "pilot02_14",
+    "gold": "elaboration",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 157,
+    "doc": "pilot02_14",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 158,
+    "doc": "pilot02_14",
+    "gold": "conjunction",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 159,
+    "doc": "pilot02_14",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 160,
+    "doc": "pilot02_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 161,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 162,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 163,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 164,
+    "doc": "pilot02_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 165,
+    "doc": "pilot02_14",
+    "gold": "elaboration",
+    "predicted": "explanation",
+    "local": "elaboration"
+  },
+  {
+    "i": 166,
+    "doc": "pilot02_14",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 167,
+    "doc": "pilot02_14",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "contrast"
+  },
+  {
+    "i": 168,
+    "doc": "pilot02_14",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 169,
+    "doc": "pilot02_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 170,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 171,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 172,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 173,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 174,
+    "doc": "pilot02_14",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 175,
+    "doc": "pilot02_14",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 176,
+    "doc": "pilot02_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 177,
+    "doc": "pilot02_14",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 178,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 179,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 180,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 181,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 182,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 183,
+    "doc": "pilot02_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 184,
+    "doc": "pilot02_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 185,
+    "doc": "pilot02_15",
+    "gold": "elaboration",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 186,
+    "doc": "pilot02_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 187,
+    "doc": "pilot02_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 188,
+    "doc": "pilot02_16",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 189,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 190,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 191,
+    "doc": "pilot02_16",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 192,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 193,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 194,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 195,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 196,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 197,
+    "doc": "pilot02_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 198,
+    "doc": "pilot02_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 199,
+    "doc": "pilot02_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 200,
+    "doc": "pilot02_17",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 201,
+    "doc": "pilot02_17",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 202,
+    "doc": "pilot02_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 203,
+    "doc": "pilot02_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 204,
+    "doc": "pilot02_18",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 205,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 206,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 207,
+    "doc": "pilot02_18",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 208,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 209,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 210,
+    "doc": "pilot02_18",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 211,
+    "doc": "pilot02_18",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 212,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 213,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 214,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 215,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 216,
+    "doc": "pilot02_18",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 217,
+    "doc": "pilot02_18",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 218,
+    "doc": "pilot02_18",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 219,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 220,
+    "doc": "pilot02_18",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 221,
+    "doc": "pilot02_18",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 222,
+    "doc": "pilot02_20",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 223,
+    "doc": "pilot02_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 224,
+    "doc": "pilot02_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 225,
+    "doc": "pilot02_20",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 226,
+    "doc": "pilot02_20",
+    "gold": "explanation",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 227,
+    "doc": "pilot02_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 228,
+    "doc": "pilot02_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 229,
+    "doc": "pilot02_20",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 230,
+    "doc": "pilot02_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 231,
+    "doc": "pilot02_21",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "elaboration"
+  },
+  {
+    "i": 232,
+    "doc": "pilot02_21",
+    "gold": "condition",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 233,
+    "doc": "pilot02_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 234,
+    "doc": "pilot02_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 235,
+    "doc": "pilot02_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 236,
+    "doc": "pilot02_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 237,
+    "doc": "pilot02_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 238,
+    "doc": "pilot02_21",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 239,
+    "doc": "pilot02_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 240,
+    "doc": "pilot02_22",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 241,
+    "doc": "pilot02_22",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 242,
+    "doc": "pilot02_22",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 243,
+    "doc": "pilot02_22",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 244,
+    "doc": "pilot02_22",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 245,
+    "doc": "pilot02_22",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 246,
+    "doc": "pilot02_22",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 247,
+    "doc": "pilot02_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 248,
+    "doc": "pilot02_23",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 249,
+    "doc": "pilot02_23",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 250,
+    "doc": "pilot02_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 251,
+    "doc": "pilot02_23",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 252,
+    "doc": "pilot02_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 253,
+    "doc": "pilot02_23",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 254,
+    "doc": "pilot02_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 255,
+    "doc": "pilot02_23",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 256,
+    "doc": "pilot02_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 257,
+    "doc": "pilot02_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 258,
+    "doc": "pilot02_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 259,
+    "doc": "pilot02_23",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 260,
+    "doc": "pilot02_24",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 261,
+    "doc": "pilot02_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 262,
+    "doc": "pilot02_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 263,
+    "doc": "pilot02_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 264,
+    "doc": "pilot02_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 265,
+    "doc": "pilot02_25",
+    "gold": "condition",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 266,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 267,
+    "doc": "pilot02_25",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 268,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 269,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 270,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 271,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 272,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 273,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 274,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 275,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 276,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 277,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 278,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 279,
+    "doc": "pilot02_25",
+    "gold": "contrast",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 280,
+    "doc": "pilot02_25",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 281,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 282,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 283,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 284,
+    "doc": "pilot02_25",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 285,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 286,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 287,
+    "doc": "pilot02_25",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 288,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 289,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 290,
+    "doc": "pilot02_25",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 291,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 292,
+    "doc": "pilot02_25",
+    "gold": "elaboration",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 293,
+    "doc": "pilot02_25",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 294,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 295,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 296,
+    "doc": "pilot02_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 297,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 298,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 299,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 300,
+    "doc": "s1-league3-game3_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 301,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 302,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 303,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 304,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 305,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 306,
+    "doc": "s1-league3-game3_1",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 307,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 308,
+    "doc": "s1-league3-game3_1",
+    "gold": "conjunction",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 309,
+    "doc": "s1-league3-game3_1",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 310,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 311,
+    "doc": "s1-league3-game3_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 312,
+    "doc": "s1-league3-game3_1",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 313,
+    "doc": "s1-league3-game3_1",
+    "gold": "conjunction",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 314,
+    "doc": "s1-league3-game3_1",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 315,
+    "doc": "s1-league3-game3_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 316,
+    "doc": "s1-league3-game3_1",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 317,
+    "doc": "s1-league3-game3_1",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 318,
+    "doc": "s1-league3-game3_2",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 319,
+    "doc": "s1-league3-game3_2",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 320,
+    "doc": "s1-league3-game3_2",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 321,
+    "doc": "s1-league3-game3_2",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 322,
+    "doc": "s1-league3-game3_2",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 323,
+    "doc": "s1-league3-game3_2",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 324,
+    "doc": "s1-league3-game3_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 325,
+    "doc": "s1-league3-game3_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 326,
+    "doc": "s1-league3-game3_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 327,
+    "doc": "s1-league3-game3_4",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 328,
+    "doc": "s1-league3-game3_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "elaboration"
+  },
+  {
+    "i": 329,
+    "doc": "s1-league3-game3_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 330,
+    "doc": "s1-league3-game3_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 331,
+    "doc": "s1-league3-game3_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 332,
+    "doc": "s1-league3-game3_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 333,
+    "doc": "s1-league3-game3_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 334,
+    "doc": "s1-league3-game3_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 335,
+    "doc": "s1-league3-game3_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 336,
+    "doc": "s1-league3-game3_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 337,
+    "doc": "s1-league3-game3_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 338,
+    "doc": "s1-league3-game3_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 339,
+    "doc": "s1-league3-game3_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 340,
+    "doc": "s1-league3-game3_6",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 341,
+    "doc": "s1-league3-game3_6",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 342,
+    "doc": "s1-league3-game3_6",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 343,
+    "doc": "s1-league3-game3_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 344,
+    "doc": "s1-league3-game3_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 345,
+    "doc": "s1-league3-game3_6",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 346,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 347,
+    "doc": "s1-league3-game3_7",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 348,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 349,
+    "doc": "s1-league3-game3_7",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 350,
+    "doc": "s1-league3-game3_7",
+    "gold": "conjunction",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 351,
+    "doc": "s1-league3-game3_7",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 352,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 353,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 354,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 355,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 356,
+    "doc": "s1-league3-game3_7",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 357,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 358,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 359,
+    "doc": "s1-league3-game3_7",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 360,
+    "doc": "s1-league3-game3_7",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 361,
+    "doc": "s1-league3-game3_7",
+    "gold": "elaboration",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 362,
+    "doc": "s1-league3-game3_7",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 363,
+    "doc": "s1-league3-game3_7",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 364,
+    "doc": "s1-league3-game3_7",
+    "gold": "query",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 365,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 366,
+    "doc": "s1-league3-game3_8",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 367,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 368,
+    "doc": "s1-league3-game3_8",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 369,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 370,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "conjunction"
+  },
+  {
+    "i": 371,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 372,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 373,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 374,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 375,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 376,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 377,
+    "doc": "s1-league3-game3_8",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 378,
+    "doc": "s1-league3-game3_8",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 379,
+    "doc": "s1-league3-game3_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 380,
+    "doc": "s1-league3-game3_8",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 381,
+    "doc": "s1-league3-game3_8",
+    "gold": "elaboration",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 382,
+    "doc": "s1-league3-game3_8",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 383,
+    "doc": "s1-league3-game3_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 384,
+    "doc": "s1-league3-game3_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 385,
+    "doc": "s1-league3-game3_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 386,
+    "doc": "s1-league3-game3_9",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 387,
+    "doc": "s1-league3-game3_9",
+    "gold": "comment",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 388,
+    "doc": "s1-league3-game3_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 389,
+    "doc": "s1-league3-game3_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 390,
+    "doc": "s1-league3-game3_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 391,
+    "doc": "s1-league3-game3_10",
+    "gold": "comment",
+    "predicted": "elaboration",
+    "local": "explanation"
+  },
+  {
+    "i": 392,
+    "doc": "s1-league3-game3_10",
+    "gold": "contrast",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 393,
+    "doc": "s1-league3-game3_10",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 394,
+    "doc": "s1-league3-game3_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 395,
+    "doc": "s1-league3-game3_10",
+    "gold": "explanation",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 396,
+    "doc": "s1-league3-game3_10",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 397,
+    "doc": "s1-league3-game3_10",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 398,
+    "doc": "s1-league3-game3_11",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 399,
+    "doc": "s1-league3-game3_11",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 400,
+    "doc": "s1-league3-game3_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 401,
+    "doc": "s1-league3-game3_11",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 402,
+    "doc": "s1-league3-game3_11",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 403,
+    "doc": "s1-league3-game3_11",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 404,
+    "doc": "s1-league3-game3_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 405,
+    "doc": "s1-league3-game3_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 406,
+    "doc": "s1-league3-game3_12",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 407,
+    "doc": "s1-league3-game3_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 408,
+    "doc": "s1-league3-game3_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 409,
+    "doc": "s1-league3-game3_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 410,
+    "doc": "s1-league3-game3_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 411,
+    "doc": "s1-league3-game3_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 412,
+    "doc": "s1-league3-game3_12",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 413,
+    "doc": "s1-league3-game3_12",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 414,
+    "doc": "s1-league3-game3_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 415,
+    "doc": "s1-league3-game3_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 416,
+    "doc": "s1-league3-game3_13",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 417,
+    "doc": "s1-league3-game3_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 418,
+    "doc": "s1-league3-game3_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 419,
+    "doc": "s1-league3-game3_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 420,
+    "doc": "s1-league3-game3_13",
+    "gold": "explanation",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 421,
+    "doc": "s1-league3-game3_13",
+    "gold": "temporal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 422,
+    "doc": "s1-league3-game3_13",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 423,
+    "doc": "s1-league3-game3_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 424,
+    "doc": "s1-league3-game3_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 425,
+    "doc": "s1-league3-game3_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 426,
+    "doc": "s1-league3-game3_13",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 427,
+    "doc": "s1-league3-game3_13",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 428,
+    "doc": "s1-league3-game3_13",
+    "gold": "elaboration",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 429,
+    "doc": "s1-league3-game3_13",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 430,
+    "doc": "s1-league3-game3_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 431,
+    "doc": "s1-league3-game3_13",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 432,
+    "doc": "s1-league3-game3_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 433,
+    "doc": "s1-league3-game3_13",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 434,
+    "doc": "s1-league3-game3_13",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 435,
+    "doc": "s1-league3-game3_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 436,
+    "doc": "s1-league3-game3_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 437,
+    "doc": "s1-league3-game3_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 438,
+    "doc": "s1-league3-game3_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 439,
+    "doc": "s1-league3-game3_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 440,
+    "doc": "s1-league3-game3_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 441,
+    "doc": "s1-league3-game3_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 442,
+    "doc": "s1-league3-game3_15",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 443,
+    "doc": "s1-league3-game3_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 444,
+    "doc": "s1-league3-game3_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 445,
+    "doc": "s1-league3-game3_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 446,
+    "doc": "s1-league3-game3_16",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 447,
+    "doc": "s1-league3-game3_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 448,
+    "doc": "s1-league3-game3_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 449,
+    "doc": "s1-league3-game3_16",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 450,
+    "doc": "s1-league3-game3_16",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 451,
+    "doc": "s1-league3-game3_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 452,
+    "doc": "s1-league3-game3_17",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 453,
+    "doc": "s1-league3-game3_17",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 454,
+    "doc": "s1-league3-game3_17",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 455,
+    "doc": "s1-league3-game3_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 456,
+    "doc": "s1-league3-game3_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 457,
+    "doc": "s1-league3-game3_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 458,
+    "doc": "s1-league3-game3_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 459,
+    "doc": "s1-league3-game3_17",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "query"
+  },
+  {
+    "i": 460,
+    "doc": "s1-league3-game3_17",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 461,
+    "doc": "s1-league3-game3_17",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 462,
+    "doc": "s1-league3-game3_17",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 463,
+    "doc": "s1-league3-game3_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 464,
+    "doc": "s1-league3-game3_17",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 465,
+    "doc": "s1-league3-game3_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 466,
+    "doc": "s1-league3-game3_17",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 467,
+    "doc": "s1-league3-game3_18",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 468,
+    "doc": "s1-league3-game3_18",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 469,
+    "doc": "s1-league3-game3_18",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 470,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 471,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 472,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 473,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 474,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 475,
+    "doc": "s1-league3-game3_18",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 476,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 477,
+    "doc": "s1-league3-game3_18",
+    "gold": "causal",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 478,
+    "doc": "s1-league3-game3_18",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 479,
+    "doc": "s1-league3-game3_18",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 480,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 481,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 482,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 483,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 484,
+    "doc": "s1-league3-game3_18",
+    "gold": "contrast",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 485,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 486,
+    "doc": "s1-league3-game3_18",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 487,
+    "doc": "s1-league3-game3_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 488,
+    "doc": "s1-league3-game3_18",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 489,
+    "doc": "s1-league3-game3_19",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 490,
+    "doc": "s1-league3-game3_19",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 491,
+    "doc": "s1-league3-game3_19",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 492,
+    "doc": "s1-league3-game3_19",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 493,
+    "doc": "s1-league3-game3_19",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 494,
+    "doc": "s1-league3-game3_19",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 495,
+    "doc": "s1-league3-game3_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 496,
+    "doc": "s1-league3-game3_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 497,
+    "doc": "s1-league3-game3_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 498,
+    "doc": "s1-league3-game3_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 499,
+    "doc": "s1-league3-game3_20",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 500,
+    "doc": "s1-league3-game3_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 501,
+    "doc": "s1-league3-game3_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 502,
+    "doc": "s1-league3-game3_21",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 503,
+    "doc": "s1-league3-game3_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 504,
+    "doc": "s1-league3-game3_21",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 505,
+    "doc": "s1-league3-game3_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 506,
+    "doc": "s1-league3-game3_21",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 507,
+    "doc": "s1-league3-game3_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 508,
+    "doc": "s1-league3-game3_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 509,
+    "doc": "s1-league3-game3_21",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "query"
+  },
+  {
+    "i": 510,
+    "doc": "s1-league3-game3_22",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 511,
+    "doc": "s1-league3-game3_22",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 512,
+    "doc": "s1-league3-game3_22",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 513,
+    "doc": "s1-league3-game3_22",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 514,
+    "doc": "s1-league3-game3_22",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 515,
+    "doc": "s1-league3-game3_22",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 516,
+    "doc": "s1-league3-game3_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 517,
+    "doc": "s1-league3-game3_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 518,
+    "doc": "s1-league3-game3_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 519,
+    "doc": "s1-league3-game3_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 520,
+    "doc": "s1-league3-game3_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 521,
+    "doc": "s1-league3-game3_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 522,
+    "doc": "s1-league3-game3_23",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 523,
+    "doc": "s1-league3-game3_23",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 524,
+    "doc": "s1-league3-game3_23",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 525,
+    "doc": "s1-league3-game3_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 526,
+    "doc": "s1-league3-game3_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 527,
+    "doc": "s1-league3-game3_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 528,
+    "doc": "s1-league3-game3_24",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 529,
+    "doc": "s1-league3-game3_25",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 530,
+    "doc": "s1-league3-game3_25",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 531,
+    "doc": "s1-league3-game3_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 532,
+    "doc": "s1-league3-game3_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 533,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 534,
+    "doc": "s1-league3-game3_26",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 535,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 536,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 537,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 538,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 539,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 540,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 541,
+    "doc": "s1-league3-game3_26",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 542,
+    "doc": "s1-league3-game3_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 543,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 544,
+    "doc": "s2-league4-game2_1",
+    "gold": "elaboration",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 545,
+    "doc": "s2-league4-game2_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 546,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 547,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 548,
+    "doc": "s2-league4-game2_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 549,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 550,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "query"
+  },
+  {
+    "i": 551,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 552,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 553,
+    "doc": "s2-league4-game2_1",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 554,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 555,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 556,
+    "doc": "s2-league4-game2_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 557,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 558,
+    "doc": "s2-league4-game2_1",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 559,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 560,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 561,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 562,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 563,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 564,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 565,
+    "doc": "s2-league4-game2_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 566,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 567,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 568,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 569,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 570,
+    "doc": "s2-league4-game2_1",
+    "gold": "causal",
+    "predicted": "comment",
+    "local": "query"
+  },
+  {
+    "i": 571,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 572,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 573,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 574,
+    "doc": "s2-league4-game2_1",
+    "gold": "contrast",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 575,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 576,
+    "doc": "s2-league4-game2_1",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 577,
+    "doc": "s2-league4-game2_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 578,
+    "doc": "s2-league4-game2_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 579,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 580,
+    "doc": "s2-league4-game2_1",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 581,
+    "doc": "s2-league4-game2_2",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 582,
+    "doc": "s2-league4-game2_3",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 583,
+    "doc": "s2-league4-game2_3",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 584,
+    "doc": "s2-league4-game2_3",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 585,
+    "doc": "s2-league4-game2_3",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 586,
+    "doc": "s2-league4-game2_3",
+    "gold": "elaboration",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 587,
+    "doc": "s2-league4-game2_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 588,
+    "doc": "s2-league4-game2_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 589,
+    "doc": "s2-league4-game2_4",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 590,
+    "doc": "s2-league4-game2_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 591,
+    "doc": "s2-league4-game2_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 592,
+    "doc": "s2-league4-game2_6",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 593,
+    "doc": "s2-league4-game2_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 594,
+    "doc": "s2-league4-game2_6",
+    "gold": "alternation",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 595,
+    "doc": "s2-league4-game2_6",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 596,
+    "doc": "s2-league4-game2_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 597,
+    "doc": "s2-league4-game2_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 598,
+    "doc": "s2-league4-game2_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 599,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 600,
+    "doc": "s2-league4-game2_7",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 601,
+    "doc": "s2-league4-game2_7",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 602,
+    "doc": "s2-league4-game2_7",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 603,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 604,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 605,
+    "doc": "s2-league4-game2_7",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 606,
+    "doc": "s2-league4-game2_7",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 607,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 608,
+    "doc": "s2-league4-game2_7",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 609,
+    "doc": "s2-league4-game2_7",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 610,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 611,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 612,
+    "doc": "s2-league4-game2_7",
+    "gold": "causal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 613,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 614,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 615,
+    "doc": "s2-league4-game2_7",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 616,
+    "doc": "s2-league4-game2_7",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 617,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 618,
+    "doc": "s2-league4-game2_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 619,
+    "doc": "s2-league4-game2_7",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 620,
+    "doc": "s2-league4-game2_8",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 621,
+    "doc": "s2-league4-game2_8",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 622,
+    "doc": "s2-league4-game2_8",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 623,
+    "doc": "s2-league4-game2_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 624,
+    "doc": "s2-league4-game2_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 625,
+    "doc": "s2-league4-game2_8",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 626,
+    "doc": "s2-league4-game2_8",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 627,
+    "doc": "s2-league4-game2_8",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 628,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 629,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 630,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 631,
+    "doc": "s2-league4-game2_9",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 632,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 633,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 634,
+    "doc": "s2-league4-game2_9",
+    "gold": "explanation",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 635,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 636,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 637,
+    "doc": "s2-league4-game2_9",
+    "gold": "elaboration",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 638,
+    "doc": "s2-league4-game2_9",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 639,
+    "doc": "s2-league4-game2_9",
+    "gold": "explanation",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 640,
+    "doc": "s2-league4-game2_9",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 641,
+    "doc": "s2-league4-game2_9",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 642,
+    "doc": "s2-league4-game2_9",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 643,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 644,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 645,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 646,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 647,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 648,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 649,
+    "doc": "s2-league4-game2_9",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 650,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 651,
+    "doc": "s2-league4-game2_9",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 652,
+    "doc": "s2-league4-game2_9",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 653,
+    "doc": "s2-league4-game2_9",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 654,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 655,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 656,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 657,
+    "doc": "s2-league4-game2_9",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 658,
+    "doc": "s2-league4-game2_9",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 659,
+    "doc": "s2-league4-game2_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 660,
+    "doc": "s2-league4-game2_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 661,
+    "doc": "s2-league4-game2_10",
+    "gold": "temporal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 662,
+    "doc": "s2-league4-game2_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 663,
+    "doc": "s2-league4-game2_10",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 664,
+    "doc": "s2-league4-game2_10",
+    "gold": "contrast",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 665,
+    "doc": "s2-league4-game2_10",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 666,
+    "doc": "s2-league4-game2_10",
+    "gold": "comment",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 667,
+    "doc": "s2-league4-game2_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 668,
+    "doc": "s2-league4-game2_10",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 669,
+    "doc": "s2-league4-game2_10",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 670,
+    "doc": "s2-league4-game2_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 671,
+    "doc": "s2-league4-game2_10",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "query"
+  },
+  {
+    "i": 672,
+    "doc": "s2-league4-game2_10",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 673,
+    "doc": "s2-league4-game2_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 674,
+    "doc": "s2-league4-game2_10",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 675,
+    "doc": "s2-league4-game2_11",
+    "gold": "causal",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 676,
+    "doc": "s2-league4-game2_11",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 677,
+    "doc": "s2-league4-game2_11",
+    "gold": "query",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 678,
+    "doc": "s2-league4-game2_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 679,
+    "doc": "s2-league4-game2_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 680,
+    "doc": "s2-league4-game2_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 681,
+    "doc": "s2-league4-game2_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 682,
+    "doc": "s2-league4-game2_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 683,
+    "doc": "s2-league4-game2_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 684,
+    "doc": "s2-league4-game2_12",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 685,
+    "doc": "s2-league4-game2_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 686,
+    "doc": "s2-league4-game2_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 687,
+    "doc": "s2-league4-game2_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 688,
+    "doc": "s2-league4-game2_12",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 689,
+    "doc": "s2-league4-game2_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 690,
+    "doc": "s2-league4-game2_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 691,
+    "doc": "s2-league4-game2_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 692,
+    "doc": "s2-league4-game2_13",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 693,
+    "doc": "s2-league4-game2_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 694,
+    "doc": "s2-league4-game2_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 695,
+    "doc": "s2-league4-game2_13",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 696,
+    "doc": "s2-league4-game2_13",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 697,
+    "doc": "s2-league4-game2_13",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "conjunction"
+  },
+  {
+    "i": 698,
+    "doc": "s2-league4-game2_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 699,
+    "doc": "s2-league4-game2_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 700,
+    "doc": "s2-league4-game2_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 701,
+    "doc": "s2-league4-game2_13",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 702,
+    "doc": "s2-league4-game2_13",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 703,
+    "doc": "s2-league4-game2_13",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 704,
+    "doc": "s2-league4-game2_13",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 705,
+    "doc": "s2-league4-game2_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 706,
+    "doc": "s2-league4-game2_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "comment"
+  },
+  {
+    "i": 707,
+    "doc": "s2-league4-game2_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 708,
+    "doc": "s2-league4-game2_14",
+    "gold": "elaboration",
+    "predicted": "conjunction",
+    "local": "query"
+  },
+  {
+    "i": 709,
+    "doc": "s2-league4-game2_14",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "elaboration"
+  },
+  {
+    "i": 710,
+    "doc": "s2-league4-game2_14",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 711,
+    "doc": "s2-league4-game2_14",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 712,
+    "doc": "s2-league4-game2_14",
+    "gold": "causal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 713,
+    "doc": "s2-league4-game2_14",
+    "gold": "causal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 714,
+    "doc": "s2-league4-game2_14",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 715,
+    "doc": "s2-league4-game2_14",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 716,
+    "doc": "s2-league4-game2_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 717,
+    "doc": "s2-league4-game2_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 718,
+    "doc": "s2-league4-game2_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 719,
+    "doc": "s2-league4-game2_14",
+    "gold": "query",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 720,
+    "doc": "s2-league4-game2_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 721,
+    "doc": "s2-league4-game2_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 722,
+    "doc": "s2-league4-game2_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 723,
+    "doc": "s2-league4-game2_15",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 724,
+    "doc": "s2-league4-game2_15",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 725,
+    "doc": "s2-league4-game2_15",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 726,
+    "doc": "s2-league4-game2_15",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 727,
+    "doc": "s2-league4-game2_15",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 728,
+    "doc": "s2-league4-game2_15",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 729,
+    "doc": "s2-league4-game2_15",
+    "gold": "contrast",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 730,
+    "doc": "s2-league4-game2_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 731,
+    "doc": "s2-league4-game2_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 732,
+    "doc": "s2-league4-game2_15",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 733,
+    "doc": "s2-league4-game2_16",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 734,
+    "doc": "s2-league4-game2_16",
+    "gold": "elaboration",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 735,
+    "doc": "s2-league4-game2_16",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 736,
+    "doc": "s2-league4-game2_16",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 737,
+    "doc": "s2-league4-game2_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 738,
+    "doc": "s2-league4-game2_16",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 739,
+    "doc": "s2-league4-game2_16",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 740,
+    "doc": "s2-league4-game2_16",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 741,
+    "doc": "s2-league4-game2_16",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 742,
+    "doc": "s2-league4-game2_16",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 743,
+    "doc": "s2-league4-game2_17",
+    "gold": "explanation",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 744,
+    "doc": "s2-league4-game2_17",
+    "gold": "contrast",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 745,
+    "doc": "s2-league4-game2_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 746,
+    "doc": "s2-league4-game2_18",
+    "gold": "causal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 747,
+    "doc": "s2-league4-game2_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 748,
+    "doc": "s2-league4-game2_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 749,
+    "doc": "s2-league4-game2_18",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 750,
+    "doc": "s2-league4-game2_18",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 751,
+    "doc": "s2-league4-game2_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 752,
+    "doc": "s2-league4-game2_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 753,
+    "doc": "s2-league4-game2_18",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 754,
+    "doc": "s2-league4-game2_18",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 755,
+    "doc": "s2-league4-game2_18",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 756,
+    "doc": "s2-league4-game2_18",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 757,
+    "doc": "s2-league4-game2_18",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 758,
+    "doc": "s2-league4-game2_19",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 759,
+    "doc": "s2-league4-game2_19",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 760,
+    "doc": "s2-league4-game2_19",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 761,
+    "doc": "s2-league4-game2_19",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 762,
+    "doc": "s2-league4-game2_19",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 763,
+    "doc": "s2-league4-game2_20",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 764,
+    "doc": "s2-league4-game2_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 765,
+    "doc": "s2-league4-game2_20",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 766,
+    "doc": "s2-league4-game2_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 767,
+    "doc": "s2-league4-game2_20",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 768,
+    "doc": "s2-league4-game2_20",
+    "gold": "causal",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 769,
+    "doc": "s2-league4-game2_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 770,
+    "doc": "s2-league4-game2_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 771,
+    "doc": "s2-league4-game2_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 772,
+    "doc": "s2-league4-game2_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 773,
+    "doc": "s2-league4-game2_20",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 774,
+    "doc": "s2-league4-game2_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 775,
+    "doc": "s2-league4-game2_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 776,
+    "doc": "s2-league4-game2_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 777,
+    "doc": "s2-league4-game2_21",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 778,
+    "doc": "s2-league4-game2_21",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 779,
+    "doc": "s2-league4-game2_21",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 780,
+    "doc": "s2-league4-game2_21",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "conjunction"
+  },
+  {
+    "i": 781,
+    "doc": "s2-league4-game2_21",
+    "gold": "explanation",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 782,
+    "doc": "s2-league4-game2_21",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 783,
+    "doc": "s2-league4-game2_21",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 784,
+    "doc": "s2-league4-game2_22",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 785,
+    "doc": "s2-league4-game2_22",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 786,
+    "doc": "s2-league4-game2_23",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 787,
+    "doc": "s2-league4-game2_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 788,
+    "doc": "s2-league4-game2_23",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 789,
+    "doc": "s2-league4-game2_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 790,
+    "doc": "s2-league4-game2_23",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 791,
+    "doc": "s2-league4-game2_23",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 792,
+    "doc": "s2-league4-game2_23",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 793,
+    "doc": "s2-league4-game2_23",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 794,
+    "doc": "s2-league4-game2_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 795,
+    "doc": "s2-league4-game2_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 796,
+    "doc": "s2-league4-game2_24",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 797,
+    "doc": "s2-league4-game2_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 798,
+    "doc": "s2-league4-game2_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 799,
+    "doc": "s2-league4-game2_24",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 800,
+    "doc": "s2-league4-game2_24",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 801,
+    "doc": "s2-league4-game2_24",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 802,
+    "doc": "s2-league4-game2_25",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 803,
+    "doc": "s2-league4-game2_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 804,
+    "doc": "s2-league4-game2_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 805,
+    "doc": "s2-league4-game2_26",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 806,
+    "doc": "s2-league4-game2_26",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 807,
+    "doc": "s2-league4-game2_26",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 808,
+    "doc": "s2-league4-game2_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 809,
+    "doc": "s2-league4-game2_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 810,
+    "doc": "s2-league4-game2_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 811,
+    "doc": "s2-league4-game2_26",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 812,
+    "doc": "s2-league4-game2_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 813,
+    "doc": "s2-league4-game2_26",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 814,
+    "doc": "s2-league4-game2_27",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 815,
+    "doc": "s2-league4-game2_27",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 816,
+    "doc": "s2-league4-game2_27",
+    "gold": "alternation",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 817,
+    "doc": "s2-league4-game2_27",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 818,
+    "doc": "s2-league4-game2_27",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 819,
+    "doc": "s2-league4-game2_27",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 820,
+    "doc": "s2-league4-game2_27",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 821,
+    "doc": "s2-league4-game2_27",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "comment"
+  },
+  {
+    "i": 822,
+    "doc": "s2-league4-game2_27",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 823,
+    "doc": "s2-league4-game2_27",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 824,
+    "doc": "s2-league4-game2_27",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 825,
+    "doc": "s2-league4-game2_27",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 826,
+    "doc": "s2-league4-game2_28",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 827,
+    "doc": "s2-league4-game2_28",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 828,
+    "doc": "s2-league4-game2_28",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "query"
+  },
+  {
+    "i": 829,
+    "doc": "s2-league4-game2_28",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 830,
+    "doc": "s2-league4-game2_28",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 831,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 832,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 833,
+    "doc": "s2-league4-game2_28",
+    "gold": "alternation",
+    "predicted": "contrast",
+    "local": "elaboration"
+  },
+  {
+    "i": 834,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 835,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 836,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 837,
+    "doc": "s2-league4-game2_28",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 838,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 839,
+    "doc": "s2-league4-game2_28",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 840,
+    "doc": "s2-league4-game2_28",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 841,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 842,
+    "doc": "s2-league4-game2_28",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 843,
+    "doc": "s2-league4-game2_29",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 844,
+    "doc": "s2-league4-game2_30",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 845,
+    "doc": "s2-league4-game2_30",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 846,
+    "doc": "s2-league4-game2_30",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 847,
+    "doc": "s2-league4-game2_30",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 848,
+    "doc": "s2-league4-game2_30",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 849,
+    "doc": "s2-league4-game2_31",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 850,
+    "doc": "s2-league4-game2_31",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 851,
+    "doc": "s2-league4-game2_31",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 852,
+    "doc": "s2-league4-game2_31",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 853,
+    "doc": "s2-league4-game2_31",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 854,
+    "doc": "s2-league4-game2_31",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 855,
+    "doc": "s2-league4-game2_31",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 856,
+    "doc": "s2-league4-game2_31",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 857,
+    "doc": "s2-league4-game2_32",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 858,
+    "doc": "s2-league4-game2_32",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 859,
+    "doc": "s2-league4-game2_32",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 860,
+    "doc": "s2-league4-game2_32",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 861,
+    "doc": "s2-league4-game2_32",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 862,
+    "doc": "s2-league4-game2_32",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 863,
+    "doc": "s2-league4-game2_33",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 864,
+    "doc": "s2-league4-game2_33",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 865,
+    "doc": "s2-league4-game2_33",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 866,
+    "doc": "s2-league4-game2_33",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 867,
+    "doc": "s2-league4-game2_33",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 868,
+    "doc": "s2-league4-game2_33",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 869,
+    "doc": "s2-league4-game2_34",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 870,
+    "doc": "s2-league4-game2_34",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 871,
+    "doc": "s2-league4-game2_34",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 872,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 873,
+    "doc": "s2-league4-game2_35",
+    "gold": "temporal",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 874,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 875,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 876,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 877,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 878,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 879,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 880,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 881,
+    "doc": "s2-league4-game2_35",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 882,
+    "doc": "s2-league4-game2_35",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 883,
+    "doc": "s2-league4-game2_35",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 884,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 885,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 886,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 887,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 888,
+    "doc": "s2-league4-game2_35",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 889,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 890,
+    "doc": "s2-league4-game2_35",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 891,
+    "doc": "s2-league4-game2_35",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 892,
+    "doc": "s2-league4-game2_35",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 893,
+    "doc": "s2-league4-game2_35",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 894,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 895,
+    "doc": "s2-league4-game2_35",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 896,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 897,
+    "doc": "s2-league4-game2_35",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 898,
+    "doc": "s2-league4-game2_35",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 899,
+    "doc": "s2-league4-game2_35",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 900,
+    "doc": "s2-league4-game2_35",
+    "gold": "comment",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 901,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 902,
+    "doc": "s2-league4-game2_35",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 903,
+    "doc": "s2-league4-game2_36",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 904,
+    "doc": "s2-league4-game2_36",
+    "gold": "explanation",
+    "predicted": "explanation",
+    "local": "explanation"
+  },
+  {
+    "i": 905,
+    "doc": "s2-league4-game2_36",
+    "gold": "conjunction",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 906,
+    "doc": "s2-league4-game2_36",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 907,
+    "doc": "s2-league4-game2_36",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 908,
+    "doc": "s2-league4-game2_36",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 909,
+    "doc": "s2-league4-game2_36",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "comment"
+  },
+  {
+    "i": 910,
+    "doc": "s2-league4-game2_37",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 911,
+    "doc": "s2-league4-game2_37",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 912,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 913,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 914,
+    "doc": "s2-league4-game2_38",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 915,
+    "doc": "s2-league4-game2_38",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 916,
+    "doc": "s2-league4-game2_38",
+    "gold": "causal",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 917,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 918,
+    "doc": "s2-league4-game2_38",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 919,
+    "doc": "s2-league4-game2_38",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "conjunction"
+  },
+  {
+    "i": 920,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 921,
+    "doc": "s2-league4-game2_38",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "conjunction"
+  },
+  {
+    "i": 922,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 923,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 924,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 925,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 926,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 927,
+    "doc": "s2-league4-game2_38",
+    "gold": "contrast",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 928,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 929,
+    "doc": "s2-league4-game2_38",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 930,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 931,
+    "doc": "s2-league4-game2_38",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 932,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 933,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 934,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 935,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 936,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 937,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 938,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 939,
+    "doc": "s2-league4-game2_38",
+    "gold": "contrast",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 940,
+    "doc": "s2-league4-game2_38",
+    "gold": "explanation",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 941,
+    "doc": "s2-league4-game2_38",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 942,
+    "doc": "s2-league4-game2_38",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 943,
+    "doc": "s2-league4-game2_38",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 944,
+    "doc": "s2-league4-game2_38",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 945,
+    "doc": "s2-league4-game2_38",
+    "gold": "contrast",
+    "predicted": "alternation",
+    "local": "contrast"
+  },
+  {
+    "i": 946,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 947,
+    "doc": "s2-league4-game2_38",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 948,
+    "doc": "s2-league4-game2_39",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 949,
+    "doc": "s2-league4-game2_39",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 950,
+    "doc": "s2-league4-game2_39",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 951,
+    "doc": "s2-league4-game2_40",
+    "gold": "conjunction",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 952,
+    "doc": "s2-league4-game2_40",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 953,
+    "doc": "s2-league4-game2_40",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "causal"
+  },
+  {
+    "i": 954,
+    "doc": "s2-league4-game2_40",
+    "gold": "elaboration",
+    "predicted": "explanation",
+    "local": "comment"
+  },
+  {
+    "i": 955,
+    "doc": "s2-league4-game2_41",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 956,
+    "doc": "s2-league4-game2_41",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 957,
+    "doc": "s2-league4-game2_41",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 958,
+    "doc": "s2-league4-game2_41",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 959,
+    "doc": "s2-league4-game2_42",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 960,
+    "doc": "s2-league4-game2_42",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 961,
+    "doc": "s2-league4-game2_42",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 962,
+    "doc": "s2-league4-game2_42",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 963,
+    "doc": "s2-league4-game2_42",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 964,
+    "doc": "s2-league4-game2_42",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 965,
+    "doc": "s2-league4-game2_42",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 966,
+    "doc": "s2-league4-game2_42",
+    "gold": "alternation",
+    "predicted": "elaboration",
+    "local": "conjunction"
+  },
+  {
+    "i": 967,
+    "doc": "s2-league4-game2_42",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 968,
+    "doc": "s2-league4-game2_42",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 969,
+    "doc": "s2-league4-game2_42",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 970,
+    "doc": "s2-league4-game2_43",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 971,
+    "doc": "s2-league4-game2_43",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 972,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 973,
+    "doc": "s2-league4-game2_43",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 974,
+    "doc": "s2-league4-game2_43",
+    "gold": "explanation",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 975,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 976,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 977,
+    "doc": "s2-league4-game2_43",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "query"
+  },
+  {
+    "i": 978,
+    "doc": "s2-league4-game2_43",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 979,
+    "doc": "s2-league4-game2_43",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 980,
+    "doc": "s2-league4-game2_43",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 981,
+    "doc": "s2-league4-game2_43",
+    "gold": "contrast",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 982,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 983,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 984,
+    "doc": "s2-league4-game2_43",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 985,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 986,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 987,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 988,
+    "doc": "s2-league4-game2_43",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 989,
+    "doc": "s2-league4-game2_44",
+    "gold": "elaboration",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 990,
+    "doc": "s2-league4-game2_44",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 991,
+    "doc": "s2-league4-game2_44",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 992,
+    "doc": "s2-league4-game2_44",
+    "gold": "query",
+    "predicted": "query",
+    "local": "comment"
+  },
+  {
+    "i": 993,
+    "doc": "s2-league4-game2_44",
+    "gold": "conjunction",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 994,
+    "doc": "s2-league4-game2_44",
+    "gold": "elaboration",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 995,
+    "doc": "s2-league4-game2_44",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 996,
+    "doc": "s2-league4-game2_44",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 997,
+    "doc": "s2-league4-game2_44",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 998,
+    "doc": "s2-league4-game2_44",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 999,
+    "doc": "s2-league4-game2_44",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1000,
+    "doc": "s2-league4-game2_44",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1001,
+    "doc": "s2-league4-game2_44",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1002,
+    "doc": "s2-league4-game2_44",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1003,
+    "doc": "s2-league4-game2_44",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1004,
+    "doc": "s2-league4-game2_44",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1005,
+    "doc": "s2-league4-game2_44",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "contrast"
+  },
+  {
+    "i": 1006,
+    "doc": "s2-league4-game2_44",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1007,
+    "doc": "s2-league4-game2_44",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1008,
+    "doc": "s2-league4-game2_44",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1009,
+    "doc": "s2-league4-game2_45",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1010,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1011,
+    "doc": "s2-league4-game2_45",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1012,
+    "doc": "s2-league4-game2_45",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1013,
+    "doc": "s2-league4-game2_45",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1014,
+    "doc": "s2-league4-game2_45",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1015,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1016,
+    "doc": "s2-league4-game2_45",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1017,
+    "doc": "s2-league4-game2_45",
+    "gold": "contrast",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1018,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1019,
+    "doc": "s2-league4-game2_45",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1020,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1021,
+    "doc": "s2-league4-game2_45",
+    "gold": "alternation",
+    "predicted": "alternation",
+    "local": "alternation"
+  },
+  {
+    "i": 1022,
+    "doc": "s2-league4-game2_45",
+    "gold": "elaboration",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1023,
+    "doc": "s2-league4-game2_45",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1024,
+    "doc": "s2-league4-game2_45",
+    "gold": "contrast",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 1025,
+    "doc": "s2-league4-game2_45",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 1026,
+    "doc": "s2-league4-game2_45",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 1027,
+    "doc": "s2-league4-game2_45",
+    "gold": "elaboration",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1028,
+    "doc": "s2-league4-game2_45",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1029,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1030,
+    "doc": "s2-league4-game2_45",
+    "gold": "causal",
+    "predicted": "causal",
+    "local": "causal"
+  },
+  {
+    "i": 1031,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1032,
+    "doc": "s2-league4-game2_45",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1033,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1034,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1035,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "causal"
+  },
+  {
+    "i": 1036,
+    "doc": "s2-league4-game2_45",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1037,
+    "doc": "s2-league4-game2_45",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1038,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1039,
+    "doc": "s2-league4-game2_45",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1040,
+    "doc": "s2-league4-game2_45",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1041,
+    "doc": "s2-league4-game2_45",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1042,
+    "doc": "s2-league4-game2_45",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1043,
+    "doc": "s2-league4-game2_45",
+    "gold": "contrast",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1044,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1045,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1046,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1047,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1048,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1049,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1050,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1051,
+    "doc": "s2-leagueM-game4_1",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1052,
+    "doc": "s2-leagueM-game4_2",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1053,
+    "doc": "s2-leagueM-game4_2",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1054,
+    "doc": "s2-leagueM-game4_2",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1055,
+    "doc": "s2-leagueM-game4_2",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1056,
+    "doc": "s2-leagueM-game4_2",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1057,
+    "doc": "s2-leagueM-game4_2",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1058,
+    "doc": "s2-leagueM-game4_3",
+    "gold": "comment",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1059,
+    "doc": "s2-leagueM-game4_3",
+    "gold": "explanation",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 1060,
+    "doc": "s2-leagueM-game4_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1061,
+    "doc": "s2-leagueM-game4_4",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1062,
+    "doc": "s2-leagueM-game4_5",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1063,
+    "doc": "s2-leagueM-game4_5",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1064,
+    "doc": "s2-leagueM-game4_6",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1065,
+    "doc": "s2-leagueM-game4_7",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1066,
+    "doc": "s2-leagueM-game4_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1067,
+    "doc": "s2-leagueM-game4_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1068,
+    "doc": "s2-leagueM-game4_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1069,
+    "doc": "s2-leagueM-game4_7",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1070,
+    "doc": "s2-leagueM-game4_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1071,
+    "doc": "s2-leagueM-game4_8",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1072,
+    "doc": "s2-leagueM-game4_8",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1073,
+    "doc": "s2-leagueM-game4_10",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1074,
+    "doc": "s2-leagueM-game4_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1075,
+    "doc": "s2-leagueM-game4_10",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1076,
+    "doc": "s2-leagueM-game4_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1077,
+    "doc": "s2-leagueM-game4_10",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1078,
+    "doc": "s2-leagueM-game4_11",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "query"
+  },
+  {
+    "i": 1079,
+    "doc": "s2-leagueM-game4_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1080,
+    "doc": "s2-leagueM-game4_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1081,
+    "doc": "s2-leagueM-game4_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1082,
+    "doc": "s2-leagueM-game4_11",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1083,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1084,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1085,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1086,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1087,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 1088,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1089,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1090,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1091,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1092,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "comment",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1093,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1094,
+    "doc": "s2-leagueM-game4_12",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1095,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "explanation",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1096,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1097,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1098,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "contrast",
+    "predicted": "contrast",
+    "local": "contrast"
+  },
+  {
+    "i": 1099,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1100,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1101,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "elaboration"
+  },
+  {
+    "i": 1102,
+    "doc": "s2-leagueM-game4_13",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1103,
+    "doc": "s2-leagueM-game4_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1104,
+    "doc": "s2-leagueM-game4_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1105,
+    "doc": "s2-leagueM-game4_14",
+    "gold": "condition",
+    "predicted": "condition",
+    "local": "condition"
+  },
+  {
+    "i": 1106,
+    "doc": "s2-leagueM-game4_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1107,
+    "doc": "s2-leagueM-game4_14",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1108,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "comment",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1109,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "conjunction",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1110,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1111,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1112,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1113,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "comment",
+    "local": "comment"
+  },
+  {
+    "i": 1114,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1115,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1116,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1117,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1118,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1119,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1120,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "elaboration",
+    "predicted": "elaboration",
+    "local": "elaboration"
+  },
+  {
+    "i": 1121,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1122,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1123,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  },
+  {
+    "i": 1124,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1125,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "conjunction",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1126,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "conjunction",
+    "local": "conjunction"
+  },
+  {
+    "i": 1127,
+    "doc": "s2-leagueM-game4_15",
+    "gold": "query",
+    "predicted": "query",
+    "local": "query"
+  }
+]

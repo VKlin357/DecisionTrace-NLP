@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.venv/
+cache/
+report/*.log
+report/*.aux
+report/*.blg
+report/*.bbl
+report/*.out
+cache-run.*/
+
+# Keep filled review forms and private notes outside the public repository.
+*.xlsx
+!docs/DecisionTrace-32.xlsx
+*.zip
