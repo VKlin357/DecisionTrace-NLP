@@ -6,8 +6,6 @@ import json
 import re
 from pathlib import Path
 
-import numpy as np
-
 
 def require(ok, message):
     if not ok:
@@ -28,6 +26,7 @@ def load_rows(split, repo, cache):
 
 
 def load_models(repo, labels, size):
+    import numpy as np
     out = repo / "results/extension"
     probabilities = {}
     for mode in ("full", "pair"):
@@ -45,6 +44,7 @@ def load_models(repo, labels, size):
 
 
 def summarize(g, p, keys):
+    import numpy as np
     # One common draw for both models. Ratios use the total number of rows
     # in the sampled clusters, so the estimate targets relation accuracy.
     # Keep corpus order so the document bootstrap uses the published draws.
@@ -80,6 +80,7 @@ def kind(row):
 
 
 def analyze(repo, cache):
+    import numpy as np
     train, dev, test = [load_rows(s, repo, cache) for s in ("train", "dev", "test")]
     labels = sorted({row["label"] for row in train})
     y = np.array([r["label"] for r in test])

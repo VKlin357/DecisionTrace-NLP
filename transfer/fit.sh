@@ -5,6 +5,10 @@ export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false HF_
 export HF_HUB_DOWNLOAD_TIMEOUT=180 HF_HUB_ETAG_TIMEOUT=60
 workers=${WORKERS:-1}
 [[ "$workers" =~ ^[1-4]$ ]] || exit 2
+if [[ -d results/transfer/raw || -f results/transfer/summary.json ]]; then
+    echo "Archived outputs found. See docs/REPRODUCE.md, section 6." >&2
+    exit 2
+fi
 if [[ -d results/transfer && "${1:-}" != --resume ]]; then
     echo "Use a fresh output directory or --resume on your own partial run." >&2
     exit 2

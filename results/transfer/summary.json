@@ -1,0 +1,2232 @@
+{
+  "sts": {
+    "sizes": {
+      "train": [
+        135,
+        2446
+      ],
+      "dev": [
+        7,
+        284
+      ],
+      "test": [
+        8,
+        328
+      ]
+    },
+    "runs": {
+      "sts_0_17_full": {
+        "selected": 4,
+        "peak_bytes": 4999025664,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125295953,
+        "seconds": 31.0,
+        "dev_correct": 134,
+        "dev_n": 284,
+        "correct": 160,
+        "n": 328,
+        "accuracy": 48.78049,
+        "macro_f1": 30.51913
+      },
+      "sts_0_31_full": {
+        "selected": 2,
+        "peak_bytes": 4975049728,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125295953,
+        "seconds": 31.01,
+        "dev_correct": 140,
+        "dev_n": 284,
+        "correct": 158,
+        "n": 328,
+        "accuracy": 48.17073,
+        "macro_f1": 27.93397
+      },
+      "sts_0_17_pair": {
+        "selected": 2,
+        "peak_bytes": 4996777472,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125109329,
+        "seconds": 30.49,
+        "dev_correct": 138,
+        "dev_n": 284,
+        "correct": 153,
+        "n": 328,
+        "accuracy": 46.64634,
+        "macro_f1": 25.31307
+      },
+      "sts_0_31_pair": {
+        "selected": 2,
+        "peak_bytes": 4977088512,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125109329,
+        "seconds": 22.65,
+        "dev_correct": 140,
+        "dev_n": 284,
+        "correct": 159,
+        "n": 328,
+        "accuracy": 48.47561,
+        "macro_f1": 25.83605
+      }
+    },
+    "scores": {
+      "full_17": {
+        "correct": 160,
+        "n": 328,
+        "accuracy": 48.78049,
+        "macro_f1": 30.51913,
+        "pred_sha256": "badef774b25c379e013e2303279aa558cf588dde798b90572eb163936e2c112d"
+      },
+      "full_31": {
+        "correct": 158,
+        "n": 328,
+        "accuracy": 48.17073,
+        "macro_f1": 27.93397,
+        "pred_sha256": "a94103e395b1cf601cbbd6a19080b6996e279e28814b56639e96effc5edda3d8"
+      },
+      "full": {
+        "correct": 158,
+        "n": 328,
+        "accuracy": 48.17073,
+        "macro_f1": 28.91324,
+        "pred_sha256": "c3551a27ac3cb83c845bb5e8a5bcf8da362563d240d4eb57732945bad0dd117d",
+        "official_accuracy": 48.17073
+      },
+      "pair_17": {
+        "correct": 153,
+        "n": 328,
+        "accuracy": 46.64634,
+        "macro_f1": 25.31307,
+        "pred_sha256": "13747bad9cf3111c57d469051d96eede2ac7a9d2ae60962398d8bb52647373b9"
+      },
+      "pair_31": {
+        "correct": 159,
+        "n": 328,
+        "accuracy": 48.47561,
+        "macro_f1": 25.83605,
+        "pred_sha256": "702515ad6a392be6f0bb9d3987894538c957ce4473af269f66d42c186b55e74f"
+      },
+      "pair": {
+        "correct": 155,
+        "n": 328,
+        "accuracy": 47.2561,
+        "macro_f1": 24.8006,
+        "pred_sha256": "45c97759d79a5810c5f1e7b7a361159b137da9b2a126c06ebc30b614de09ffff",
+        "official_accuracy": 47.2561
+      }
+    },
+    "contrasts": {
+      "pair": {
+        "doc": {
+          "rows": 328,
+          "groups": 8,
+          "graph": 158,
+          "pair": 155,
+          "fixed": 19,
+          "broken": 16,
+          "gain_pp": 0.9146,
+          "ci95_pp": [
+            -1.3928,
+            3.4483
+          ],
+          "wins": 4,
+          "draws": 2,
+          "losses": 2,
+          "equal_group_gain_pp": 1.3717,
+          "leave_one_out_pp": [
+            0.3311,
+            1.7794
+          ]
+        }
+      },
+      "pair_17": {
+        "doc": {
+          "rows": 328,
+          "groups": 8,
+          "graph": 160,
+          "pair": 153,
+          "fixed": 25,
+          "broken": 18,
+          "gain_pp": 2.1341,
+          "ci95_pp": [
+            0.0,
+            4.1825
+          ],
+          "wins": 6,
+          "draws": 0,
+          "losses": 2,
+          "equal_group_gain_pp": 2.2067,
+          "leave_one_out_pp": [
+            1.6447,
+            2.6936
+          ]
+        }
+      },
+      "pair_31": {
+        "doc": {
+          "rows": 328,
+          "groups": 8,
+          "graph": 158,
+          "pair": 159,
+          "fixed": 13,
+          "broken": 14,
+          "gain_pp": -0.3049,
+          "ci95_pp": [
+            -2.0202,
+            1.6287
+          ],
+          "wins": 2,
+          "draws": 2,
+          "losses": 4,
+          "equal_group_gain_pp": -0.4797,
+          "leave_one_out_pp": [
+            -1.0791,
+            0.0
+          ]
+        }
+      }
+    },
+    "folds": {
+      "0": {
+        "full": {
+          "correct": 158,
+          "n": 328,
+          "accuracy": 48.17073,
+          "macro_f1": 28.91324
+        },
+        "pair": {
+          "correct": 155,
+          "n": 328,
+          "accuracy": 47.2561,
+          "macro_f1": 24.8006
+        }
+      }
+    },
+    "class_counts": {
+      "alternation": {
+        "n": 2,
+        "full": 0,
+        "pair": 0
+      },
+      "attribution": {
+        "n": 2,
+        "full": 1,
+        "pair": 1
+      },
+      "causal": {
+        "n": 21,
+        "full": 6,
+        "pair": 3
+      },
+      "comment": {
+        "n": 10,
+        "full": 0,
+        "pair": 0
+      },
+      "concession": {
+        "n": 29,
+        "full": 22,
+        "pair": 22
+      },
+      "condition": {
+        "n": 8,
+        "full": 5,
+        "pair": 5
+      },
+      "conjunction": {
+        "n": 24,
+        "full": 8,
+        "pair": 5
+      },
+      "contrast": {
+        "n": 29,
+        "full": 10,
+        "pair": 8
+      },
+      "elaboration": {
+        "n": 102,
+        "full": 83,
+        "pair": 95
+      },
+      "explanation": {
+        "n": 25,
+        "full": 2,
+        "pair": 0
+      },
+      "frame": {
+        "n": 34,
+        "full": 13,
+        "pair": 12
+      },
+      "mode": {
+        "n": 3,
+        "full": 0,
+        "pair": 0
+      },
+      "organization": {
+        "n": 15,
+        "full": 5,
+        "pair": 3
+      },
+      "purpose": {
+        "n": 5,
+        "full": 0,
+        "pair": 0
+      },
+      "query": {
+        "n": 6,
+        "full": 2,
+        "pair": 1
+      },
+      "reformulation": {
+        "n": 1,
+        "full": 0,
+        "pair": 0
+      },
+      "temporal": {
+        "n": 12,
+        "full": 1,
+        "pair": 0
+      }
+    },
+    "groups": [
+      {
+        "id": 1,
+        "n": 29,
+        "full": 17,
+        "pair": 17
+      },
+      {
+        "id": 2,
+        "n": 24,
+        "full": 10,
+        "pair": 9
+      },
+      {
+        "id": 3,
+        "n": 31,
+        "full": 14,
+        "pair": 15
+      },
+      {
+        "id": 4,
+        "n": 84,
+        "full": 40,
+        "pair": 39
+      },
+      {
+        "id": 5,
+        "n": 26,
+        "full": 17,
+        "pair": 15
+      },
+      {
+        "id": 6,
+        "n": 47,
+        "full": 15,
+        "pair": 17
+      },
+      {
+        "id": 7,
+        "n": 50,
+        "full": 23,
+        "pair": 23
+      },
+      {
+        "id": 8,
+        "n": 37,
+        "full": 22,
+        "pair": 20
+      }
+    ],
+    "confusions": [
+      [
+        "explanation",
+        "elaboration",
+        16
+      ],
+      [
+        "conjunction",
+        "elaboration",
+        11
+      ],
+      [
+        "causal",
+        "elaboration",
+        9
+      ],
+      [
+        "elaboration",
+        "conjunction",
+        9
+      ],
+      [
+        "frame",
+        "elaboration",
+        7
+      ],
+      [
+        "comment",
+        "elaboration",
+        6
+      ],
+      [
+        "temporal",
+        "elaboration",
+        5
+      ],
+      [
+        "frame",
+        "contrast",
+        5
+      ]
+    ]
+  },
+  "rrt": {
+    "sizes": {
+      "train": [
+        188,
+        20014
+      ],
+      "dev": [
+        19,
+        2266
+      ],
+      "test": [
+        27,
+        2815
+      ]
+    },
+    "runs": {
+      "rrt_0_17_full": {
+        "selected": 3,
+        "peak_bytes": 19529172480,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 278693583,
+        "seconds": 146.87,
+        "dev_correct": 1566,
+        "dev_n": 2266,
+        "correct": 1954,
+        "n": 2815,
+        "accuracy": 69.41385,
+        "macro_f1": 59.05514
+      },
+      "rrt_0_31_full": {
+        "selected": 4,
+        "peak_bytes": 19555152384,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 278693583,
+        "seconds": 138.99,
+        "dev_correct": 1584,
+        "dev_n": 2266,
+        "correct": 1966,
+        "n": 2815,
+        "accuracy": 69.84014,
+        "macro_f1": 59.97904
+      },
+      "rrt_0_17_pair": {
+        "selected": 5,
+        "peak_bytes": 19524316160,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 278506959,
+        "seconds": 143.37,
+        "dev_correct": 1513,
+        "dev_n": 2266,
+        "correct": 1892,
+        "n": 2815,
+        "accuracy": 67.21137,
+        "macro_f1": 59.13362
+      },
+      "rrt_0_31_pair": {
+        "selected": 5,
+        "peak_bytes": 19552905728,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 278506959,
+        "seconds": 142.59,
+        "dev_correct": 1504,
+        "dev_n": 2266,
+        "correct": 1907,
+        "n": 2815,
+        "accuracy": 67.74423,
+        "macro_f1": 60.25807
+      }
+    },
+    "scores": {
+      "full_17": {
+        "correct": 1954,
+        "n": 2815,
+        "accuracy": 69.41385,
+        "macro_f1": 59.05514,
+        "pred_sha256": "8c36a4e9ef269f0d22bd8ed53d09e80f5f40a74dbfbc0838d1231a7b303a1996"
+      },
+      "full_31": {
+        "correct": 1966,
+        "n": 2815,
+        "accuracy": 69.84014,
+        "macro_f1": 59.97904,
+        "pred_sha256": "b0bdac7591d307ad96a937e3f364032e658448915f79eab4db91cd5b1b7a4f05"
+      },
+      "full": {
+        "correct": 1977,
+        "n": 2815,
+        "accuracy": 70.23091,
+        "macro_f1": 59.95521,
+        "pred_sha256": "2caeae8cc4e2c2e85403b9760d9b661c8b41e899d777cb9b6763e3c3c6b4c5f4",
+        "official_accuracy": 70.23091
+      },
+      "pair_17": {
+        "correct": 1892,
+        "n": 2815,
+        "accuracy": 67.21137,
+        "macro_f1": 59.13362,
+        "pred_sha256": "c34be15977df5122ba03d31635b6dfaea267e2a0e94ff4662974b408a92a7371"
+      },
+      "pair_31": {
+        "correct": 1907,
+        "n": 2815,
+        "accuracy": 67.74423,
+        "macro_f1": 60.25807,
+        "pred_sha256": "a32d928d9868d233044738883267f3f6f5b8df5c037c7d0da149cca9798e466a"
+      },
+      "pair": {
+        "correct": 1912,
+        "n": 2815,
+        "accuracy": 67.92185,
+        "macro_f1": 59.64329,
+        "pred_sha256": "fc8b6d650997cd19758c460d6f2e87851b3c8284153e9fa3779dd00aed860f22",
+        "official_accuracy": 67.92185
+      }
+    },
+    "contrasts": {
+      "pair": {
+        "doc": {
+          "rows": 2815,
+          "groups": 27,
+          "graph": 1977,
+          "pair": 1912,
+          "fixed": 178,
+          "broken": 113,
+          "gain_pp": 2.3091,
+          "ci95_pp": [
+            1.4203,
+            3.1936
+          ],
+          "wins": 23,
+          "draws": 1,
+          "losses": 3,
+          "equal_group_gain_pp": 2.4954,
+          "leave_one_out_pp": [
+            2.0933,
+            2.5316
+          ]
+        }
+      },
+      "pair_17": {
+        "doc": {
+          "rows": 2815,
+          "groups": 27,
+          "graph": 1954,
+          "pair": 1892,
+          "fixed": 215,
+          "broken": 153,
+          "gain_pp": 2.2025,
+          "ci95_pp": [
+            0.7626,
+            3.6256
+          ],
+          "wins": 18,
+          "draws": 4,
+          "losses": 5,
+          "equal_group_gain_pp": 2.768,
+          "leave_one_out_pp": [
+            1.8362,
+            2.6662
+          ]
+        }
+      },
+      "pair_31": {
+        "doc": {
+          "rows": 2815,
+          "groups": 27,
+          "graph": 1966,
+          "pair": 1907,
+          "fixed": 176,
+          "broken": 117,
+          "gain_pp": 2.0959,
+          "ci95_pp": [
+            1.1299,
+            2.9357
+          ],
+          "wins": 18,
+          "draws": 4,
+          "losses": 5,
+          "equal_group_gain_pp": 2.2546,
+          "leave_one_out_pp": [
+            1.876,
+            2.2946
+          ]
+        }
+      }
+    },
+    "folds": {
+      "0": {
+        "full": {
+          "correct": 1977,
+          "n": 2815,
+          "accuracy": 70.23091,
+          "macro_f1": 59.95521
+        },
+        "pair": {
+          "correct": 1912,
+          "n": 2815,
+          "accuracy": 67.92185,
+          "macro_f1": 59.64329
+        }
+      }
+    },
+    "class_counts": {
+      "attribution": {
+        "n": 275,
+        "full": 270,
+        "pair": 269
+      },
+      "causal": {
+        "n": 156,
+        "full": 106,
+        "pair": 101
+      },
+      "comment": {
+        "n": 157,
+        "full": 79,
+        "pair": 80
+      },
+      "concession": {
+        "n": 70,
+        "full": 37,
+        "pair": 37
+      },
+      "condition": {
+        "n": 165,
+        "full": 133,
+        "pair": 133
+      },
+      "conjunction": {
+        "n": 682,
+        "full": 530,
+        "pair": 468
+      },
+      "contrast": {
+        "n": 188,
+        "full": 123,
+        "pair": 132
+      },
+      "elaboration": {
+        "n": 601,
+        "full": 429,
+        "pair": 399
+      },
+      "explanation": {
+        "n": 57,
+        "full": 0,
+        "pair": 3
+      },
+      "frame": {
+        "n": 48,
+        "full": 1,
+        "pair": 4
+      },
+      "organization": {
+        "n": 116,
+        "full": 84,
+        "pair": 81
+      },
+      "purpose": {
+        "n": 92,
+        "full": 78,
+        "pair": 76
+      },
+      "query": {
+        "n": 45,
+        "full": 21,
+        "pair": 18
+      },
+      "reformulation": {
+        "n": 22,
+        "full": 17,
+        "pair": 18
+      },
+      "temporal": {
+        "n": 141,
+        "full": 69,
+        "pair": 93
+      }
+    },
+    "groups": [
+      {
+        "id": 1,
+        "n": 88,
+        "full": 67,
+        "pair": 64
+      },
+      {
+        "id": 2,
+        "n": 84,
+        "full": 61,
+        "pair": 59
+      },
+      {
+        "id": 3,
+        "n": 152,
+        "full": 94,
+        "pair": 94
+      },
+      {
+        "id": 4,
+        "n": 113,
+        "full": 73,
+        "pair": 70
+      },
+      {
+        "id": 5,
+        "n": 87,
+        "full": 66,
+        "pair": 65
+      },
+      {
+        "id": 6,
+        "n": 90,
+        "full": 61,
+        "pair": 63
+      },
+      {
+        "id": 7,
+        "n": 39,
+        "full": 27,
+        "pair": 25
+      },
+      {
+        "id": 8,
+        "n": 123,
+        "full": 76,
+        "pair": 74
+      },
+      {
+        "id": 9,
+        "n": 363,
+        "full": 257,
+        "pair": 247
+      },
+      {
+        "id": 10,
+        "n": 100,
+        "full": 68,
+        "pair": 66
+      },
+      {
+        "id": 11,
+        "n": 55,
+        "full": 40,
+        "pair": 38
+      },
+      {
+        "id": 12,
+        "n": 224,
+        "full": 152,
+        "pair": 150
+      },
+      {
+        "id": 13,
+        "n": 52,
+        "full": 32,
+        "pair": 31
+      },
+      {
+        "id": 14,
+        "n": 23,
+        "full": 20,
+        "pair": 22
+      },
+      {
+        "id": 15,
+        "n": 60,
+        "full": 42,
+        "pair": 37
+      },
+      {
+        "id": 16,
+        "n": 92,
+        "full": 72,
+        "pair": 64
+      },
+      {
+        "id": 17,
+        "n": 129,
+        "full": 88,
+        "pair": 91
+      },
+      {
+        "id": 18,
+        "n": 34,
+        "full": 25,
+        "pair": 23
+      },
+      {
+        "id": 19,
+        "n": 28,
+        "full": 22,
+        "pair": 21
+      },
+      {
+        "id": 20,
+        "n": 69,
+        "full": 50,
+        "pair": 46
+      },
+      {
+        "id": 21,
+        "n": 98,
+        "full": 62,
+        "pair": 59
+      },
+      {
+        "id": 22,
+        "n": 24,
+        "full": 14,
+        "pair": 13
+      },
+      {
+        "id": 23,
+        "n": 49,
+        "full": 35,
+        "pair": 34
+      },
+      {
+        "id": 24,
+        "n": 206,
+        "full": 156,
+        "pair": 150
+      },
+      {
+        "id": 25,
+        "n": 226,
+        "full": 168,
+        "pair": 161
+      },
+      {
+        "id": 26,
+        "n": 160,
+        "full": 114,
+        "pair": 112
+      },
+      {
+        "id": 27,
+        "n": 47,
+        "full": 35,
+        "pair": 33
+      }
+    ],
+    "confusions": [
+      [
+        "elaboration",
+        "conjunction",
+        98
+      ],
+      [
+        "conjunction",
+        "elaboration",
+        95
+      ],
+      [
+        "temporal",
+        "conjunction",
+        64
+      ],
+      [
+        "comment",
+        "elaboration",
+        46
+      ],
+      [
+        "contrast",
+        "conjunction",
+        36
+      ],
+      [
+        "frame",
+        "elaboration",
+        31
+      ],
+      [
+        "explanation",
+        "elaboration",
+        24
+      ],
+      [
+        "comment",
+        "conjunction",
+        21
+      ]
+    ]
+  },
+  "msdc": {
+    "sizes": {
+      "train": [
+        307,
+        19598
+      ],
+      "dev": [
+        32,
+        2232
+      ],
+      "test": [
+        101,
+        6018
+      ]
+    },
+    "runs": {
+      "msdc_0_17_full": {
+        "selected": 3,
+        "peak_bytes": 9169157120,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 135.92,
+        "dev_correct": 1930,
+        "dev_n": 2128,
+        "correct": 1057,
+        "n": 1183,
+        "accuracy": 89.34911,
+        "macro_f1": 67.62819
+      },
+      "msdc_1_17_full": {
+        "selected": 5,
+        "peak_bytes": 9131465216,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 113.95,
+        "dev_correct": 1556,
+        "dev_n": 1700,
+        "correct": 1527,
+        "n": 1685,
+        "accuracy": 90.62315,
+        "macro_f1": 73.24491
+      },
+      "msdc_2_17_full": {
+        "selected": 3,
+        "peak_bytes": 9176166912,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 129.9,
+        "dev_correct": 1307,
+        "dev_n": 1424,
+        "correct": 1050,
+        "n": 1164,
+        "accuracy": 90.20619,
+        "macro_f1": 68.39933
+      },
+      "msdc_3_17_full": {
+        "selected": 4,
+        "peak_bytes": 8923404800,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 123.53,
+        "dev_correct": 1573,
+        "dev_n": 1737,
+        "correct": 1025,
+        "n": 1152,
+        "accuracy": 88.97569,
+        "macro_f1": 67.77946
+      },
+      "msdc_4_17_full": {
+        "selected": 4,
+        "peak_bytes": 9149097984,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 127.82,
+        "dev_correct": 2020,
+        "dev_n": 2232,
+        "correct": 740,
+        "n": 834,
+        "accuracy": 88.72902,
+        "macro_f1": 72.54794
+      },
+      "msdc_0_31_full": {
+        "selected": 5,
+        "peak_bytes": 9173555712,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 138.1,
+        "dev_correct": 1935,
+        "dev_n": 2128,
+        "correct": 1059,
+        "n": 1183,
+        "accuracy": 89.51817,
+        "macro_f1": 73.53008
+      },
+      "msdc_1_31_full": {
+        "selected": 3,
+        "peak_bytes": 9164852224,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 111.81,
+        "dev_correct": 1540,
+        "dev_n": 1700,
+        "correct": 1515,
+        "n": 1685,
+        "accuracy": 89.91098,
+        "macro_f1": 72.50986
+      },
+      "msdc_2_31_full": {
+        "selected": 4,
+        "peak_bytes": 9135403520,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 126.82,
+        "dev_correct": 1310,
+        "dev_n": 1424,
+        "correct": 1051,
+        "n": 1164,
+        "accuracy": 90.2921,
+        "macro_f1": 68.6465
+      },
+      "msdc_3_31_full": {
+        "selected": 3,
+        "peak_bytes": 8905933824,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 120.35,
+        "dev_correct": 1579,
+        "dev_n": 1737,
+        "correct": 1027,
+        "n": 1152,
+        "accuracy": 89.14931,
+        "macro_f1": 67.89778
+      },
+      "msdc_4_31_full": {
+        "selected": 5,
+        "peak_bytes": 9149286400,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 122.96,
+        "dev_correct": 2017,
+        "dev_n": 2232,
+        "correct": 741,
+        "n": 834,
+        "accuracy": 88.84892,
+        "macro_f1": 72.73105
+      },
+      "msdc_0_17_pair": {
+        "selected": 5,
+        "peak_bytes": 9166909440,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 134.66,
+        "dev_correct": 1887,
+        "dev_n": 2128,
+        "correct": 1044,
+        "n": 1183,
+        "accuracy": 88.25021,
+        "macro_f1": 74.37353
+      },
+      "msdc_1_17_pair": {
+        "selected": 3,
+        "peak_bytes": 9132658176,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 112.75,
+        "dev_correct": 1509,
+        "dev_n": 1700,
+        "correct": 1489,
+        "n": 1685,
+        "accuracy": 88.36795,
+        "macro_f1": 71.86583
+      },
+      "msdc_2_17_pair": {
+        "selected": 3,
+        "peak_bytes": 9171855360,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 126.31,
+        "dev_correct": 1268,
+        "dev_n": 1424,
+        "correct": 1037,
+        "n": 1164,
+        "accuracy": 89.08935,
+        "macro_f1": 67.1347
+      },
+      "msdc_3_17_pair": {
+        "selected": 4,
+        "peak_bytes": 8922466304,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 122.05,
+        "dev_correct": 1544,
+        "dev_n": 1737,
+        "correct": 1005,
+        "n": 1152,
+        "accuracy": 87.23958,
+        "macro_f1": 65.83461
+      },
+      "msdc_4_17_pair": {
+        "selected": 5,
+        "peak_bytes": 9127401984,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 126.36,
+        "dev_correct": 1980,
+        "dev_n": 2232,
+        "correct": 720,
+        "n": 834,
+        "accuracy": 86.33094,
+        "macro_f1": 63.8017
+      },
+      "msdc_0_31_pair": {
+        "selected": 5,
+        "peak_bytes": 9170914304,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 131.04,
+        "dev_correct": 1891,
+        "dev_n": 2128,
+        "correct": 1040,
+        "n": 1183,
+        "accuracy": 87.91209,
+        "macro_f1": 73.37671
+      },
+      "msdc_1_31_pair": {
+        "selected": 2,
+        "peak_bytes": 9159377408,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 118.38,
+        "dev_correct": 1516,
+        "dev_n": 1700,
+        "correct": 1478,
+        "n": 1685,
+        "accuracy": 87.71513,
+        "macro_f1": 64.9391
+      },
+      "msdc_2_31_pair": {
+        "selected": 5,
+        "peak_bytes": 9133155328,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 127.57,
+        "dev_correct": 1267,
+        "dev_n": 1424,
+        "correct": 1028,
+        "n": 1164,
+        "accuracy": 88.31615,
+        "macro_f1": 67.01424
+      },
+      "msdc_3_31_pair": {
+        "selected": 3,
+        "peak_bytes": 8903687168,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 118.68,
+        "dev_correct": 1544,
+        "dev_n": 1737,
+        "correct": 1003,
+        "n": 1152,
+        "accuracy": 87.06597,
+        "macro_f1": 65.90778
+      },
+      "msdc_4_31_pair": {
+        "selected": 5,
+        "peak_bytes": 9151789056,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125107978,
+        "seconds": 71.86,
+        "dev_correct": 1984,
+        "dev_n": 2232,
+        "correct": 722,
+        "n": 834,
+        "accuracy": 86.57074,
+        "macro_f1": 68.06809
+      },
+      "msdc_0_17_no_links": {
+        "selected": 5,
+        "peak_bytes": 9169157120,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 136.27,
+        "dev_correct": 1900,
+        "dev_n": 2128,
+        "correct": 1042,
+        "n": 1183,
+        "accuracy": 88.08115,
+        "macro_f1": 74.27405
+      },
+      "msdc_1_17_no_links": {
+        "selected": 4,
+        "peak_bytes": 9134905856,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 112.81,
+        "dev_correct": 1510,
+        "dev_n": 1700,
+        "correct": 1499,
+        "n": 1685,
+        "accuracy": 88.96142,
+        "macro_f1": 72.53354
+      },
+      "msdc_2_17_no_links": {
+        "selected": 5,
+        "peak_bytes": 9176166912,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 128.51,
+        "dev_correct": 1267,
+        "dev_n": 1424,
+        "correct": 1024,
+        "n": 1164,
+        "accuracy": 87.97251,
+        "macro_f1": 65.85697
+      },
+      "msdc_3_17_no_links": {
+        "selected": 5,
+        "peak_bytes": 8928084480,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 120.83,
+        "dev_correct": 1544,
+        "dev_n": 1737,
+        "correct": 1002,
+        "n": 1152,
+        "accuracy": 86.97917,
+        "macro_f1": 66.23646
+      },
+      "msdc_4_17_no_links": {
+        "selected": 5,
+        "peak_bytes": 9129650176,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 127.91,
+        "dev_correct": 1975,
+        "dev_n": 2232,
+        "correct": 722,
+        "n": 834,
+        "accuracy": 86.57074,
+        "macro_f1": 63.83023
+      },
+      "msdc_0_31_no_links": {
+        "selected": 3,
+        "peak_bytes": 9167657472,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 135.43,
+        "dev_correct": 1884,
+        "dev_n": 2128,
+        "correct": 1028,
+        "n": 1183,
+        "accuracy": 86.89772,
+        "macro_f1": 65.80526
+      },
+      "msdc_1_31_no_links": {
+        "selected": 4,
+        "peak_bytes": 9164852224,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 119.74,
+        "dev_correct": 1517,
+        "dev_n": 1700,
+        "correct": 1501,
+        "n": 1685,
+        "accuracy": 89.08012,
+        "macro_f1": 73.30108
+      },
+      "msdc_2_31_no_links": {
+        "selected": 3,
+        "peak_bytes": 9139409408,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 127.99,
+        "dev_correct": 1263,
+        "dev_n": 1424,
+        "correct": 1028,
+        "n": 1164,
+        "accuracy": 88.31615,
+        "macro_f1": 65.90672
+      },
+      "msdc_3_31_no_links": {
+        "selected": 3,
+        "peak_bytes": 8905933824,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 119.94,
+        "dev_correct": 1553,
+        "dev_n": 1737,
+        "correct": 1008,
+        "n": 1152,
+        "accuracy": 87.5,
+        "macro_f1": 66.36407
+      },
+      "msdc_4_31_no_links": {
+        "selected": 4,
+        "peak_bytes": 9151203328,
+        "device": "NVIDIA H100 NVL",
+        "checkpoint": false,
+        "parameters": 125294602,
+        "seconds": 71.15,
+        "dev_correct": 1972,
+        "dev_n": 2232,
+        "correct": 711,
+        "n": 834,
+        "accuracy": 85.2518,
+        "macro_f1": 64.24079
+      }
+    },
+    "scores": {
+      "full_17": {
+        "correct": 5399,
+        "n": 6018,
+        "accuracy": 89.71419,
+        "macro_f1": 71.38149,
+        "pred_sha256": "f3bd3693d25ae6f05d6a2d7dbcb661e9f896d1903bd1c0aaa36aeea7ab79203e"
+      },
+      "full_31": {
+        "correct": 5393,
+        "n": 6018,
+        "accuracy": 89.61449,
+        "macro_f1": 72.24576,
+        "pred_sha256": "cd87f69982ec00d151abc537bdf3cd25227e1a207a9750277d864aaff9436da7"
+      },
+      "full": {
+        "correct": 5420,
+        "n": 6018,
+        "accuracy": 90.06314,
+        "macro_f1": 72.86866,
+        "pred_sha256": "55e361a7e3715e8e8eaf2d437a8aee0827656cf2f077fe70724616b917dc0126",
+        "official_accuracy": 90.06314
+      },
+      "pair_17": {
+        "correct": 5295,
+        "n": 6018,
+        "accuracy": 87.98604,
+        "macro_f1": 70.83519,
+        "pred_sha256": "3d80cdf8b81fe75966d4e07c2f0bb6d9d28d3ce362433563f55fbf973c62b18e"
+      },
+      "pair_31": {
+        "correct": 5271,
+        "n": 6018,
+        "accuracy": 87.58724,
+        "macro_f1": 69.16953,
+        "pred_sha256": "6aa8d87464d4001b02efeffd8c7260141db604b99e05de6edf59202d63a6274a"
+      },
+      "pair": {
+        "correct": 5309,
+        "n": 6018,
+        "accuracy": 88.21868,
+        "macro_f1": 71.36645,
+        "pred_sha256": "0cb609374acdce9d2eb54939c9b82974459578ae2dfd51d250174d53c1f97331",
+        "official_accuracy": 88.21868
+      },
+      "no_links_17": {
+        "correct": 5289,
+        "n": 6018,
+        "accuracy": 87.88634,
+        "macro_f1": 70.63482,
+        "pred_sha256": "ff7cd85be3bcdc797ed4d112fbc304ca615118f296be5bfa702b6ad270f5707e"
+      },
+      "no_links_31": {
+        "correct": 5276,
+        "n": 6018,
+        "accuracy": 87.67032,
+        "macro_f1": 68.23673,
+        "pred_sha256": "a65e890ab7650f7fd8a04c1595367a9645476dbc618dee4bc332ca4620a7cac8"
+      },
+      "no_links": {
+        "correct": 5306,
+        "n": 6018,
+        "accuracy": 88.16883,
+        "macro_f1": 70.38309,
+        "pred_sha256": "1651f9a1a5d620a5a5ded2594c506c5ec5ced9e2c127330ab9d8c239cc58b0a4",
+        "official_accuracy": 88.16883
+      }
+    },
+    "contrasts": {
+      "pair": {
+        "target": {
+          "rows": 6018,
+          "groups": 28,
+          "graph": 5420,
+          "pair": 5309,
+          "fixed": 179,
+          "broken": 68,
+          "gain_pp": 1.8445,
+          "ci95_pp": [
+            1.3235,
+            2.3583
+          ],
+          "wins": 26,
+          "draws": 0,
+          "losses": 2,
+          "equal_group_gain_pp": 1.8189,
+          "leave_one_out_pp": [
+            1.7306,
+            1.979
+          ]
+        },
+        "pair": {
+          "rows": 6018,
+          "groups": 56,
+          "graph": 5420,
+          "pair": 5309,
+          "fixed": 179,
+          "broken": 68,
+          "gain_pp": 1.8445,
+          "ci95_pp": [
+            1.304,
+            2.3825
+          ],
+          "wins": 41,
+          "draws": 8,
+          "losses": 7,
+          "equal_group_gain_pp": 1.6722,
+          "leave_one_out_pp": [
+            1.7378,
+            1.9404
+          ]
+        }
+      },
+      "pair_17": {
+        "target": {
+          "rows": 6018,
+          "groups": 28,
+          "graph": 5399,
+          "pair": 5295,
+          "fixed": 200,
+          "broken": 96,
+          "gain_pp": 1.7281,
+          "ci95_pp": [
+            1.129,
+            2.2964
+          ],
+          "wins": 25,
+          "draws": 0,
+          "losses": 3,
+          "equal_group_gain_pp": 1.703,
+          "leave_one_out_pp": [
+            1.603,
+            1.8683
+          ]
+        },
+        "pair": {
+          "rows": 6018,
+          "groups": 56,
+          "graph": 5399,
+          "pair": 5295,
+          "fixed": 200,
+          "broken": 96,
+          "gain_pp": 1.7281,
+          "ci95_pp": [
+            1.0282,
+            2.3996
+          ],
+          "wins": 37,
+          "draws": 10,
+          "losses": 9,
+          "equal_group_gain_pp": 1.5334,
+          "leave_one_out_pp": [
+            1.6376,
+            1.8903
+          ]
+        }
+      },
+      "pair_31": {
+        "target": {
+          "rows": 6018,
+          "groups": 28,
+          "graph": 5393,
+          "pair": 5271,
+          "fixed": 203,
+          "broken": 81,
+          "gain_pp": 2.0273,
+          "ci95_pp": [
+            1.3918,
+            2.6838
+          ],
+          "wins": 23,
+          "draws": 1,
+          "losses": 4,
+          "equal_group_gain_pp": 2.1268,
+          "leave_one_out_pp": [
+            1.883,
+            2.1473
+          ]
+        },
+        "pair": {
+          "rows": 6018,
+          "groups": 56,
+          "graph": 5393,
+          "pair": 5271,
+          "fixed": 203,
+          "broken": 81,
+          "gain_pp": 2.0273,
+          "ci95_pp": [
+            1.4373,
+            2.6516
+          ],
+          "wins": 37,
+          "draws": 11,
+          "losses": 8,
+          "equal_group_gain_pp": 1.9201,
+          "leave_one_out_pp": [
+            1.8852,
+            2.1056
+          ]
+        }
+      },
+      "no_links": {
+        "target": {
+          "rows": 6018,
+          "groups": 28,
+          "graph": 5420,
+          "pair": 5306,
+          "fixed": 170,
+          "broken": 56,
+          "gain_pp": 1.8943,
+          "ci95_pp": [
+            1.5028,
+            2.244
+          ],
+          "wins": 25,
+          "draws": 2,
+          "losses": 1,
+          "equal_group_gain_pp": 1.8431,
+          "leave_one_out_pp": [
+            1.8331,
+            1.9962
+          ]
+        },
+        "pair": {
+          "rows": 6018,
+          "groups": 56,
+          "graph": 5420,
+          "pair": 5306,
+          "fixed": 170,
+          "broken": 56,
+          "gain_pp": 1.8943,
+          "ci95_pp": [
+            1.4276,
+            2.3685
+          ],
+          "wins": 43,
+          "draws": 10,
+          "losses": 3,
+          "equal_group_gain_pp": 1.6712,
+          "leave_one_out_pp": [
+            1.8003,
+            1.9739
+          ]
+        }
+      },
+      "no_links_17": {
+        "target": {
+          "rows": 6018,
+          "groups": 28,
+          "graph": 5399,
+          "pair": 5289,
+          "fixed": 191,
+          "broken": 81,
+          "gain_pp": 1.8278,
+          "ci95_pp": [
+            1.2291,
+            2.3881
+          ],
+          "wins": 24,
+          "draws": 1,
+          "losses": 3,
+          "equal_group_gain_pp": 1.7926,
+          "leave_one_out_pp": [
+            1.7016,
+            1.979
+          ]
+        },
+        "pair": {
+          "rows": 6018,
+          "groups": 56,
+          "graph": 5399,
+          "pair": 5289,
+          "fixed": 191,
+          "broken": 81,
+          "gain_pp": 1.8278,
+          "ci95_pp": [
+            1.2367,
+            2.4313
+          ],
+          "wins": 38,
+          "draws": 8,
+          "losses": 10,
+          "equal_group_gain_pp": 1.6586,
+          "leave_one_out_pp": [
+            1.6861,
+            1.9368
+          ]
+        }
+      },
+      "no_links_31": {
+        "target": {
+          "rows": 6018,
+          "groups": 28,
+          "graph": 5393,
+          "pair": 5276,
+          "fixed": 203,
+          "broken": 86,
+          "gain_pp": 1.9442,
+          "ci95_pp": [
+            1.381,
+            2.5458
+          ],
+          "wins": 25,
+          "draws": 1,
+          "losses": 2,
+          "equal_group_gain_pp": 1.9817,
+          "leave_one_out_pp": [
+            1.8127,
+            2.0599
+          ]
+        },
+        "pair": {
+          "rows": 6018,
+          "groups": 56,
+          "graph": 5393,
+          "pair": 5276,
+          "fixed": 203,
+          "broken": 86,
+          "gain_pp": 1.9442,
+          "ci95_pp": [
+            1.2195,
+            2.6419
+          ],
+          "wins": 37,
+          "draws": 9,
+          "losses": 10,
+          "equal_group_gain_pp": 1.6826,
+          "leave_one_out_pp": [
+            1.7972,
+            2.0538
+          ]
+        }
+      }
+    },
+    "folds": {
+      "0": {
+        "full": {
+          "correct": 1066,
+          "n": 1183,
+          "accuracy": 90.10989,
+          "macro_f1": 73.92655
+        },
+        "pair": {
+          "correct": 1045,
+          "n": 1183,
+          "accuracy": 88.33474,
+          "macro_f1": 74.37467
+        },
+        "no_links": {
+          "correct": 1043,
+          "n": 1183,
+          "accuracy": 88.16568,
+          "macro_f1": 72.93777
+        }
+      },
+      "1": {
+        "full": {
+          "correct": 1531,
+          "n": 1685,
+          "accuracy": 90.86053,
+          "macro_f1": 73.22288
+        },
+        "pair": {
+          "correct": 1501,
+          "n": 1685,
+          "accuracy": 89.08012,
+          "macro_f1": 73.23068
+        },
+        "no_links": {
+          "correct": 1506,
+          "n": 1685,
+          "accuracy": 89.37685,
+          "macro_f1": 72.80156
+        }
+      },
+      "2": {
+        "full": {
+          "correct": 1055,
+          "n": 1164,
+          "accuracy": 90.63574,
+          "macro_f1": 68.86272
+        },
+        "pair": {
+          "correct": 1036,
+          "n": 1164,
+          "accuracy": 89.00344,
+          "macro_f1": 67.07525
+        },
+        "no_links": {
+          "correct": 1031,
+          "n": 1164,
+          "accuracy": 88.57388,
+          "macro_f1": 66.95269
+        }
+      },
+      "3": {
+        "full": {
+          "correct": 1032,
+          "n": 1152,
+          "accuracy": 89.58333,
+          "macro_f1": 68.33486
+        },
+        "pair": {
+          "correct": 1006,
+          "n": 1152,
+          "accuracy": 87.32639,
+          "macro_f1": 66.34633
+        },
+        "no_links": {
+          "correct": 1007,
+          "n": 1152,
+          "accuracy": 87.41319,
+          "macro_f1": 66.36986
+        }
+      },
+      "4": {
+        "full": {
+          "correct": 736,
+          "n": 834,
+          "accuracy": 88.2494,
+          "macro_f1": 72.05343
+        },
+        "pair": {
+          "correct": 721,
+          "n": 834,
+          "accuracy": 86.45084,
+          "macro_f1": 63.9986
+        },
+        "no_links": {
+          "correct": 719,
+          "n": 834,
+          "accuracy": 86.21103,
+          "macro_f1": 63.64585
+        }
+      }
+    },
+    "class_counts": {
+      "alternation": {
+        "n": 24,
+        "full": 24,
+        "pair": 24,
+        "no_links": 24
+      },
+      "causal": {
+        "n": 1793,
+        "full": 1787,
+        "pair": 1767,
+        "no_links": 1762
+      },
+      "comment": {
+        "n": 445,
+        "full": 287,
+        "pair": 278,
+        "no_links": 278
+      },
+      "condition": {
+        "n": 18,
+        "full": 6,
+        "pair": 6,
+        "no_links": 5
+      },
+      "conjunction": {
+        "n": 326,
+        "full": 196,
+        "pair": 199,
+        "no_links": 196
+      },
+      "contrast": {
+        "n": 479,
+        "full": 429,
+        "pair": 387,
+        "no_links": 386
+      },
+      "elaboration": {
+        "n": 729,
+        "full": 603,
+        "pair": 588,
+        "no_links": 598
+      },
+      "explanation": {
+        "n": 16,
+        "full": 0,
+        "pair": 0,
+        "no_links": 0
+      },
+      "query": {
+        "n": 1429,
+        "full": 1351,
+        "pair": 1334,
+        "no_links": 1330
+      },
+      "temporal": {
+        "n": 759,
+        "full": 737,
+        "pair": 726,
+        "no_links": 727
+      }
+    },
+    "by_endpoints": {
+      "mission_start": {
+        "pair": {
+          "rows": 201,
+          "groups": 28,
+          "graph": 183,
+          "pair": 176,
+          "fixed": 7,
+          "broken": 0,
+          "gain_pp": 3.4826,
+          "ci95_pp": [
+            1.0582,
+            5.9406
+          ],
+          "wins": 6,
+          "draws": 22,
+          "losses": 0,
+          "equal_group_gain_pp": 2.7603,
+          "leave_one_out_pp": [
+            2.6596,
+            3.6649
+          ]
+        },
+        "no_links": {
+          "rows": 201,
+          "groups": 28,
+          "graph": 183,
+          "pair": 176,
+          "fixed": 7,
+          "broken": 0,
+          "gain_pp": 3.4826,
+          "ci95_pp": [
+            1.0811,
+            5.8252
+          ],
+          "wins": 6,
+          "draws": 22,
+          "losses": 0,
+          "equal_group_gain_pp": 2.6073,
+          "leave_one_out_pp": [
+            2.6596,
+            3.6458
+          ]
+        }
+      },
+      "no_action": {
+        "pair": {
+          "rows": 3319,
+          "groups": 28,
+          "graph": 2788,
+          "pair": 2742,
+          "fixed": 110,
+          "broken": 64,
+          "gain_pp": 1.386,
+          "ci95_pp": [
+            0.4342,
+            2.2532
+          ],
+          "wins": 20,
+          "draws": 3,
+          "losses": 5,
+          "equal_group_gain_pp": 1.2398,
+          "leave_one_out_pp": [
+            1.1829,
+            1.6353
+          ]
+        },
+        "no_links": {
+          "rows": 3319,
+          "groups": 28,
+          "graph": 2788,
+          "pair": 2741,
+          "fixed": 99,
+          "broken": 52,
+          "gain_pp": 1.4161,
+          "ci95_pp": [
+            0.824,
+            1.9496
+          ],
+          "wins": 19,
+          "draws": 5,
+          "losses": 4,
+          "equal_group_gain_pp": 1.2926,
+          "leave_one_out_pp": [
+            1.292,
+            1.5365
+          ]
+        }
+      },
+      "one_action": {
+        "pair": {
+          "rows": 2314,
+          "groups": 28,
+          "graph": 2265,
+          "pair": 2207,
+          "fixed": 62,
+          "broken": 4,
+          "gain_pp": 2.5065,
+          "ci95_pp": [
+            1.9378,
+            3.2174
+          ],
+          "wins": 26,
+          "draws": 2,
+          "losses": 0,
+          "equal_group_gain_pp": 2.8,
+          "leave_one_out_pp": [
+            2.2849,
+            2.5974
+          ]
+        },
+        "no_links": {
+          "rows": 2314,
+          "groups": 28,
+          "graph": 2265,
+          "pair": 2205,
+          "fixed": 64,
+          "broken": 4,
+          "gain_pp": 2.5929,
+          "ci95_pp": [
+            2.065,
+            3.1716
+          ],
+          "wins": 25,
+          "draws": 3,
+          "losses": 0,
+          "equal_group_gain_pp": 2.7446,
+          "leave_one_out_pp": [
+            2.4637,
+            2.687
+          ]
+        }
+      },
+      "two_actions": {
+        "pair": {
+          "rows": 184,
+          "groups": 27,
+          "graph": 184,
+          "pair": 184,
+          "fixed": 0,
+          "broken": 0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "draws": 27,
+          "losses": 0,
+          "equal_group_gain_pp": 0.0,
+          "leave_one_out_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "no_links": {
+          "rows": 184,
+          "groups": 27,
+          "graph": 184,
+          "pair": 184,
+          "fixed": 0,
+          "broken": 0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "draws": 27,
+          "losses": 0,
+          "equal_group_gain_pp": 0.0,
+          "leave_one_out_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "groups": [
+      {
+        "id": 1,
+        "n": 168,
+        "full": 153,
+        "pair": 150,
+        "no_links": 149
+      },
+      {
+        "id": 2,
+        "n": 336,
+        "full": 292,
+        "pair": 286,
+        "no_links": 289
+      },
+      {
+        "id": 3,
+        "n": 240,
+        "full": 220,
+        "pair": 217,
+        "no_links": 214
+      },
+      {
+        "id": 4,
+        "n": 286,
+        "full": 265,
+        "pair": 257,
+        "no_links": 260
+      },
+      {
+        "id": 5,
+        "n": 210,
+        "full": 190,
+        "pair": 186,
+        "no_links": 187
+      },
+      {
+        "id": 6,
+        "n": 200,
+        "full": 174,
+        "pair": 169,
+        "no_links": 169
+      },
+      {
+        "id": 7,
+        "n": 85,
+        "full": 79,
+        "pair": 78,
+        "no_links": 79
+      },
+      {
+        "id": 8,
+        "n": 123,
+        "full": 103,
+        "pair": 107,
+        "no_links": 101
+      },
+      {
+        "id": 9,
+        "n": 365,
+        "full": 335,
+        "pair": 328,
+        "no_links": 329
+      },
+      {
+        "id": 10,
+        "n": 341,
+        "full": 312,
+        "pair": 307,
+        "no_links": 305
+      },
+      {
+        "id": 11,
+        "n": 366,
+        "full": 338,
+        "pair": 326,
+        "no_links": 328
+      },
+      {
+        "id": 12,
+        "n": 278,
+        "full": 249,
+        "pair": 244,
+        "no_links": 243
+      },
+      {
+        "id": 13,
+        "n": 144,
+        "full": 133,
+        "pair": 128,
+        "no_links": 130
+      },
+      {
+        "id": 14,
+        "n": 141,
+        "full": 123,
+        "pair": 121,
+        "no_links": 121
+      },
+      {
+        "id": 15,
+        "n": 192,
+        "full": 171,
+        "pair": 169,
+        "no_links": 166
+      },
+      {
+        "id": 16,
+        "n": 290,
+        "full": 260,
+        "pair": 254,
+        "no_links": 251
+      },
+      {
+        "id": 17,
+        "n": 108,
+        "full": 87,
+        "pair": 86,
+        "no_links": 85
+      },
+      {
+        "id": 18,
+        "n": 83,
+        "full": 71,
+        "pair": 68,
+        "no_links": 69
+      },
+      {
+        "id": 19,
+        "n": 161,
+        "full": 146,
+        "pair": 144,
+        "no_links": 146
+      },
+      {
+        "id": 20,
+        "n": 214,
+        "full": 200,
+        "pair": 195,
+        "no_links": 197
+      },
+      {
+        "id": 21,
+        "n": 107,
+        "full": 97,
+        "pair": 94,
+        "no_links": 94
+      },
+      {
+        "id": 22,
+        "n": 182,
+        "full": 154,
+        "pair": 144,
+        "no_links": 148
+      },
+      {
+        "id": 23,
+        "n": 162,
+        "full": 145,
+        "pair": 142,
+        "no_links": 142
+      },
+      {
+        "id": 24,
+        "n": 238,
+        "full": 226,
+        "pair": 223,
+        "no_links": 225
+      },
+      {
+        "id": 25,
+        "n": 191,
+        "full": 169,
+        "pair": 161,
+        "no_links": 162
+      },
+      {
+        "id": 26,
+        "n": 202,
+        "full": 184,
+        "pair": 180,
+        "no_links": 181
+      },
+      {
+        "id": 27,
+        "n": 207,
+        "full": 186,
+        "pair": 190,
+        "no_links": 188
+      },
+      {
+        "id": 28,
+        "n": 398,
+        "full": 358,
+        "pair": 355,
+        "no_links": 348
+      }
+    ],
+    "confusions": [
+      [
+        "elaboration",
+        "conjunction",
+        81
+      ],
+      [
+        "comment",
+        "conjunction",
+        72
+      ],
+      [
+        "conjunction",
+        "elaboration",
+        60
+      ],
+      [
+        "comment",
+        "query",
+        58
+      ],
+      [
+        "query",
+        "comment",
+        52
+      ],
+      [
+        "conjunction",
+        "temporal",
+        26
+      ],
+      [
+        "comment",
+        "elaboration",
+        19
+      ],
+      [
+        "conjunction",
+        "comment",
+        16
+      ]
+    ]
+  }
+}
