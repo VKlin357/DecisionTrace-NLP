@@ -1,6 +1,5 @@
 {
-  "upstream": "https://github.com/VKlin357/DecisionTrace",
-  "revision": "c4d8ec0e308e1d485fac1e0964a52e22c8da7d19",
+  "snapshot": "repro-v1",
   "modules": {
     "VKlin357": {
       "title": "Трекер, Qwen и сборка проекта",
