@@ -40,4 +40,4 @@ python3 -m unittest discover -s tests -v
 node tests/tracker.js
 ```
 
-[Результат проверки](../results/audit.json) · [Программа проверки](https://github.com/VKlin357/DecisionTrace-NLP/blob/repro-v2/study/crosscheck.py) · [Таблицы и приложение](../report/main.pdf) · [Ответы официального оценщика](../results/v2/official.json)
+[Результат проверки](../results/audit.json) · [Программа проверки](../study/crosscheck.py) · [Таблицы и приложение](../report/main.pdf) · [Ответы официального оценщика](../results/v2/official.json)
