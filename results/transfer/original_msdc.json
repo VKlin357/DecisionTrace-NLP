@@ -1,0 +1,384 @@
+{
+  "test_configs_seen_in_train_or_dev": 0,
+  "test_pairs_seen_in_train": 56,
+  "test_pairs": 56,
+  "by_group": {
+    "C": {
+      "rows": 6018,
+      "groups": 28,
+      "graph": 5458,
+      "pair": 5326,
+      "fixed": 192,
+      "broken": 60,
+      "gain_pp": 2.1934,
+      "ci95_pp": [
+        1.6788,
+        2.7069
+      ],
+      "wins": 27,
+      "draws": 0,
+      "losses": 1,
+      "equal_group_gain_pp": 2.224,
+      "leave_one_out_pp": [
+        2.0905,
+        2.2954
+      ]
+    },
+    "B": {
+      "rows": 6018,
+      "groups": 28,
+      "graph": 5458,
+      "pair": 5326,
+      "fixed": 192,
+      "broken": 60,
+      "gain_pp": 2.1934,
+      "ci95_pp": [
+        1.5917,
+        2.7379
+      ],
+      "wins": 20,
+      "draws": 5,
+      "losses": 3,
+      "equal_group_gain_pp": 1.7034,
+      "leave_one_out_pp": [
+        2.0763,
+        2.2976
+      ]
+    },
+    "A": {
+      "rows": 6018,
+      "groups": 33,
+      "graph": 5458,
+      "pair": 5326,
+      "fixed": 192,
+      "broken": 60,
+      "gain_pp": 2.1934,
+      "ci95_pp": [
+        1.591,
+        2.7982
+      ],
+      "wins": 26,
+      "draws": 3,
+      "losses": 4,
+      "equal_group_gain_pp": 1.7176,
+      "leave_one_out_pp": [
+        2.0768,
+        2.3304
+      ]
+    },
+    "B-A": {
+      "rows": 6018,
+      "groups": 56,
+      "graph": 5458,
+      "pair": 5326,
+      "fixed": 192,
+      "broken": 60,
+      "gain_pp": 2.1934,
+      "ci95_pp": [
+        1.5839,
+        2.8126
+      ],
+      "wins": 41,
+      "draws": 10,
+      "losses": 5,
+      "equal_group_gain_pp": 2.0565,
+      "leave_one_out_pp": [
+        2.0768,
+        2.2924
+      ]
+    },
+    "document": {
+      "rows": 6018,
+      "groups": 101,
+      "graph": 5458,
+      "pair": 5326,
+      "fixed": 192,
+      "broken": 60,
+      "gain_pp": 2.1934,
+      "ci95_pp": [
+        1.6109,
+        2.7801
+      ],
+      "wins": 61,
+      "draws": 29,
+      "losses": 11,
+      "equal_group_gain_pp": 2.1155,
+      "leave_one_out_pp": [
+        2.1201,
+        2.275
+      ]
+    }
+  },
+  "by_seed": {
+    "17": {
+      "rows": 6018,
+      "groups": 28,
+      "graph": 5432,
+      "pair": 5311,
+      "fixed": 209,
+      "broken": 88,
+      "gain_pp": 2.0106,
+      "ci95_pp": [
+        1.296,
+        2.7352
+      ],
+      "wins": 24,
+      "draws": 1,
+      "losses": 3,
+      "equal_group_gain_pp": 2.1145,
+      "leave_one_out_pp": [
+        1.8706,
+        2.1886
+      ]
+    },
+    "31": {
+      "rows": 6018,
+      "groups": 28,
+      "graph": 5461,
+      "pair": 5318,
+      "fixed": 207,
+      "broken": 64,
+      "gain_pp": 2.3762,
+      "ci95_pp": [
+        1.8961,
+        2.8279
+      ],
+      "wins": 25,
+      "draws": 1,
+      "losses": 2,
+      "equal_group_gain_pp": 2.3377,
+      "leave_one_out_pp": [
+        2.279,
+        2.4781
+      ]
+    }
+  },
+  "configurations": {
+    "C5": {
+      "rows": 200,
+      "graph": 172,
+      "pair": 168
+    },
+    "C30": {
+      "rows": 214,
+      "graph": 200,
+      "pair": 197
+    },
+    "C34": {
+      "rows": 162,
+      "graph": 147,
+      "pair": 141
+    },
+    "C40": {
+      "rows": 107,
+      "graph": 97,
+      "pair": 94
+    },
+    "C43": {
+      "rows": 207,
+      "graph": 191,
+      "pair": 189
+    },
+    "C45": {
+      "rows": 161,
+      "graph": 147,
+      "pair": 146
+    },
+    "C46": {
+      "rows": 210,
+      "graph": 190,
+      "pair": 185
+    },
+    "C51": {
+      "rows": 168,
+      "graph": 154,
+      "pair": 150
+    },
+    "C55": {
+      "rows": 365,
+      "graph": 334,
+      "pair": 325
+    },
+    "C60": {
+      "rows": 123,
+      "graph": 105,
+      "pair": 104
+    },
+    "C61": {
+      "rows": 144,
+      "graph": 129,
+      "pair": 130
+    },
+    "C67": {
+      "rows": 202,
+      "graph": 182,
+      "pair": 181
+    },
+    "C74": {
+      "rows": 398,
+      "graph": 358,
+      "pair": 355
+    },
+    "C78": {
+      "rows": 336,
+      "graph": 299,
+      "pair": 292
+    },
+    "C84": {
+      "rows": 85,
+      "graph": 78,
+      "pair": 76
+    },
+    "C96": {
+      "rows": 108,
+      "graph": 89,
+      "pair": 86
+    },
+    "C104": {
+      "rows": 192,
+      "graph": 172,
+      "pair": 170
+    },
+    "C109": {
+      "rows": 83,
+      "graph": 73,
+      "pair": 69
+    },
+    "C114": {
+      "rows": 141,
+      "graph": 124,
+      "pair": 120
+    },
+    "C121": {
+      "rows": 240,
+      "graph": 221,
+      "pair": 219
+    },
+    "C123": {
+      "rows": 286,
+      "graph": 262,
+      "pair": 261
+    },
+    "C125": {
+      "rows": 182,
+      "graph": 160,
+      "pair": 150
+    },
+    "C130": {
+      "rows": 278,
+      "graph": 256,
+      "pair": 245
+    },
+    "C134": {
+      "rows": 341,
+      "graph": 319,
+      "pair": 309
+    },
+    "C135": {
+      "rows": 191,
+      "graph": 166,
+      "pair": 161
+    },
+    "C137": {
+      "rows": 290,
+      "graph": 260,
+      "pair": 248
+    },
+    "C138": {
+      "rows": 238,
+      "graph": 233,
+      "pair": 226
+    },
+    "C152": {
+      "rows": 366,
+      "graph": 340,
+      "pair": 329
+    }
+  },
+  "by_endpoints": {
+    "mission_start": {
+      "rows": 201,
+      "groups": 28,
+      "graph": 181,
+      "pair": 177,
+      "fixed": 4,
+      "broken": 0,
+      "gain_pp": 1.99,
+      "ci95_pp": [
+        0.4878,
+        3.9024
+      ],
+      "wins": 4,
+      "draws": 24,
+      "losses": 0,
+      "equal_group_gain_pp": 1.8904,
+      "leave_one_out_pp": [
+        1.5385,
+        2.0942
+      ]
+    },
+    "no_action": {
+      "rows": 3319,
+      "groups": 28,
+      "graph": 2817,
+      "pair": 2760,
+      "fixed": 113,
+      "broken": 56,
+      "gain_pp": 1.7174,
+      "ci95_pp": [
+        0.977,
+        2.4186
+      ],
+      "wins": 20,
+      "draws": 4,
+      "losses": 4,
+      "equal_group_gain_pp": 1.7943,
+      "leave_one_out_pp": [
+        1.5783,
+        1.8734
+      ]
+    },
+    "one_action": {
+      "rows": 2314,
+      "groups": 28,
+      "graph": 2276,
+      "pair": 2205,
+      "fixed": 75,
+      "broken": 4,
+      "gain_pp": 3.0683,
+      "ci95_pp": [
+        2.3095,
+        3.8618
+      ],
+      "wins": 25,
+      "draws": 3,
+      "losses": 0,
+      "equal_group_gain_pp": 3.2114,
+      "leave_one_out_pp": [
+        2.8946,
+        3.1939
+      ]
+    },
+    "two_actions": {
+      "rows": 184,
+      "groups": 27,
+      "graph": 184,
+      "pair": 184,
+      "fixed": 0,
+      "broken": 0,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "draws": 27,
+      "losses": 0,
+      "equal_group_gain_pp": 0.0,
+      "leave_one_out_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

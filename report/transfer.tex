@@ -1,0 +1,88 @@
+\subsection{Does the gain survive a change of partners?}
+\textbf{Why repeat MSDC?} An architect describes a target and a builder places blocks \citep{minecraft,msdc}. In the official test, all 28 construction targets are new, yet all 56 builder--architect ID pairs appear in training. In the original experiment the graph wins on 27 of 28 targets. A model might still benefit from recurring conversational habits. We therefore fixed a \href{https://github.com/VKlin357/DecisionTrace-NLP/blob/02bb9c86d14a2e96220709b728597f84b7a72479/transfer/PROTOCOL.md}{follow-up protocol} before training 38 more models. We had already seen the original MSDC scores.
+
+\textbf{Removing familiar pairs.} We assign each unordered pair of IDs to one of five folds by hashing the sorted IDs. For each fold we remove its test pairs from both training and development, including reversed roles. Each of the 6,018 official test rows receives exactly one prediction per seed and condition. Individual players may recur. This diagnostic changes the training data and reuses test items. We keep it separate from the benchmark comparison.
+
+\textbf{Three conditions.} Each fold uses RoBERTa-base at seeds 17 and 31. We average probabilities after selecting the earliest best development epoch for each fit. Pair classifies endpoints independently. A second control keeps every graph parameter, the gate and the local auxiliary loss, with all four adjacency matrices set to zero. This removes messages and degree information together. All three models see the same local features.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Fold & Train & Dev & Test & Pair & Zero links & Graph & Net vs.\ pair\\
+\midrule
+0 & 17,123 & 2,128 & 1,183 & 1,045 & 1,043 & 1,066 & $+21$\\
+1 & 14,695 & 1,700 & 1,685 & 1,501 & 1,506 & 1,531 & $+30$\\
+2 & 16,907 & 1,424 & 1,164 & 1,036 & 1,031 & 1,055 & $+19$\\
+3 & 15,494 & 1,737 & 1,152 & 1,006 & 1,007 & 1,032 & $+26$\\
+4 & 16,458 & 2,232 & 834 & 721 & 719 & 736 & $+15$\\
+\midrule
+Pooled & & & 6,018 & 5,309 & 5,306 & \textbf{5,420} & $\mathbf{+111}$\\
+Accuracy (\%) & & & & 88.22 & 88.17 & \textbf{90.06} & $+1.84$ pp\\
+Macro-F1 & & & & 71.37 & 70.38 & \textbf{72.87} & $+1.50$\\
+\bottomrule
+\end{tabular}
+\caption{Thirty fits with held-out partners. The first five rows count relations and correct predictions. Training sets overlap. We pool test predictions before computing both metrics.}
+\end{table}
+
+\input{transferplot}
+\textbf{Robustness.} The graph fixes 179 pair errors and introduces 68. Both seeds improve (by 104 and 122 hits), as do 26 of 28 targets. With 10,000 paired bootstrap draws, the 95\% interval for the gain is $[1.32,2.36]$ points by target and $[1.30,2.38]$ by player pair. Dropping any one target gives 1.73--1.98 points. Against the equal-size control, the gain is 114 hits or 1.89 points ($[1.50,2.24]$ by target). These marginal intervals condition on fitted models. They omit joint dependence between targets and players and variation across retraining.
+
+\textbf{Is this just a shortcut through game commands?} In a post-hoc check we separate mission starts and detect structured \texttt{pick} and \texttt{place} actions at either endpoint. Among 3,319 rows with neither marker, the graph gets 2,788 right versus 2,742 for Pair ($+1.39$ points, $[0.43,2.25]$ by target). Neighbours can still contain actions. Of the remaining 65 net hits, 58 come from links with one action and seven from mission starts. Both systems solve all 184 links between actions.
+\newpage
+
+\subsection{Does context help beyond game dialogue?}
+We repeat the matched comparison on two RST corpora from DISRPT. STS contains asynchronous English discussions \citep{potter}. The Russian RST Treebank (RRT) provides naturally occurring Russian text \citep{rrt}. Here we predict a rhetorical relation between given spans. RRT offers no labels for task ownership or deadlines.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Corpus & Encoder & Classes & Train & Development & Test\\
+\midrule
+STS & RoBERTa-base & 17 & 2,446 / 135 & 284 / 7 & 328 / 8\\
+RRT & XLM-R-base & 15 & 20,014 / 188 & 2,266 / 19 & 2,815 / 27\\
+\bottomrule
+\end{tabular}
+\caption{Relations / documents on official splits. Document IDs are disjoint across splits.}
+\end{table}
+
+\textbf{Eight new fits.} We train each encoder independently on its own corpus, using XLM-R for Russian \citep{xlmr}. We retain the 96-token limit, 18 local features, five epochs, two seeds and probability averaging. The classifier predicts training labels only. Macro-F1 weights every class in the union of train and test equally. We verify the four ensemble accuracies with the organizers' script.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Corpus & Model & Seed 17 & Seed 31 & Ensemble hits & Accuracy (\%) & Macro-F1\\
+\midrule
+RRT & Pair & 67.21 & 67.74 & 1,912 & 67.92 & 59.64\\
+ & Graph & 69.41 & 69.84 & 1,977 & \textbf{70.23} & 59.96\\
+STS & Pair & 46.65 & 48.48 & 155 & 47.26 & 24.80\\
+ & Graph & 48.78 & 48.17 & 158 & \textbf{48.17} & 28.91\\
+\bottomrule
+\end{tabular}
+\caption{Single-seed test accuracy and pooled predictions. We report both corpora as planned.}
+\end{table}
+
+\textbf{RRT.} The graph corrects 178 mistakes and introduces 113. It improves 23 of 27 documents. The paired document interval is $[1.42,3.19]$ points around a gain of 2.31. Yet macro-F1 rises only 0.31 points before rounding. Correct conjunction labels increase from 468 to 530, while temporal labels fall from 93 to 69. Neither model exceeds three correct explanations out of 57. Performance on frequent labels can hide poor coverage of rarer relations.
+
+\textbf{STS.} The net gain of three predictions comprises 19 fixes and 16 new errors. With eight test documents, the interval spans zero ($-1.39$ to $+3.45$ points). The two seeds disagree on the direction. The graph recovers more causal links but loses twelve correct elaborations.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Official test & STAC & MSDC & SciDTB & RRT & STS\\
+\midrule
+Best in DISRPT Table 4 & 77.04 & 90.00 & \textbf{84.29} & 73.93 & 54.27\\
+DeDisCo paper, Table 3 & 75.80 & 90.00 & 83.66 & \textbf{74.85} & \textbf{58.54}\\
+DecisionTrace & \textbf{78.46} & \textbf{90.69} & 83.46 & 70.23 & 48.17\\
+\midrule
+Gap to organizers (pp) & $+1.42$ & $+0.69$ & $-0.83$ & $-3.70$ & $-6.10$\\
+\bottomrule
+\end{tabular}
+\caption{Test accuracy by corpus \citep{disrpt,dedisco}. Our STAC ensemble has six members. The others have two. The partner holdout is excluded. Bold marks the largest listed value.}
+\end{table}
+
+The two positive margins also survive comparison to the highest STAC and MSDC ablations in \citet[Table~7]{dedisco} (76.33 and 90.03). These comparisons describe point estimates for corpus-specific training. The published systems were evaluated across languages.
+\newpage

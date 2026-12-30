@@ -31,13 +31,13 @@
 \maketitle
 \begin{abstract}
 A short approval can settle the wrong proposal if a system ignores its addressee. We test two uses of reply structure. Our network labels a link using adjacent links in a dialogue graph. \input{headline}
-On Minecraft dialogues and scientific abstracts, graph models outperform matched pair models by 2.19 and 1.94 points. On 480 synthetic Russian chats, adapting Qwen3-8B raises target accuracy from 41.67\% to 93.33\%. When only reply targets change, it solves both versions in 131 of 160 pairs. \projectcode.
+Across five corpora we exceed the organizers' best score on two. On Minecraft dialogues the graph gains 2.19 points over a pair classifier and retains 1.84 points after holding out player pairs. On 480 synthetic Russian chats, adapting Qwen3-8B raises target accuracy from 41.67\% to 93.33\%. When only reply targets change, it solves both versions in 131 of 160 pairs. \projectcode.
 \end{abstract}
 
 \section{Introduction}
 A team agrees to send a newsletter on 20 May. Someone proposes moving it to 9 May. Another participant asks whether Oleg should write a post. The reply \ru{«пусть будет так»} could confirm either change. A system can recognize every date and name and still update the wrong field.
 
-We separate two questions. Does the structure around a link help identify its meaning when the endpoints are known? Does following the link help update the correct commitment? The first question has an external benchmark in English. The second requires controlled Russian examples with reference decisions. The studies share a graph architecture and have separate training data, labels and evaluation criteria.
+We separate two questions. Does the structure around a link help identify its meaning when the endpoints are known? Does following the link help update the correct commitment? The first question has external benchmarks in English and Russian. The second requires controlled Russian examples with reference decisions. The studies share a graph architecture and have separate training data, labels and evaluation criteria.
 
 \begin{table}[h]
 \centering\small
@@ -65,7 +65,7 @@ Turn & Message or alternative & Effect on the newsletter \\
 
 \textbf{Published baselines on our exact split.} In DISRPT 2025 Task 3, DeDisCo used a pruned Qwen3-4B model, direction, context delimiters and discourse features \citep{dedisco}. Its paper gives 75.80\% for English STAC. The organizers reproduced 77.04\% for the system. Table~\ref{tab:prior} uses the organizers' run consistently.
 
-\href{https://aclanthology.org/2025.disrpt-1.5/}{HITS} used a Gemma student with rationales from a larger teacher for difficult cases. \href{https://aclanthology.org/2025.disrpt-1.2/}{DiscReT} fine-tuned XLM-RoBERTa-large on pooled data with linguistic features. \href{https://aclanthology.org/2025.disrpt-1.3/}{CLaC} used contrastive training in lower layers and task-specific adapters in upper layers. \href{https://aclanthology.org/2025.disrpt-1.6/}{SeCoRel} fine-tuned a multilingual XLM-RoBERTa classifier. Our approach focuses on the availability of the surrounding graph in STAC.
+\href{https://aclanthology.org/2025.disrpt-1.5/}{HITS} used a Gemma student with rationales from a larger teacher for difficult cases. \href{https://aclanthology.org/2025.disrpt-1.2/}{DiscReT} fine-tuned XLM-RoBERTa-large on pooled data with linguistic features. \href{https://aclanthology.org/2025.disrpt-1.3/}{CLaC} used contrastive training in lower layers and task-specific adapters in upper layers. \href{https://aclanthology.org/2025.disrpt-1.6/}{SeCoRel} fine-tuned a multilingual XLM-RoBERTa classifier. In a separate prompting setup, \citet[Table~31]{bediscover} report 47.6\% on STAC and 27.1\% on MSDC with GPT-5-mini at high reasoning effort.
 
 \begin{table}[h]
 \centering\small
@@ -247,6 +247,7 @@ Tagger & \textcolor{slate}{Without links} & \textcolor{ink}{With links}\\
 \input{generalization}
 \input{replication}
 \input{adaptation}
+\input{transfer}
 \subsection{Where systems fail}
 \input{stacerror}
 
@@ -259,20 +260,20 @@ Tagger & \textcolor{slate}{Without links} & \textcolor{ink}{With links}\\
 \subsection{Limitations}
 STAC provides the graph, including future edges, and uses a shared taxonomy in which acknowledgements and answers can map to the same label. The small number of held-out games limits generalization to new groups (Appendix A). We have no aligned predictions from the published systems for a paired significance test against them.
 
-For Russian, repeated templates, known rosters and authors' access to the generator all favor a tailored parser. We inspected the original results before designing the new graph experiment. The additional scenarios vary in length, topic count and wording. They cannot isolate which change causes a ranking reversal. Agreement on synthetic cases cannot establish accuracy in real chats. The STAC study supplies an independent evaluation of relation classification only.
+For the Russian tracker, repeated templates, known rosters and authors' access to the generator all favor a tailored parser. We inspected the original results before designing the new graph experiment. The additional scenarios vary in length, topic count and wording. They cannot isolate which change causes a ranking reversal. Agreement on synthetic cases cannot establish accuracy in real chats. The STAC study supplies an independent evaluation of relation classification only.
 
 \section{Conclusion}
 \input{conclusion}
 \newpage
-\begingroup\small\setlength{\bibsep}{2.6pt}
+\begingroup\small\setlength{\bibsep}{1.2pt}
 \bibliographystyle{apalike}
 \bibliography{lit}
 \endgroup
 
 \subsection*{Reproduction and access}
-The included repository contains the training code, pinned revisions, per-run predictions and checksums. The scripts \texttt{study/fit.sh} and \texttt{extension/fit.sh} train the original graph and follow-up models on CUDA. Run \texttt{study.score} and \texttt{extension.evaluate} as Python modules to score the archived logits. For a direct check against the original test rows run \texttt{python -m study.verify}. The original STAC data are available under \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}. The repository downloads them from the authors' public release on demand. We include the LoRA adapter and exclude base weights and private messages. Reloading the adapter reproduced all 1,264 validation and evaluation score vectors on the same H100.
+Download \href{https://github.com/VKlin357/DecisionTrace-NLP/tree/repro-v2}{repro-v2} for the full code, archived logits, checksums and Qwen adapter. Run \texttt{python -m study.verify} for STAC and \texttt{python -m transfer.evaluate} for the partner and RST experiments. \href{https://github.com/VKlin357/DecisionTrace-NLP/blob/repro-v2/docs/REPRODUCE.md}{Reproduction instructions} cover all other runs. Scripts retrieve source corpora from the DISRPT release under their respective terms. We exclude base weights and personal messages.
 
-Two offline pages accompany the paper. \texttt{study.html} displays the saved results for all three English corpora and both versions of each routing case. \texttt{demo.html} runs the lightweight tracker on a user-written Russian chat and highlights supporting messages.
+Open \texttt{demo.html} to try the tracker, \texttt{study.html} to inspect paired examples and \texttt{transfer.html} to compare groups, controls and errors offline.
 \newpage
 \input{audit}
 \end{document}

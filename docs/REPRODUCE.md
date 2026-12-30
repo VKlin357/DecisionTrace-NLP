@@ -1,8 +1,8 @@
 # Как проверить результаты
 
-Чтобы посмотреть примеры, откройте [demo.html](../demo.html) или [study.html](../study.html) из распакованного архива. Для них достаточно браузера. Все команды ниже запускайте из корня проекта в обычном режиме Python, без флага `-O`.
+Чтобы посмотреть примеры, откройте [demo.html](../demo.html), [study.html](../study.html) или [transfer.html](../transfer.html) из распакованного архива. Для них достаточно браузера. Все команды ниже запускайте из корня проекта в обычном режиме Python, без флага `-O`.
 
-Для выполнения всех команд возьмите [полную сборку repro-v1](https://github.com/VKlin357/DecisionTrace-NLP/archive/refs/tags/repro-v1.zip) или [откройте тег в отдельной папке](INTEGRATION.md). Исходные протоколы из отчёта сохранены в истории тега.
+Для выполнения всех команд возьмите [полную сборку repro-v2](https://github.com/VKlin357/DecisionTrace-NLP/archive/refs/tags/repro-v2.zip) или [откройте тег в отдельной папке](INTEGRATION.md). Исходные протоколы из отчёта сохранены в истории тега.
 
 ## 1. Что можно проверить без видеокарты
 
@@ -12,7 +12,7 @@
 python3 -m unittest discover -s tests -v
 ```
 
-В свежей копии без корпусов DISRPT три теста будут пропущены. Если хотите выполнить все тесты, загрузите исходные файлы по инструкциям в разделах 2 и 5. Загружать веса моделей для этого не нужно.
+В свежей копии без корпусов DISRPT тесты с проверкой исходных строк будут пропущены. Если хотите выполнить все тесты, загрузите исходные файлы по инструкциям в разделах 2, 5 и 6. Загружать веса моделей для этого не нужно.
 
 Чтобы проверить целостность данных и прогнозов, выполните три команды. На Linux можно заменить `shasum -a 256` на `sha256sum`.
 
@@ -22,11 +22,12 @@ shasum -a 256 -c results/v2/checksums.txt
 shasum -a 256 -c results/extension/checksums.txt
 ```
 
-Пересобрать обе страницы можно с помощью Python. Для проверки логики демо и ответов на всех 160 парах понадобится Node.js 22.
+Пересобрать три страницы можно с помощью Python. Для проверки логики демо и ответов на всех 160 парах понадобится Node.js 22.
 
 ```bash
 python3 build.py
 python3 -m study.explorer
+python3 -m transfer.build
 node tests/tracker.js
 node tests/explorer.js
 ```
@@ -52,7 +53,7 @@ python3 -m unittest discover -s tests -v
 
 ## 3. Как повторить обучение на RTX A5000
 
-На чистом сервере использовались Linux, Python 3.12, RTX A5000 24 ГБ и образ `runpod/pytorch:2.1.0-cu1281-torch280-ubuntu2404`. Нужен доступ к PyPI, Hugging Face и GitHub. Все три энкодера и их ревизии указаны в [run.py](https://github.com/VKlin357/DecisionTrace-NLP/blob/repro-v1/study/run.py). Установку зависимостей выполняют сами сценарии. Используйте отдельную рабочую копию.
+На чистом сервере использовались Linux, Python 3.12, RTX A5000 24 ГБ и образ `runpod/pytorch:2.1.0-cu1281-torch280-ubuntu2404`. Нужен доступ к PyPI, Hugging Face и GitHub. Все три энкодера и их ревизии указаны в [run.py](https://github.com/VKlin357/DecisionTrace-NLP/blob/repro-v2/study/run.py). Установку зависимостей выполняют сами сценарии. Используйте отдельную рабочую копию.
 
 ```bash
 python3 -m venv --system-site-packages /workspace/dt-env
@@ -116,3 +117,41 @@ python -m study.explorer
 ```
 
 При первом старте прежние результаты переносятся в отдельную папку `cache-run.*`. После прерывания используйте `bash extension/fit.sh --resume`. Завершённые запуски пропускаются. Для сравнения с прежними прогнозами нужны исходные `results/v2/stac_rows.json`, `results/qwen.jsonl`, `results/reverse.jsonl` и файлы `results/*_predictions.json` из поставки. Они не требуются собственно при обучении. Для пересчёта статьи и независимой проверки используйте неизменённую копию поставки.
+
+<a id="transfer"></a>
+## 6. Незнакомые пары в Minecraft и два корпуса RST
+
+[Протокол](../transfer/PROTOCOL.md) · [Методика и выводы](TRANSFER.md) · [38 запусков](TRANSFER_RUNS.md)
+
+### Проверка сохранённых прогнозов
+
+Используйте распакованный архив repro-v2. Из его корня в окружении Python 3.12 с NumPy и scikit-learn из раздела 2 выполните команды ниже. Первая команда загружает только файлы отношений DISRPT и официальный скрипт. Для последующих запусков достаточно локального кеша.
+
+```bash
+python3 -m transfer.data
+python3 -m transfer.archive > cache/original_msdc.json
+python3 -m transfer.evaluate > cache/transfer.json
+python3 -m unittest discover -s tests -p test_transfer.py -v
+python3 -m transfer.build
+```
+
+[Ревизия и SHA-256](../transfer/data.py) фиксируют входные данные. Файлы [MSDC](https://github.com/disrpt/sharedtask2025/tree/502127398142a368840d0bde79aa5c6dec0ab642/data/eng.sdrt.msdc), [RRT](https://github.com/disrpt/sharedtask2025/tree/502127398142a368840d0bde79aa5c6dec0ab642/data/rus.rst.rrt) и [STS](https://github.com/disrpt/sharedtask2025/tree/502127398142a368840d0bde79aa5c6dec0ab642/data/eng.rst.sts) доступны на условиях соответствующих авторов. В комплекте нет текстов этих корпусов. В каждом файле `raw/*.json.gz` сохранены ревизия модели, классы, история пяти эпох, индексы и выходы сети до softmax. [Контрольные суммы](../results/transfer/raw/raw.sha256) относятся к распакованным JSON.
+
+Скрипт оценки сверяет 38 выгрузок, заново определяет лучшую эпоху по dev, проверяет соответствие индексов строкам и пересчитывает точность семи ансамблей скриптом DISRPT. В отчёте интервал относится к разнице между нашими моделями. В `contrasts.no_links` поле `pair` означает число верных ответов контрольного графа без соседей. Модель получает признаки из белого списка полей. Проверка заменяет метки на контрольные строки и сверяет, что входные данные сети остаются прежними.
+
+Команда сборки читает зафиксированную [сводку](../results/transfer/summary.json) и [исходный анализ](../results/transfer/original_msdc.json). Она формирует автономную HTML-страницу, таблицу запусков и график в LaTeX. В тесте без зависимостей Python отдельно пересчитывает метки семи ансамблей и сверяет SHA-256. При наличии корпусов тест сверяет также все метрики с эталонной разметкой.
+
+### Новое обучение на GPU
+
+Используйте отдельную свежую копию repro-v2 в Linux с Python 3.12, PyTorch 2.8 и CUDA. Мы запускали четыре процесса на одной NVIDIA H100 NVL с BF16. Для меньшей памяти оставьте один процесс. Перенос сохранённых результатов защищает их от перезаписи. Повторный запуск в этой же копии после прерывания допускает `bash transfer/fit.sh --resume`.
+
+```bash
+python3 -m venv --system-site-packages .venv
+source .venv/bin/activate
+mkdir -p cache
+mv results/transfer cache/reference-transfer
+WORKERS=1 bash transfer/fit.sh
+python -m transfer.evaluate --folder results/transfer > cache/retrained.json
+```
+
+Результат нового обучения может отличаться из-за численной точности и среды исполнения. Для сверки статьи используйте исходные выгрузки. Повторное обучение не меняет PDF.
